@@ -15,14 +15,12 @@
     ["minigame1.wav", "과열되는 치료기 소리 (원본 파일)", "적용 완료"],
     ["worker.uasset", "인부들 소리", "제작 완료 · 미적용"],
     ["worker.wav", "인부들 소리 (원본 파일)", "제작 완료 · 미적용"],
-    ["sfx_arm_move.wav", "팔 스치는 소리", "미제작"],
-    ["sfx_button.wav", "리모컨 버튼 누르는 소리", "미제작"],
-    ["sfx_minigame_success.wav", "미니게임 성공 소리", "미제작"],
-    ["sfx_minigame_fail.wav", "미니게임 실패 소리", "미제작"],
-    ["sfx_tape.wav", "자동응답기 테이프 도는 소리", "미제작"],
-    ["voice_annie.wav", "애니 음성", "미제작"],
-    ["voice_hank.wav", "행크 음성", "미제작"],
-    ["voice_varbatan.wav", "바르바탄 음성", "미제작"]
+    ["arm_rub.wav", "팔 스치는 소리", "미제작"],
+    ["button_press.wav", "리모컨 버튼 누르는 소리", "미제작"],
+    ["tape_loop.wav", "자동응답기 테이프 도는 소리", "미제작"],
+    ["voice_annie.wav", "애니 음성 (영어)", "미제작"],
+    ["voice_hank.wav", "행크 음성 (영어)", "미제작"],
+    ["voice_varbatan.wav", "바르바탄 음성. 애니 성우의 목소리를 변조 (영어)", "미제작"]
   ]}
 ]},
 {"id": "character", "title": "인물과 연출", "folders": [
@@ -85,9 +83,11 @@
     ["playmachine1.uasset", "어머니가 치료기를 켜는 시퀀스", "적용 완료"],
     ["playmachine_sound.uasset", "치료기 켜는 소리", "적용 완료"],
     ["sittingsound.uasset", "의자에 앉는 소리", "적용 완료"],
-    ["sleep.uasset", "챕터 1 끝의 잠드는 시퀀스", "미제작"],
-    ["wakeup.uasset", "챕터 2 처음의 깨어나는 시퀀스", "미제작"],
-    ["minigame1fail.uasset", "미니게임 1 실패 시퀀스", "미제작"]
+    ["sleep1.uasset", "챕터 1 끝의 잠드는 시퀀스", "미제작"],
+    ["wakeup1.uasset", "챕터 2 처음의 깨어나는 시퀀스", "미제작"],
+    ["minigame1fail1.uasset", "미니게임 1 실패 시퀀스", "미제작"],
+    ["fog1.uasset", "챕터 3의 안개가 끼는 시퀀스", "미제작"],
+    ["blackhand1.uasset", "챕터 3의 검은 손이 다가오는 시퀀스", "미제작"]
   ]},
   {"path": "Content/Resource/Enviornment/Props/Character", "name": "인물", "files": [
     ["LeftArm02.uasset", "왼팔 2 모델", "참고 · 이전 버전", "다른 폴더로 옮긴 파일의 연결 정보"],
@@ -118,8 +118,7 @@
     ["Butterfly_wing_flaps_1.uasset", "날갯짓 애니메이션 원본", "제작 완료 · 미적용"],
     ["SM_Butterfly.fbx", "나비 모델", "제작 완료 · 미적용"],
     ["SM_Butterfly.uasset", "나비 모델", "제작 완료 · 미적용"],
-    ["SK_BarbatanHand.uasset", "바르바탄의 검은 손", "미제작"],
-    ["SK_Barbatan.uasset", "바르바탄의 전체 모습", "미제작"]
+    ["SK_BarbatanHand.uasset", "바르바탄의 검은 손", "미제작"]
   ]}
 ]},
 {"id": "level", "title": "레벨", "folders": [
@@ -241,7 +240,7 @@
     ["SM_WallShelf.uasset", "벽 선반 모델", "적용 완료"],
     ["SM_WasteBasket.uasset", "휴지통 모델", "적용 완료"],
     ["SM_Necklace.uasset", "축성한 십자가 목걸이", "미제작"],
-    ["SM_Telephone.uasset", "행크에게 연락하는 전화기", "미제작"]
+    ["SM_Telephone.uasset", "결말에서 행크의 목소리가 들리는 전화기", "미제작"]
   ]},
   {"path": "Content/Resource/Enviornment/Props/Material", "name": "재질", "files": [
     ["MI_Annie.uasset", "애니 재질", "적용 완료"],
@@ -697,7 +696,12 @@
     ["P_Magical.uasset", "마법 입자 설정", "제작 완료 · 미적용"],
     ["NS_Fog.uasset", "챕터 3의 안개", "미제작"],
     ["NS_IVDrop.uasset", "링거 방울", "미제작"],
-    ["NS_Heat.uasset", "치료기의 열기", "미제작"]
+    ["NS_Heat.uasset", "치료기의 열기", "미제작"],
+    ["NS_HandVanish.uasset", "검은 손이 사라지는 연기", "미제작"],
+    ["NS_BarbatanShadow.uasset", "어머니와 겹치는 바르바탄의 실루엣", "미제작"],
+    ["NS_Dust.uasset", "빛에 떠다니는 먼지", "미제작"],
+    ["M_Burn.uasset", "화상 자국 재질", "미제작"],
+    ["M_FootColor.uasset", "발끝의 혈색 재질", "미제작"]
   ]},
   {"path": "Content/Resource/VFX/Texture", "name": "그림", "files": [
     ["T_Blood.uasset", "이펙트 그림: 피", "제작 완료 · 미적용"],
@@ -756,7 +760,8 @@
     ["WBP_ChapterEnd.uasset", "챕터 클리어 메뉴", "적용 완료"],
     ["WBP_ChapterIntro.uasset", "챕터 인트로 화면", "적용 완료"],
     ["WBP_MPDialogue.uasset", "대사 창", "적용 완료"],
-    ["WBP_PauseMenu.uasset", "일시정지 메뉴", "미제작"]
+    ["WBP_PauseMenu.uasset", "일시정지 메뉴", "미제작"],
+    ["WBP_Credits.uasset", "엔딩 뒤의 제작진 이름 화면", "미제작"]
   ]},
   {"path": "Content/UI/Fonts", "name": "글꼴", "files": [
     ["HSBombaram3_0_Regular.uasset", "HS봄바람 글꼴", "적용 완료"],
