@@ -836,9 +836,9 @@
     ["CH01_Dialogue.csv", "챕터 1 대사 35줄", "적용 완료"],
     ["CH02_Dialogue.csv", "챕터 2 대사 41줄", "적용 완료"],
     ["CH03_Dialogue.csv", "챕터 3 대사 57줄", "제작 완료 · 미적용"],
-    ["CH04_Dialogue.csv", "챕터 4 대사 초안 12줄", "제작 완료 · 미적용"],
+    ["CH04_Dialogue.csv", "챕터 4 대사 41줄. 게임 폴더에는 초안 12줄만 있다", "제작 완료 · 미적용"],
     ["Speakers.csv", "말하는 사람 이름", "적용 완료"],
-    ["CH05_Dialogue.csv", "챕터 5 대사", "미제작"]
+    ["CH05_Dialogue.csv", "챕터 5 대사 46줄. 게임 폴더에 아직 넣지 않았다", "제작 완료 · 미적용"]
   ]},
   {"path": "Content/Story/Data", "name": "게임 흐름", "files": [
     ["DA_GameFlow.uasset", "챕터 순서 데이터", "적용 완료"],
