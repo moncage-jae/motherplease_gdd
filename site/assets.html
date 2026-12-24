@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html lang="ko" data-accent="red">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>마더 플리즈 에셋 리스트</title>
+<meta name="description" content="마더 플리즈의 그림, 소리, 글꼴 파일명과 제작 상태입니다.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/theme.js"></script>
+</head>
+<body data-root="" data-page="assets">
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="topbar"><button class="icon-btn menu-btn" type="button" aria-label="목차 열기" aria-expanded="false" aria-controls="toc">☰</button><a class="brand" href="index.html"><img class="brand-mark" src="assets/icon.svg" alt="첫 화면" width="24" height="24">마더 플리즈 기획서</a><nav class="docs-nav" aria-label="문서"><a href="gdd.html">통합 기획서</a><a href="assets.html" aria-current=page>에셋 리스트</a></nav><button class="search-btn" type="button" aria-haspopup="dialog"><span>검색</span><kbd>/</kbd></button><button class="icon-btn theme-btn" type="button" aria-label="밝기 바꾸기"></button></header>
+<div class="layout"><nav id="toc" class="toc" aria-label="이 문서의 목차"></nav>
+<main id="main"><header class="doc-head"><h1>에셋 리스트</h1><p class="lede">개발 폴더의 순서대로 정리했다. 폴더를 누르면 파일 표가 펼쳐진다. 아직 없는 파일의 이름은 임시로 정한 것이다.</p><div class="doc-meta"><span>2026-12-24</span></div></header>
+<section><h2 id="state">제작 상태</h2><div class="table-wrapper"><table><thead><tr><th>표시</th><th>뜻</th><th>항목 수</th></tr></thead><tbody><tr><td><span class="st st-done">적용 완료</span></td><td>게임에서 불러 쓰고 있다</td><td>350</td></tr><tr><td><span class="st st-wait">제작 완료 · 미적용</span></td><td>파일은 있지만 게임에서 쓰지 않는다</td><td>133</td></tr><tr><td><span class="st st-sub">대체 에셋 사용 중</span></td><td>전용 에셋이 없어 다른 에셋을 빌려 쓴다</td><td>3</td></tr><tr><td><span class="st st-none">미제작</span></td><td>파일이 없다</td><td>33</td></tr><tr><td><span class="st st-ref">참고 · 이전 버전</span></td><td>시안이거나 더는 쓰지 않는 파일이다</td><td>248</td></tr></tbody></table></div><div class="asset-tools"><button type="button" data-assets="open">모두 펼치기</button><button type="button" data-assets="close">모두 접기</button><button type="button" data-assets="missing" aria-pressed="false">만들어야 할 것만 보기</button></div></section>
+<section><h2 id="sound">소리</h2>
+<details class="asset-dir" id="Content-Audio"><summary><code>Content/Audio</code><small>소리 · 20개</small><span class="st st-none">미제작 8</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MP_themesong.mp3</code></td><td>시작 화면 음악 (원본 파일)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>MP_themesong.uasset</code></td><td>시작 화면 음악</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>ambience.uasset</code></td><td>방 배경음</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>ambience.wav</code></td><td>방 배경음 (원본 파일)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>bird.uasset</code></td><td>새소리</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>bird.wav</code></td><td>새소리 (원본 파일)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>chapter_intro.uasset</code></td><td>챕터 인트로 소리</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>8</td><td><code>chapter_intro.wav</code></td><td>챕터 인트로 소리 (원본 파일)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>minigame1.uasset</code></td><td>과열되는 치료기 소리</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>minigame1.wav</code></td><td>과열되는 치료기 소리 (원본 파일)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>11</td><td><code>worker.uasset</code></td><td>인부들 소리</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>12</td><td><code>worker.wav</code></td><td>인부들 소리 (원본 파일)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr class="none" data-state="미제작"><td>13</td><td><code>sfx_arm_move.wav</code></td><td>팔 스치는 소리</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>14</td><td><code>sfx_button.wav</code></td><td>리모컨 버튼 누르는 소리</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>15</td><td><code>sfx_minigame_success.wav</code></td><td>미니게임 성공 소리</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>16</td><td><code>sfx_minigame_fail.wav</code></td><td>미니게임 실패 소리</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>17</td><td><code>sfx_tape.wav</code></td><td>자동응답기 테이프 도는 소리</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>18</td><td><code>voice_annie.wav</code></td><td>애니 음성</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>19</td><td><code>voice_hank.wav</code></td><td>행크 음성</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>20</td><td><code>voice_varbatan.wav</code></td><td>바르바탄 음성</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="character">인물과 연출</h2>
+<details class="asset-dir" id="Content-Characters-MPCharacter-Arm"><summary><code>Content/Characters/MPCharacter/Arm</code><small>왼팔 조작 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>ABP_Arm.uasset</code></td><td>왼팔 애니메이션 블루프린트</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>BP_Arm.uasset</code></td><td>왼팔을 조작하는 캐릭터</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Characters-Mother_ANI"><summary><code>Content/Characters/Mother_ANI</code><small>애니의 동작과 시퀀스 · 57개</small><span class="st st-none">미제작 3</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Comein.uasset</code></td><td>어머니가 들어오는 시퀀스 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>Comein1.uasset</code></td><td>어머니가 들어오는 시퀀스</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>Female_Walk.uasset</code></td><td>애니 걷기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>Female_Walk_Anim_Take_001.uasset</code></td><td>애니 걷기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>Female_Walk_Anim_mixamo_com.uasset</code></td><td>애니 걷기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>Female_Walk_PhysicsAsset.uasset</code></td><td>애니 걷기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>Goofy_Running.uasset</code></td><td>애니 달리기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>Goofy_Running_Anim_Take_001.uasset</code></td><td>애니 달리기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>Goofy_Running_Anim_mixamo_com.uasset</code></td><td>애니 달리기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>10</td><td><code>Goofy_Running_PhysicsAsset.uasset</code></td><td>애니 달리기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>SM_Annie.uasset</code></td><td>애니 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>SM_Annie_PhysicsAsset.uasset</code></td><td>애니 물리 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>SM_Annie_Skeleton.uasset</code></td><td>애니 뼈대</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>14</td><td><code>Sit_To_Stand.uasset</code></td><td>애니 앉았다 일어서기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>Sit_To_Stand_Anim_Take_001.uasset</code></td><td>애니 앉았다 일어서기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>16</td><td><code>Sit_To_Stand_Anim_mixamo_com.uasset</code></td><td>애니 앉았다 일어서기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>17</td><td><code>Sit_To_Stand_PhysicsAsset.uasset</code></td><td>애니 앉았다 일어서기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>18</td><td><code>Sitting_Clap.uasset</code></td><td>애니 앉아서 손뼉 치기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>Sitting_Clap_Anim_Take_001.uasset</code></td><td>애니 앉아서 손뼉 치기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>20</td><td><code>Sitting_Clap_Anim_mixamo_com.uasset</code></td><td>애니 앉아서 손뼉 치기 동작</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>21</td><td><code>Sitting_Clap_PhysicsAsset.uasset</code></td><td>애니 앉아서 손뼉 치기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>22</td><td><code>Sitting_Disbelief.uasset</code></td><td>애니 앉아서 믿지 못하는 몸짓 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>23</td><td><code>Sitting_Disbelief_Anim_Take_001.uasset</code></td><td>애니 앉아서 믿지 못하는 몸짓 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>24</td><td><code>Sitting_Disbelief_Anim_mixamo_com.uasset</code></td><td>애니 앉아서 믿지 못하는 몸짓 동작</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>25</td><td><code>Sitting_Disbelief_PhysicsAsset.uasset</code></td><td>애니 앉아서 믿지 못하는 몸짓 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>26</td><td><code>Sitting_Idle.uasset</code></td><td>애니 앉아 있기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>27</td><td><code>Sitting_Idle_Anim_Take_001.uasset</code></td><td>애니 앉아 있기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>28</td><td><code>Sitting_Idle_Anim_mixamo_com.uasset</code></td><td>애니 앉아 있기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>29</td><td><code>Sitting_Idle_PhysicsAsset.uasset</code></td><td>애니 앉아 있기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>30</td><td><code>Sitting_Talking.uasset</code></td><td>애니 앉아서 말하기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>31</td><td><code>Sitting_Talking_Anim_Take_001.uasset</code></td><td>애니 앉아서 말하기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>32</td><td><code>Sitting_Talking_Anim_mixamo_com.uasset</code></td><td>애니 앉아서 말하기 동작</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>33</td><td><code>Sitting_Talking_PhysicsAsset.uasset</code></td><td>애니 앉아서 말하기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>34</td><td><code>Stand_To_Sit.uasset</code></td><td>애니 서 있다 앉기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>35</td><td><code>Stand_To_Sit_Anim_Take_001.uasset</code></td><td>애니 서 있다 앉기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>36</td><td><code>Stand_To_Sit_Anim_mixamo_com.uasset</code></td><td>애니 서 있다 앉기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>37</td><td><code>Stand_To_Sit_PhysicsAsset.uasset</code></td><td>애니 서 있다 앉기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>38</td><td><code>Standing_Idle.uasset</code></td><td>애니 서 있기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>39</td><td><code>Standing_Idle_Anim_Take_001.uasset</code></td><td>애니 서 있기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>40</td><td><code>Standing_Idle_Anim_mixamo_com.uasset</code></td><td>애니 서 있기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>41</td><td><code>Standing_Idle_PhysicsAsset.uasset</code></td><td>애니 서 있기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>42</td><td><code>Using_A_Fax_Machine.uasset</code></td><td>애니 기계 조작하기 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>43</td><td><code>Using_A_Fax_Machine_Anim_Take_001.uasset</code></td><td>애니 기계 조작하기 동작 원본 (빈 동작)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>44</td><td><code>Using_A_Fax_Machine_Anim_mixamo_com.uasset</code></td><td>애니 기계 조작하기 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>45</td><td><code>Using_A_Fax_Machine_PhysicsAsset.uasset</code></td><td>애니 기계 조작하기 물리 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>46</td><td><code>goout.uasset</code></td><td>어머니가 나가는 시퀀스 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>47</td><td><code>goout1.uasset</code></td><td>어머니가 나가는 시퀀스</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>48</td><td><code>hardwook_foot.uasset</code></td><td>마루를 걷는 발소리</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>49</td><td><code>minigame1end.uasset</code></td><td>미니게임 1 성공 시퀀스 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>50</td><td><code>minigame1end1.uasset</code></td><td>미니게임 1 성공 시퀀스</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>51</td><td><code>playmachine.uasset</code></td><td>어머니가 치료기를 켜는 시퀀스 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>52</td><td><code>playmachine1.uasset</code></td><td>어머니가 치료기를 켜는 시퀀스</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>53</td><td><code>playmachine_sound.uasset</code></td><td>치료기 켜는 소리</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>54</td><td><code>sittingsound.uasset</code></td><td>의자에 앉는 소리</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>55</td><td><code>sleep.uasset</code></td><td>챕터 1 끝의 잠드는 시퀀스</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>56</td><td><code>wakeup.uasset</code></td><td>챕터 2 처음의 깨어나는 시퀀스</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>57</td><td><code>minigame1fail.uasset</code></td><td>미니게임 1 실패 시퀀스</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Character"><summary><code>Content/Resource/Enviornment/Props/Character</code><small>인물 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>LeftArm02.uasset</code></td><td>왼팔 2 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>SM_Tomas.uasset</code></td><td>토마스 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>SM_Tomas_NoArm.uasset</code></td><td>팔을 뺀 토마스 모델</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Character-LeftArm_V1"><summary><code>Content/Resource/Enviornment/Props/Character/LeftArm_V1</code><small>왼팔 1차 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>LeftArm.uasset</code></td><td>왼팔 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>LeftArm_PhysicsAsset.uasset</code></td><td>왼팔 물리 설정</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>LeftArm_Skeleton.uasset</code></td><td>왼팔 뼈대</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Character-LeftArm_V2"><summary><code>Content/Resource/Enviornment/Props/Character/LeftArm_V2</code><small>왼팔 2차 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>LeftArm.uasset</code></td><td>왼팔 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>LeftArm_PhysicsAsset.uasset</code></td><td>왼팔 물리 설정</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>LeftArm_Skeleton.uasset</code></td><td>왼팔 뼈대</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Character-LeftArm_V3"><summary><code>Content/Resource/Enviornment/Props/Character/LeftArm_V3</code><small>왼팔 3차 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>LeftArm02.uasset</code></td><td>왼팔 2 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>LeftArm02_PhysicsAsset.uasset</code></td><td>왼팔 2 물리 설정</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>LeftArm02_Skeleton.uasset</code></td><td>왼팔 2 뼈대</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Character-LeftArm_V4"><summary><code>Content/Resource/Enviornment/Props/Character/LeftArm_V4</code><small>왼팔 4차 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>LeftArm03.uasset</code></td><td>왼팔 3 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>LeftArm03_PhysicsAsset.uasset</code></td><td>왼팔 3 물리 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>LeftArm03_Skeleton.uasset</code></td><td>왼팔 3 뼈대</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Creature"><summary><code>Content/Resource/Enviornment/Props/Creature</code><small>생물 · 5개</small><span class="st st-none">미제작 2</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>Butterfly_wing_flaps_1.uasset</code></td><td>날갯짓 애니메이션 원본</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>SM_Butterfly.fbx</code></td><td>나비 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>SM_Butterfly.uasset</code></td><td>나비 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr class="none" data-state="미제작"><td>4</td><td><code>SK_BarbatanHand.uasset</code></td><td>바르바탄의 검은 손</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>5</td><td><code>SK_Barbatan.uasset</code></td><td>바르바탄의 전체 모습</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="level">레벨</h2>
+<details class="asset-dir" id="Content-JM"><summary><code>Content/JM</code><small>시험 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>TestMap_JM.umap</code></td><td>시험용 레벨</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>TestMatMan.uasset</code></td><td>시험용 재질</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Level"><summary><code>Content/Level</code><small>레벨 · 14개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>C_Game.umap</code></td><td>게임 레벨 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>C_Lobby.umap</code></td><td>로비 레벨 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>C_Test.umap</code></td><td>지금 게임이 쓰는 침실 레벨</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>JAE_Test1.umap</code></td><td>시험용 레벨</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>JAE_Test1_BuiltData.uasset</code></td><td>시험용 레벨의 조명 데이터</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>MP_Room_WIP_V01.umap</code></td><td>침실 레벨 작업본 1</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>MP_Room_WIP_V02.umap</code></td><td>침실 레벨 작업본 2</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>MP_Room_WIP_V03.umap</code></td><td>침실 레벨 작업본 3</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>MP_Room_WIP_V04_JM.umap</code></td><td>침실 레벨 작업본 4</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>MP_Town_WIP_V01.umap</code></td><td>마을 레벨 작업본</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>MP_Town_WIP_V01_HLOD0_Instancing.uasset</code></td><td>마을 레벨의 원거리 표시 설정</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>StartScene.umap</code></td><td>시작 화면 레벨</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>YONG_Test.umap</code></td><td>시험용 레벨</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>YONG_Test_BuiltData.uasset</code></td><td>시험용 레벨의 조명 데이터</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-TestMan"><summary><code>Content/TestMan</code><small>시험 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>TestMapMan.umap</code></td><td>시험용 레벨</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="props">침실 모델과 재질</h2>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Architecture"><summary><code>Content/Resource/Enviornment/Props/Architecture</code><small>건축 · 20개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>SM_Door_Door.uasset</code></td><td>문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>SM_Door_Door_Mold.uasset</code></td><td>문 틀 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>SM_Floor_Floor_Aisle.uasset</code></td><td>바닥 복도 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>SM_Floor_Floor_Room.uasset</code></td><td>바닥 방 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>SM_Mold_Mold_Aisle.uasset</code></td><td>몰딩 복도 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>SM_Mold_Mold_Room.uasset</code></td><td>몰딩 방 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>SM_Mold_Pannel_Mold_Pannel01.uasset</code></td><td>몰딩 판 1 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>SM_Mold_Pannel_Mold_Pannel02.uasset</code></td><td>몰딩 판 2 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>SM_Roof_Roof_Aisle.uasset</code></td><td>천장 복도 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>SM_Roof_Roof_Room.uasset</code></td><td>천장 방 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>SM_Wall_Wall_Aisle_F.uasset</code></td><td>벽 복도 앞쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>SM_Wall_Wall_Aisle_L.uasset</code></td><td>벽 복도 왼쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>SM_Wall_Wall_B.uasset</code></td><td>벽 뒤쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>SM_Wall_Wall_F.uasset</code></td><td>벽 앞쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>15</td><td><code>SM_Wall_Wall_L.uasset</code></td><td>벽 왼쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>16</td><td><code>SM_Wall_Wall_R.uasset</code></td><td>벽 오른쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>17</td><td><code>SM_Window.uasset</code></td><td>창문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>18</td><td><code>SM_WindowMold.uasset</code></td><td>창틀 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>SM_Window_Window.uasset</code></td><td>창문 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>20</td><td><code>SM_Window_Window_Mold.uasset</code></td><td>창틀 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Furniture"><summary><code>Content/Resource/Enviornment/Props/Furniture</code><small>가구와 소품 · 71개</small><span class="st st-none">미제작 2</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Armchair.uasset</code></td><td>안락의자 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>M_Armchair.uasset</code></td><td>안락의자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>SM_Armchair.uasset</code></td><td>안락의자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>SM_BBBall.uasset</code></td><td>야구공 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>SM_BBBat.uasset</code></td><td>야구 방망이 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>SM_BBGlove.uasset</code></td><td>야구 글러브 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>SM_Bed.uasset</code></td><td>침대 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>SM_Book_Book_Closed.uasset</code></td><td>덮인 책 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>SM_Book_Book_Opened.uasset</code></td><td>펼친 책 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>SM_Book_Closed.uasset</code></td><td>덮인 책 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>SM_Book_Opened.uasset</code></td><td>펼친 책 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>SM_Closet.uasset</code></td><td>옷장 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>SM_Closet_Door_L.uasset</code></td><td>옷장 왼쪽 문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>SM_Closet_Door_R.uasset</code></td><td>옷장 오른쪽 문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>15</td><td><code>SM_Crate.uasset</code></td><td>나무 상자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>16</td><td><code>SM_Crate_Lid.uasset</code></td><td>나무 상자 뚜껑 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>17</td><td><code>SM_Cross.uasset</code></td><td>십자가 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>18</td><td><code>SM_Dish.uasset</code></td><td>접시 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>19</td><td><code>SM_Footrest.uasset</code></td><td>발받침 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>20</td><td><code>SM_Frame.uasset</code></td><td>액자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>21</td><td><code>SM_Glass.uasset</code></td><td>유리컵 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>22</td><td><code>SM_IR.uasset</code></td><td>온열 치료기 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>23</td><td><code>SM_IR_RMC.uasset</code></td><td>치료기 리모컨 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>24</td><td><code>SM_IR_RMC_Button.uasset</code></td><td>치료기 리모컨 버튼 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>25</td><td><code>SM_IR_RMC_IR_RMC.uasset</code></td><td>치료기 리모컨 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>26</td><td><code>SM_IR_RMC_IR_RMC_Button.uasset</code></td><td>치료기 리모컨 버튼 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>27</td><td><code>SM_IV.uasset</code></td><td>링거 병 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>28</td><td><code>SM_IVStand.uasset</code></td><td>링거 스탠드 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>29</td><td><code>SM_Light.uasset</code></td><td>천장등 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>30</td><td><code>SM_MDBOttle01.uasset</code></td><td>약병 1 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>31</td><td><code>SM_MDBottle01_EM.uasset</code></td><td>약병 1 빈 병 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>32</td><td><code>SM_MDBottle01_EM_Lid.uasset</code></td><td>약병 1 빈 병 뚜껑 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>33</td><td><code>SM_MDBottle01_Lid.uasset</code></td><td>약병 1 뚜껑 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>34</td><td><code>SM_MDBottle02.uasset</code></td><td>약병 2 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>35</td><td><code>SM_MDBottle02_EM.uasset</code></td><td>약병 2 빈 병 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>36</td><td><code>SM_MDBottle02_EM_Lid.uasset</code></td><td>약병 2 빈 병 뚜껑 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>37</td><td><code>SM_MDBottle02_Lid.uasset</code></td><td>약병 2 뚜껑 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>38</td><td><code>SM_MDBottle03.uasset</code></td><td>약병 3 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>39</td><td><code>SM_MDBottle03_EM.uasset</code></td><td>약병 3 빈 병 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>40</td><td><code>SM_MDBottle03_EM_Lid.uasset</code></td><td>약병 3 빈 병 뚜껑 모델</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>41</td><td><code>SM_MDBottle03_Lid.uasset</code></td><td>약병 3 뚜껑 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>42</td><td><code>SM_NightStand.uasset</code></td><td>협탁 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>43</td><td><code>SM_NightStand_Door_L.uasset</code></td><td>협탁 왼쪽 문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>44</td><td><code>SM_NightStand_Door_R.uasset</code></td><td>협탁 오른쪽 문 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>45</td><td><code>SM_NightStand_Drawer.uasset</code></td><td>협탁 서랍 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>46</td><td><code>SM_Radiator.uasset</code></td><td>라디에이터 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>47</td><td><code>SM_Radio.uasset</code></td><td>라디오 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>48</td><td><code>SM_RoundTable.uasset</code></td><td>둥근 탁자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>49</td><td><code>SM_StanTray.uasset</code></td><td>쟁반 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>50</td><td><code>SM_Stand.uasset</code></td><td>스탠드 램프 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>51</td><td><code>SM_Stool.uasset</code></td><td>스툴 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>52</td><td><code>SM_Swingchair.uasset</code></td><td>흔들의자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>53</td><td><code>SM_TVStand.uasset</code></td><td>텔레비전 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>54</td><td><code>SM_TVStand_Glass.uasset</code></td><td>텔레비전 유리 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>55</td><td><code>SM_TVStand_TVStand.uasset</code></td><td>텔레비전 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>56</td><td><code>SM_TVStand_TVStand_Glass.uasset</code></td><td>텔레비전 유리 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>57</td><td><code>SM_Table.uasset</code></td><td>책상 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>58</td><td><code>SM_Table_Drawer.uasset</code></td><td>책상 서랍 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>59</td><td><code>SM_Toybox.uasset</code></td><td>장난감 상자 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>60</td><td><code>SM_Toybox_Cover.uasset</code></td><td>장난감 상자 덮개 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>61</td><td><code>SM_Toybox_Lid.uasset</code></td><td>장난감 상자 뚜껑 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>62</td><td><code>SM_VoiceREC.uasset</code></td><td>자동응답기 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>63</td><td><code>SM_VoiceREC_L.uasset</code></td><td>자동응답기 왼쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>64</td><td><code>SM_VoiceREC_R.uasset</code></td><td>자동응답기 오른쪽 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>65</td><td><code>SM_VoiceREC_VoiceREC.uasset</code></td><td>자동응답기 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>66</td><td><code>SM_VoiceREC_VoiceREC_L.uasset</code></td><td>자동응답기 왼쪽 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>67</td><td><code>SM_VoiceREC_VoiceREC_R.uasset</code></td><td>자동응답기 오른쪽 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>68</td><td><code>SM_WallShelf.uasset</code></td><td>벽 선반 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>69</td><td><code>SM_WasteBasket.uasset</code></td><td>휴지통 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>70</td><td><code>SM_Necklace.uasset</code></td><td>축성한 십자가 목걸이</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>71</td><td><code>SM_Telephone.uasset</code></td><td>행크에게 연락하는 전화기</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material"><summary><code>Content/Resource/Enviornment/Props/Material</code><small>재질 · 51개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MI_Annie.uasset</code></td><td>애니 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>MI_Armchair.uasset</code></td><td>안락의자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>MI_BBBall.uasset</code></td><td>야구공 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>MI_BBBat.uasset</code></td><td>야구 방망이 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>MI_BBGlove.uasset</code></td><td>야구 글러브 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>MI_Bed.uasset</code></td><td>침대 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>MI_Book.uasset</code></td><td>책 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>MI_Closet.uasset</code></td><td>옷장 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>MI_Crate.uasset</code></td><td>나무 상자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>MI_Cross.uasset</code></td><td>십자가 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>MI_Dish.uasset</code></td><td>접시 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>MI_Footrest.uasset</code></td><td>발받침 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>MI_Frame.uasset</code></td><td>액자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>MI_Frame01.uasset</code></td><td>액자 1 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>MI_Frame02.uasset</code></td><td>액자 2 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>16</td><td><code>MI_Frame03.uasset</code></td><td>액자 3 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>17</td><td><code>MI_Frame04.uasset</code></td><td>액자 4 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>18</td><td><code>MI_Glass.uasset</code></td><td>유리컵 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>MI_IR.uasset</code></td><td>온열 치료기 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>20</td><td><code>MI_IR_RMC.uasset</code></td><td>치료기 리모컨 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>21</td><td><code>MI_IV.uasset</code></td><td>링거 병 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>22</td><td><code>MI_IV_Glass.uasset</code></td><td>링거 유리 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>23</td><td><code>MI_IV_NoneGlass.uasset</code></td><td>링거 유리 외 부분 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>24</td><td><code>MI_LeftArm.uasset</code></td><td>왼팔 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>25</td><td><code>MI_Light.uasset</code></td><td>천장등 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>26</td><td><code>MI_MDBottle.uasset</code></td><td>약병 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>27</td><td><code>MI_MDBottle_Glass.uasset</code></td><td>약병 유리 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>28</td><td><code>MI_MDBottle_NoneGlass.uasset</code></td><td>약병 유리 외 부분 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>29</td><td><code>MI_Master_UDIM.uasset</code></td><td>공용 재질 UDIM</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>30</td><td><code>MI_NightStand.uasset</code></td><td>협탁 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>31</td><td><code>MI_Radiator.uasset</code></td><td>라디에이터 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>32</td><td><code>MI_Radio.uasset</code></td><td>라디오 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>33</td><td><code>MI_RoundTable.uasset</code></td><td>둥근 탁자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>34</td><td><code>MI_StanTray.uasset</code></td><td>쟁반 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>35</td><td><code>MI_Stand.uasset</code></td><td>스탠드 램프 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>36</td><td><code>MI_Stool.uasset</code></td><td>스툴 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>37</td><td><code>MI_Swingchair.uasset</code></td><td>흔들의자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>38</td><td><code>MI_TVStand.uasset</code></td><td>텔레비전 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>39</td><td><code>MI_TVStand_Glass.uasset</code></td><td>텔레비전 유리 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>40</td><td><code>MI_Table.uasset</code></td><td>책상 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>41</td><td><code>MI_Tomas.uasset</code></td><td>토마스 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>42</td><td><code>MI_Toybox.uasset</code></td><td>장난감 상자 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>43</td><td><code>MI_Toybox_Cover.uasset</code></td><td>장난감 상자 덮개 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>44</td><td><code>MI_VoiceREC.uasset</code></td><td>자동응답기 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>45</td><td><code>MI_WallShelf.uasset</code></td><td>벽 선반 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>46</td><td><code>MI_WasteBasket.uasset</code></td><td>휴지통 재질</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="적용 완료"><td>47</td><td><code>M_Master.uasset</code></td><td>공용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>48</td><td><code>M_Master_Alpha.uasset</code></td><td>공용 재질 Alpha</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>49</td><td><code>M_Master_Opacity.uasset</code></td><td>공용 재질 Opacity</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>50</td><td><code>M_Master_Transparent.uasset</code></td><td>공용 재질 Transparent</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>51</td><td><code>M_Master_UDIM.uasset</code></td><td>공용 재질 UDIM</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Architecture"><summary><code>Content/Resource/Enviornment/Props/Material/Architecture</code><small>재질: 건축 · 8개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MI_Door.uasset</code></td><td>문 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>MI_Floor.uasset</code></td><td>바닥 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>MI_Mold.uasset</code></td><td>몰딩 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>MI_MoldPannel.uasset</code></td><td>몰딩 판 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>MI_Roof.uasset</code></td><td>천장 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>MI_Wall.uasset</code></td><td>벽 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>MI_WindowGlass.uasset</code></td><td>창유리 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>MI_WindowMold.uasset</code></td><td>창틀 재질</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Character"><summary><code>Content/Resource/Enviornment/Props/Material/Character</code><small>재질: 인물 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>M_Master_UDIM.uasset</code></td><td>공용 재질 UDIM</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Creature"><summary><code>Content/Resource/Enviornment/Props/Material/Creature</code><small>재질: 생물 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MI_Butterfly.uasset</code></td><td>나비 재질</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Furnitutre"><summary><code>Content/Resource/Enviornment/Props/Material/Furnitutre</code><small>재질: 가구와 소품 · 43개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MI_Armchair.uasset</code></td><td>안락의자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>MI_BBBall.uasset</code></td><td>야구공 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>MI_BBBat.uasset</code></td><td>야구 방망이 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>MI_BBGlove.uasset</code></td><td>야구 글러브 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>MI_Bed.uasset</code></td><td>침대 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>MI_Book.uasset</code></td><td>책 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>MI_Closet.uasset</code></td><td>옷장 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>MI_Crate.uasset</code></td><td>나무 상자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>MI_Cross.uasset</code></td><td>십자가 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>MI_Dish.uasset</code></td><td>접시 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>MI_Footrest.uasset</code></td><td>발받침 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>MI_Frame01.uasset</code></td><td>액자 1 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>MI_Frame02.uasset</code></td><td>액자 2 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>MI_Frame03.uasset</code></td><td>액자 3 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>15</td><td><code>MI_Frame04.uasset</code></td><td>액자 4 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>16</td><td><code>MI_Glass.uasset</code></td><td>유리컵 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>17</td><td><code>MI_IR.uasset</code></td><td>온열 치료기 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>18</td><td><code>MI_IR_RMC.uasset</code></td><td>치료기 리모컨 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>19</td><td><code>MI_IV_Glass.uasset</code></td><td>링거 유리 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>20</td><td><code>MI_IV_NoneGlass.uasset</code></td><td>링거 유리 외 부분 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>21</td><td><code>MI_LeftArm.uasset</code></td><td>왼팔 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>22</td><td><code>MI_Light.uasset</code></td><td>천장등 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>23</td><td><code>MI_MDBottle.uasset</code></td><td>약병 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>24</td><td><code>MI_MDBottle_Glass.uasset</code></td><td>약병 유리 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>25</td><td><code>MI_MDBottle_NoneGlass.uasset</code></td><td>약병 유리 외 부분 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>26</td><td><code>MI_Master_UDIM.uasset</code></td><td>공용 재질 UDIM</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>27</td><td><code>MI_NightStand.uasset</code></td><td>협탁 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>28</td><td><code>MI_Radiator.uasset</code></td><td>라디에이터 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>29</td><td><code>MI_Radio.uasset</code></td><td>라디오 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>30</td><td><code>MI_RoundTable.uasset</code></td><td>둥근 탁자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>31</td><td><code>MI_StanTray.uasset</code></td><td>쟁반 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>32</td><td><code>MI_Stand.uasset</code></td><td>스탠드 램프 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>33</td><td><code>MI_Stool.uasset</code></td><td>스툴 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>34</td><td><code>MI_Swingchair.uasset</code></td><td>흔들의자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>35</td><td><code>MI_TVStand.uasset</code></td><td>텔레비전 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>36</td><td><code>MI_TVStand_Glass.uasset</code></td><td>텔레비전 유리 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>37</td><td><code>MI_Table.uasset</code></td><td>책상 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>38</td><td><code>MI_Tomas.uasset</code></td><td>토마스 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>39</td><td><code>MI_Toybox.uasset</code></td><td>장난감 상자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>40</td><td><code>MI_Toybox_Cover.uasset</code></td><td>장난감 상자 덮개 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>41</td><td><code>MI_VoiceREC.uasset</code></td><td>자동응답기 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>42</td><td><code>MI_WallShelf.uasset</code></td><td>벽 선반 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>43</td><td><code>MI_WasteBasket.uasset</code></td><td>휴지통 재질</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Landscaoe"><summary><code>Content/Resource/Enviornment/Props/Material/Landscaoe</code><small>재질: 지형 · 8개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>MI_Dirt.uasset</code></td><td>지형 재질: Dirt</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>MI_Earth.uasset</code></td><td>지형 재질: Earth</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>MI_Grass.uasset</code></td><td>지형 재질: Grass</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>MI_Gravel.uasset</code></td><td>지형 재질: Gravel</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>MI_Land_Dirt.uasset</code></td><td>지형 재질: Land Dirt</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>MI_Land_Grass.uasset</code></td><td>지형 재질: Land Grass</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>M_AutoLandscape.uasset</code></td><td>지형 자동 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>8</td><td><code>M_LandMaster.uasset</code></td><td>지형 기본 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Material-Landscaoe-MaterialFunction"><summary><code>Content/Resource/Enviornment/Props/Material/Landscaoe/MaterialFunction</code><small>재질: 재질 함수 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>MF_CreateLayer.uasset</code></td><td>지형 층 함수</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture"><summary><code>Content/Resource/Enviornment/Props/Texture</code><small>그림 · 52개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Annie_B.uasset</code></td><td>애니 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>T_Armchair_B.uasset</code></td><td>안락의자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>T_BBBall_B.uasset</code></td><td>야구공 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>T_BBBat_B.uasset</code></td><td>야구 방망이 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>T_BBGlove_B.uasset</code></td><td>야구 글러브 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>T_Bed_B.uasset</code></td><td>침대 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>T_Book_B.uasset</code></td><td>책 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>T_Closet_B.uasset</code></td><td>옷장 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>T_Crate_B.uasset</code></td><td>나무 상자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>T_Cross_B.uasset</code></td><td>십자가 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>T_Dish_B.uasset</code></td><td>접시 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>T_Footrest_B.uasset</code></td><td>발받침 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>T_Frame01_B.uasset</code></td><td>액자 1 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>T_Frame02_B.uasset</code></td><td>액자 2 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>15</td><td><code>T_Frame03_B.uasset</code></td><td>액자 3 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>16</td><td><code>T_Frame04_B.uasset</code></td><td>액자 4 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>17</td><td><code>T_Glass_B.uasset</code></td><td>유리컵 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>18</td><td><code>T_Glass_OP.uasset</code></td><td>유리컵 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>19</td><td><code>T_IR_B.uasset</code></td><td>온열 치료기 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>20</td><td><code>T_IR_E.uasset</code></td><td>온열 치료기 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>21</td><td><code>T_IR_RMC_B.uasset</code></td><td>치료기 리모컨 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>22</td><td><code>T_IVStand_B.uasset</code></td><td>링거 스탠드 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>23</td><td><code>T_IV_B.uasset</code></td><td>링거 병 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>24</td><td><code>T_IV_Glass_B.uasset</code></td><td>링거 유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>25</td><td><code>T_IV_Glass_OP.uasset</code></td><td>링거 유리 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>26</td><td><code>T_IV_NoneGlass_B.uasset</code></td><td>링거 유리 외 부분 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>27</td><td><code>T_IV_OP.uasset</code></td><td>링거 병 투명도 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>28</td><td><code>T_LeftArm_B.uasset</code></td><td>왼팔 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>29</td><td><code>T_Light_B.uasset</code></td><td>천장등 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>30</td><td><code>T_Light_E.uasset</code></td><td>천장등 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>31</td><td><code>T_MDBottle_B.uasset</code></td><td>약병 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>32</td><td><code>T_MDBottle_Glass_B.uasset</code></td><td>약병 유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>33</td><td><code>T_MDBottle_Glass_OP.uasset</code></td><td>약병 유리 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>34</td><td><code>T_MDBottle_NoneGlass_B.uasset</code></td><td>약병 유리 외 부분 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>35</td><td><code>T_MDBottle_OP.uasset</code></td><td>약병 투명도 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>36</td><td><code>T_NightStand_B.uasset</code></td><td>협탁 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>37</td><td><code>T_Radiator_B.uasset</code></td><td>라디에이터 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>38</td><td><code>T_Radio_B.uasset</code></td><td>라디오 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>39</td><td><code>T_RoundTable_B.uasset</code></td><td>둥근 탁자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>40</td><td><code>T_Stand_B.uasset</code></td><td>스탠드 램프 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>41</td><td><code>T_Stand_E.uasset</code></td><td>스탠드 램프 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>42</td><td><code>T_Stantray_B.uasset</code></td><td>쟁반 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>43</td><td><code>T_Stool_B.uasset</code></td><td>스툴 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>44</td><td><code>T_Swingchair_B.uasset</code></td><td>흔들의자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>45</td><td><code>T_TVStand_B.uasset</code></td><td>텔레비전 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>46</td><td><code>T_Table_B.uasset</code></td><td>책상 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>47</td><td><code>T_Toybox_B.uasset</code></td><td>장난감 상자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>48</td><td><code>T_Toybox_Cover_B.uasset</code></td><td>장난감 상자 덮개 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>49</td><td><code>T_VoiceREC_B.uasset</code></td><td>자동응답기 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>50</td><td><code>T_WallShelf_B.uasset</code></td><td>벽 선반 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>51</td><td><code>T_WasteBasket_B.uasset</code></td><td>휴지통 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>52</td><td><code>T_WasteBasket_OP.uasset</code></td><td>휴지통 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Architecture"><summary><code>Content/Resource/Enviornment/Props/Texture/Architecture</code><small>그림: 건축 · 9개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Door_B.uasset</code></td><td>문 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>T_Floor_B.uasset</code></td><td>바닥 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>T_Mold_B.uasset</code></td><td>몰딩 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>T_Mold_Pannel_B.uasset</code></td><td>몰딩 판 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>T_Roof_B.uasset</code></td><td>천장 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>T_Wall_B.uasset</code></td><td>벽 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>T_WindowGlass_B.uasset</code></td><td>창유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>T_WindowGlass_OP.uasset</code></td><td>창유리 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>T_WindowMold_B.uasset</code></td><td>창틀 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Character"><summary><code>Content/Resource/Enviornment/Props/Texture/Character</code><small>그림: 인물 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Tomas_B.uasset</code></td><td>토마스 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Creature"><summary><code>Content/Resource/Enviornment/Props/Texture/Creature</code><small>그림: 생물 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Butterfly_B.png</code></td><td>나비 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>T_Butterfly_B.uasset</code></td><td>나비 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Furniture"><summary><code>Content/Resource/Enviornment/Props/Texture/Furniture</code><small>그림: 가구와 소품 · 52개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Armchair_B.uasset</code></td><td>안락의자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>T_BBBall_B.uasset</code></td><td>야구공 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>T_BBBat_B.uasset</code></td><td>야구 방망이 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>T_BBGlove_B.uasset</code></td><td>야구 글러브 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>T_Bed_B.uasset</code></td><td>침대 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>T_Book_B.uasset</code></td><td>책 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>T_Closet_B.uasset</code></td><td>옷장 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>T_Crate_B.uasset</code></td><td>나무 상자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>T_Cross_B.uasset</code></td><td>십자가 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>T_Dish_B.uasset</code></td><td>접시 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>T_Footrest_B.uasset</code></td><td>발받침 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>T_Frame01_B.uasset</code></td><td>액자 1 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>T_Frame02_B.uasset</code></td><td>액자 2 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>T_Frame03_B.uasset</code></td><td>액자 3 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>15</td><td><code>T_Frame04_B.uasset</code></td><td>액자 4 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>16</td><td><code>T_Glass_B.uasset</code></td><td>유리컵 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>17</td><td><code>T_Glass_OP.uasset</code></td><td>유리컵 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>18</td><td><code>T_IR_B.uasset</code></td><td>온열 치료기 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>19</td><td><code>T_IR_E.uasset</code></td><td>온열 치료기 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>20</td><td><code>T_IR_RMC_B.uasset</code></td><td>치료기 리모컨 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>21</td><td><code>T_IVStand_B.uasset</code></td><td>링거 스탠드 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>22</td><td><code>T_IV_B.uasset</code></td><td>링거 병 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>23</td><td><code>T_IV_Glass_B.uasset</code></td><td>링거 유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>24</td><td><code>T_IV_Glass_OP.uasset</code></td><td>링거 유리 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>25</td><td><code>T_IV_NoneGlass_B.uasset</code></td><td>링거 유리 외 부분 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>26</td><td><code>T_IV_OP.uasset</code></td><td>링거 병 투명도 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>27</td><td><code>T_LeftArm_B.uasset</code></td><td>왼팔 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>28</td><td><code>T_Light_B.uasset</code></td><td>천장등 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>29</td><td><code>T_Light_E.uasset</code></td><td>천장등 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>30</td><td><code>T_MDBottle_B.uasset</code></td><td>약병 색 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>31</td><td><code>T_MDBottle_Glass_B.uasset</code></td><td>약병 유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>32</td><td><code>T_MDBottle_Glass_OP.uasset</code></td><td>약병 유리 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>33</td><td><code>T_MDBottle_NoneGlass_B.uasset</code></td><td>약병 유리 외 부분 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>34</td><td><code>T_MDBottle_OP.uasset</code></td><td>약병 투명도 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>35</td><td><code>T_NightStand_B.uasset</code></td><td>협탁 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>36</td><td><code>T_Radiator_B.uasset</code></td><td>라디에이터 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>37</td><td><code>T_Radio_B.uasset</code></td><td>라디오 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>38</td><td><code>T_RoundTable_B.uasset</code></td><td>둥근 탁자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>39</td><td><code>T_Stand_B.uasset</code></td><td>스탠드 램프 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>40</td><td><code>T_Stand_E.uasset</code></td><td>스탠드 램프 빛나는 부분 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>41</td><td><code>T_Stantray_B.uasset</code></td><td>쟁반 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>42</td><td><code>T_Stool_B.uasset</code></td><td>스툴 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>43</td><td><code>T_Swingchair_B.uasset</code></td><td>흔들의자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>44</td><td><code>T_TVStandGlass_B.uasset</code></td><td>텔레비전 유리 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>45</td><td><code>T_TVStand_B.uasset</code></td><td>텔레비전 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>46</td><td><code>T_Table_B.uasset</code></td><td>책상 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>47</td><td><code>T_Toybox_B.uasset</code></td><td>장난감 상자 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>48</td><td><code>T_Toybox_Cover_B.uasset</code></td><td>장난감 상자 덮개 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>49</td><td><code>T_VoiceREC_B.uasset</code></td><td>자동응답기 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>50</td><td><code>T_WallShelf_B.uasset</code></td><td>벽 선반 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>51</td><td><code>T_WasteBasket_B.uasset</code></td><td>휴지통 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>52</td><td><code>T_WasteBasket_OP.uasset</code></td><td>휴지통 투명도 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Landscape"><summary><code>Content/Resource/Enviornment/Props/Texture/Landscape</code><small>그림: 지형 · 4개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>pixelated_grass_large.uasset</code></td><td>지형 그림: grass large</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>pixelated_gravel.uasset</code></td><td>지형 그림: gravel</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>pixelated_gravel_large.uasset</code></td><td>지형 그림: gravel large</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>pixelated_moss_large.uasset</code></td><td>지형 그림: moss large</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-Props-Texture-Tomas_UDIM"><summary><code>Content/Resource/Enviornment/Props/Texture/Tomas_UDIM</code><small>그림: 토마스 그림 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>T_Tomas_B.uasset</code></td><td>토마스 색 그림</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="dummy">임시 모델</h2>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace"><summary><code>Content/Resource/Enviornment/DummyForReplace</code><small>임시 모델 원본 · 5개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Dummy.fbx</code></td><td>임시 모델 묶음 원본</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>Dummy02.fbx</code></td><td>임시 모델 묶음 원본</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>Dummy03.fbx</code></td><td>임시 모델 묶음 원본</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>Dummy_Man001.uasset</code></td><td>사람 1 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>Dummy_WallShelf002.uasset</code></td><td>벽 선반 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-Architecture"><summary><code>Content/Resource/Enviornment/DummyForReplace/Architecture</code><small>건축 · 19개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Dummy02_Floor_Aisle001.uasset</code></td><td>바닥 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>Dummy02_Mold_Aisle001.uasset</code></td><td>몰딩 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>Dummy_Door002.uasset</code></td><td>문 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>Dummy_Door_Mold002.uasset</code></td><td>문 틀 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>Dummy_Floor_Room002.uasset</code></td><td>바닥 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>Dummy_Mold_Room002.uasset</code></td><td>몰딩 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>Dummy_Roof_Aisle002.uasset</code></td><td>천장 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>Dummy_Roof_Room002.uasset</code></td><td>천장 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>Dummy_WallShelf002.uasset</code></td><td>벽 선반 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>Dummy_Wall_Aisle002.uasset</code></td><td>벽 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>Dummy_Wall_Aisle_L002.uasset</code></td><td>벽 복도 왼쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>Dummy_Wall_Aisle_R002.uasset</code></td><td>벽 복도 오른쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>Dummy_Wall_B002.uasset</code></td><td>벽 뒤쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>Dummy_Wall_F002.uasset</code></td><td>벽 앞쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>Dummy_Wall_L002.uasset</code></td><td>벽 왼쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>16</td><td><code>Dummy_Wall_R002.uasset</code></td><td>벽 오른쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>17</td><td><code>Dummy_WindowGlass002.uasset</code></td><td>창유리 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>18</td><td><code>Dummy_Window_003.uasset</code></td><td>창문 3 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>Dummy_Window_Mold002.uasset</code></td><td>창틀 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-Architecture-Dummy04"><summary><code>Content/Resource/Enviornment/DummyForReplace/Architecture/Dummy04</code><small>건축 4차 · 16개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Dummy04_Door.uasset</code></td><td>문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>Dummy04_Door_Mold.uasset</code></td><td>문 틀 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>Dummy04_Floor_Aisle.uasset</code></td><td>바닥 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>Dummy04_Floor_Room.uasset</code></td><td>바닥 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>Dummy04_Mold_Aisle.uasset</code></td><td>몰딩 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>Dummy04_Mold_Room.uasset</code></td><td>몰딩 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>Dummy04_Roof_Aisle.uasset</code></td><td>천장 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>Dummy04_Roof_Room.uasset</code></td><td>천장 방 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>Dummy04_Wall_Aisle.uasset</code></td><td>벽 복도 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>Dummy04_Wall_Aisle_L.uasset</code></td><td>벽 복도 왼쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>Dummy04_Wall_B.uasset</code></td><td>벽 뒤쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>Dummy04_Wall_F.uasset</code></td><td>벽 앞쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>Dummy04_Wall_L.uasset</code></td><td>벽 왼쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>Dummy04_Wall_R.uasset</code></td><td>벽 오른쪽 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>Dummy04_Window.uasset</code></td><td>창문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>16</td><td><code>Dummy04_Window_Mold.uasset</code></td><td>창틀 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-Characters"><summary><code>Content/Resource/Enviornment/DummyForReplace/Characters</code><small>인물 · 7개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>02_Character_test_Char_Tomas.uasset</code></td><td>토마스 시험 모델: Char_Tomas</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>02_Character_test_Object001.uasset</code></td><td>토마스 시험 모델: Object001</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>02_Character_test_Object002.uasset</code></td><td>토마스 시험 모델: Object002</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>02_Character_test_Object007.uasset</code></td><td>토마스 시험 모델: Object007</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>02_Character_test_Object008.uasset</code></td><td>토마스 시험 모델: Object008</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>02_Character_test_Object009.uasset</code></td><td>토마스 시험 모델: Object009</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>Dummy_Man001.uasset</code></td><td>사람 1 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-Furniture"><summary><code>Content/Resource/Enviornment/DummyForReplace/Furniture</code><small>가구와 소품 · 38개</small><span class="st st-sub">대체 에셋 사용 중 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>Dummy03_Toybox005.uasset</code></td><td>장난감 상자 5 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>Dummy03_Toybox006.uasset</code></td><td>장난감 상자 6 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>Dummy03_ToyboxCover002.uasset</code></td><td>장난감 상자 덮개 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>Dummy_Armchair002.uasset</code></td><td>안락의자 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>Dummy_BBBall002.uasset</code></td><td>야구공 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>Dummy_BBBat002.uasset</code></td><td>야구 방망이 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>Dummy_BBGlove002.uasset</code></td><td>야구 글러브 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>Dummy_Bed_002.uasset</code></td><td>침대 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>Dummy_Book_Closed009.uasset</code></td><td>덮인 책 9 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>Dummy_Book_Opened002.uasset</code></td><td>펼친 책 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>Dummy_Closet002.uasset</code></td><td>옷장 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>Dummy_Dish002.uasset</code></td><td>접시 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>Dummy_Footrest002.uasset</code></td><td>발받침 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>Dummy_Frame004.uasset</code></td><td>액자 4 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>Dummy_Glass002.uasset</code></td><td>유리컵 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>16</td><td><code>Dummy_IV_Stand004.uasset</code></td><td>링거 스탠드 4 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>17</td><td><code>Dummy_Light002.uasset</code></td><td>천장등 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>18</td><td><code>Dummy_MedicineBottle007.uasset</code></td><td>약병 7 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>Dummy_MedicineBottle008.uasset</code></td><td>약병 8 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>20</td><td><code>Dummy_MedicineBottle009.uasset</code></td><td>약병 9 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>21</td><td><code>Dummy_MedicineBottle01_Cap002.uasset</code></td><td>약병 1 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>22</td><td><code>Dummy_MedicineBottle01_Empthy002.uasset</code></td><td>약병 1 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>23</td><td><code>Dummy_MedicineBottle02_Cap002.uasset</code></td><td>약병 2 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>24</td><td><code>Dummy_MedicineBottle02_Empthy002.uasset</code></td><td>약병 2 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>25</td><td><code>Dummy_MedicineBottle03_Cap002.uasset</code></td><td>약병 3 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>26</td><td><code>Dummy_MedicineBottle03_Empthy002.uasset</code></td><td>약병 3 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>27</td><td><code>Dummy_NightStand002.uasset</code></td><td>협탁 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>28</td><td><code>Dummy_Pillow002.uasset</code></td><td>베개 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>29</td><td><code>Dummy_Radio002.uasset</code></td><td>라디오 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>30</td><td><code>Dummy_StanTray002.uasset</code></td><td>쟁반 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>31</td><td><code>Dummy_Stand003.uasset</code></td><td>스탠드 램프 3 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>32</td><td><code>Dummy_Swingchair002.uasset</code></td><td>흔들의자 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>33</td><td><code>Dummy_TVStand002.uasset</code></td><td>텔레비전 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>34</td><td><code>Dummy_Table_008.uasset</code></td><td>책상 8 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>35</td><td><code>Dummy_Table_009.uasset</code></td><td>책상 9 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>36</td><td><code>Dummy_WallShelf002.uasset</code></td><td>벽 선반 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>37</td><td><code>Dummy_WasteBasket002.uasset</code></td><td>휴지통 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr class="sub" data-state="대체 에셋 사용 중"><td>38</td><td><code>Dummy_comforter002.uasset</code></td><td>이불 2 임시 모델</td><td><span class="st st-sub">대체 에셋 사용 중</span> <small>이불 전용 모델이 없다</small></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-Materials"><summary><code>Content/Resource/Enviornment/DummyForReplace/Materials</code><small>재질 · 8개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>MI_ForDummy.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>MI_ForDummyBlack.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>MI_ForDummyGlass.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>MI_ForDummyGlass1.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>M_ForDummy.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>M_ForDummyBlack.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>M_ForDummyGlass.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>M_Grid.uasset</code></td><td>임시 모델용 재질</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-Enviornment-DummyForReplace-NosieFurniture"><summary><code>Content/Resource/Enviornment/DummyForReplace/NosieFurniture</code><small>가구와 소품 · 44개</small><span class="st st-sub">대체 에셋 사용 중 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>DummyNoise_Armchair.uasset</code></td><td>안락의자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>DummyNoise_BBBall.uasset</code></td><td>야구공 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>DummyNoise_BBBat.uasset</code></td><td>야구 방망이 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>DummyNoise_BBGlove.uasset</code></td><td>야구 글러브 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>DummyNoise_Bed.uasset</code></td><td>침대 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>DummyNoise_Book_Closed.uasset</code></td><td>덮인 책 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>DummyNoise_Book_Opened.uasset</code></td><td>펼친 책 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>DummyNoise_Closet.uasset</code></td><td>옷장 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>DummyNoise_Closet_Door_L.uasset</code></td><td>옷장 왼쪽 문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>DummyNoise_Closet_Door_R.uasset</code></td><td>옷장 오른쪽 문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>DummyNoise_Crate.uasset</code></td><td>나무 상자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>DummyNoise_Crate_Lid.uasset</code></td><td>나무 상자 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>13</td><td><code>DummyNoise_Dish.uasset</code></td><td>접시 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>14</td><td><code>DummyNoise_Footrest.uasset</code></td><td>발받침 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>15</td><td><code>DummyNoise_Frame.uasset</code></td><td>액자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>16</td><td><code>DummyNoise_Glass.uasset</code></td><td>유리컵 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>17</td><td><code>DummyNoise_IV.uasset</code></td><td>링거 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>18</td><td><code>DummyNoise_IVStand.uasset</code></td><td>링거 스탠드 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>19</td><td><code>DummyNoise_Light.uasset</code></td><td>천장등 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>20</td><td><code>DummyNoise_MedicineBottle01.uasset</code></td><td>약병 1 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>21</td><td><code>DummyNoise_MedicineBottle01_Cap.uasset</code></td><td>약병 1 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>22</td><td><code>DummyNoise_MedicineBottle01_Empthy.uasset</code></td><td>약병 1 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>23</td><td><code>DummyNoise_MedicineBottle02.uasset</code></td><td>약병 2 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>24</td><td><code>DummyNoise_MedicineBottle02_Cap.uasset</code></td><td>약병 2 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>25</td><td><code>DummyNoise_MedicineBottle02_Empthy.uasset</code></td><td>약병 2 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>26</td><td><code>DummyNoise_MedicineBottle03.uasset</code></td><td>약병 3 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>27</td><td><code>DummyNoise_MedicineBottle03_Cap.uasset</code></td><td>약병 3 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>28</td><td><code>DummyNoise_MedicineBottle03_Empthy.uasset</code></td><td>약병 3 빈 병 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>29</td><td><code>DummyNoise_NightStand.uasset</code></td><td>협탁 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>30</td><td><code>DummyNoise_NightStand_Door_L.uasset</code></td><td>협탁 왼쪽 문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>31</td><td><code>DummyNoise_NightStand_Door_R.uasset</code></td><td>협탁 오른쪽 문 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>32</td><td><code>DummyNoise_NightStand_Drawer.uasset</code></td><td>협탁 서랍 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr class="sub" data-state="대체 에셋 사용 중"><td>33</td><td><code>DummyNoise_Pillow.uasset</code></td><td>베개 임시 모델</td><td><span class="st st-sub">대체 에셋 사용 중</span> <small>베개 전용 모델이 없다</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>34</td><td><code>DummyNoise_Radio.uasset</code></td><td>라디오 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>35</td><td><code>DummyNoise_RoundTable.uasset</code></td><td>둥근 탁자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>36</td><td><code>DummyNoise_StanTray.uasset</code></td><td>쟁반 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>37</td><td><code>DummyNoise_Stand.uasset</code></td><td>스탠드 램프 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>38</td><td><code>DummyNoise_Swingchair.uasset</code></td><td>흔들의자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>39</td><td><code>DummyNoise_TVStand.uasset</code></td><td>텔레비전 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>40</td><td><code>DummyNoise_Toybox.uasset</code></td><td>장난감 상자 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>41</td><td><code>DummyNoise_Toybox_Cover.uasset</code></td><td>장난감 상자 덮개 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>42</td><td><code>DummyNoise_Toybox_Lid.uasset</code></td><td>장난감 상자 뚜껑 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>43</td><td><code>DummyNoise_WallShelf.uasset</code></td><td>벽 선반 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>44</td><td><code>DummyNoise_WasteBasket.uasset</code></td><td>휴지통 임시 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="effect">이펙트와 화면 효과</h2>
+<details class="asset-dir" id="Content-Resource-PPV-Material"><summary><code>Content/Resource/PPV/Material</code><small>재질 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>PPMI_PixelMain.uasset</code></td><td>픽셀 효과 설정값</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>PPM_PixelMain.uasset</code></td><td>픽셀 효과 재질</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-VFX-Material"><summary><code>Content/Resource/VFX/Material</code><small>재질 · 12개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>MI_Fog.uasset</code></td><td>안개 재질 설정값</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>MI_SUBUV_Dust.uasset</code></td><td>이펙트 재질: Dust</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>MI_SUBUV_Leaf.uasset</code></td><td>이펙트 재질: Leaf</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>MI_SUBUV_SpiderWeb.uasset</code></td><td>이펙트 재질: SpiderWeb</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>MI_SUBUV_Web.uasset</code></td><td>이펙트 재질: Web</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>MI_Spider.uasset</code></td><td>이펙트 재질: Spider</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>M_Fog.uasset</code></td><td>안개 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>8</td><td><code>M_JustTex_Col.uasset</code></td><td>이펙트 재질: JustTex Col</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>9</td><td><code>M_JustTex_Shadow.uasset</code></td><td>이펙트 재질: JustTex Shadow</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>10</td><td><code>M_Magical_Base.uasset</code></td><td>이펙트 재질: Magical Base</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>11</td><td><code>M_Magical_Blood.uasset</code></td><td>이펙트 재질: Magical Blood</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>12</td><td><code>M_SUBUV_Mat.uasset</code></td><td>이펙트 재질: Mat</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-VFX-Mesh"><summary><code>Content/Resource/VFX/Mesh</code><small>모델 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>SM_Cylinder1.uasset</code></td><td>이펙트용 원기둥</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>SM_Plane1.uasset</code></td><td>이펙트용 평면</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-VFX-Niagara"><summary><code>Content/Resource/VFX/Niagara</code><small>입자 · 15개</small><span class="st st-none">미제작 3</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>NE_Magical.uasset</code></td><td>마법 입자 묶음</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>NS_Dust.uasset</code></td><td>떠다니는 먼지</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>NS_Leaf.uasset</code></td><td>날리는 나뭇잎</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>NS_Magical_Blood.uasset</code></td><td>마법 이펙트 (피)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>NS_Magical_Neon.uasset</code></td><td>마법 이펙트 (네온)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>NS_Magical_Red.uasset</code></td><td>마법 이펙트 (붉은색)</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>NS_Spider.uasset</code></td><td>거미</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>Nia_Spider.uasset</code></td><td>옮긴 이펙트의 연결 정보</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>Niagara_Magical_Blood.uasset</code></td><td>옮긴 이펙트의 연결 정보</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>10</td><td><code>Niagara_Magical_Neon.uasset</code></td><td>옮긴 이펙트의 연결 정보</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>11</td><td><code>Niagara_Magical_Red.uasset</code></td><td>옮긴 이펙트의 연결 정보</td><td><span class="st st-ref">참고 · 이전 버전</span> <small>다른 폴더로 옮긴 파일의 연결 정보</small></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>12</td><td><code>P_Magical.uasset</code></td><td>마법 입자 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr class="none" data-state="미제작"><td>13</td><td><code>NS_Fog.uasset</code></td><td>챕터 3의 안개</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>14</td><td><code>NS_IVDrop.uasset</code></td><td>링거 방울</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>15</td><td><code>NS_Heat.uasset</code></td><td>치료기의 열기</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-VFX-Texture"><summary><code>Content/Resource/VFX/Texture</code><small>그림 · 10개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>T_Blood.uasset</code></td><td>이펙트 그림: 피</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>T_Blood_Nor.uasset</code></td><td>이펙트 그림: 피 요철</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>T_DustSUB.uasset</code></td><td>이펙트 그림: 먼지</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>T_Gra1.uasset</code></td><td>이펙트 그림: 그라데이션</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>T_Leaf.uasset</code></td><td>이펙트 그림: 나뭇잎</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>T_Magiccal.uasset</code></td><td>이펙트 그림: 마법</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>T_Spider.uasset</code></td><td>이펙트 그림: 거미</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>8</td><td><code>T_SpiderWeb.uasset</code></td><td>이펙트 그림: 거미줄</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>T_Test.uasset</code></td><td>이펙트 그림: 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>10</td><td><code>T_noise1.uasset</code></td><td>이펙트 그림: 노이즈</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="ui">화면</h2>
+<details class="asset-dir" id="Content-Resource-UI-Fonts-maruburi-OTF"><summary><code>Content/Resource/UI/Fonts/maruburi/OTF</code><small>마루부리 OTF · 10개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>MaruBuri-Bold.uasset</code></td><td>마루부리 글꼴 Bold</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>MaruBuri-Bold_Font.uasset</code></td><td>마루부리 글꼴 Bold 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>MaruBuri-ExtraLight.uasset</code></td><td>마루부리 글꼴 ExtraLight</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>MaruBuri-ExtraLight_Font.uasset</code></td><td>마루부리 글꼴 ExtraLight 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>MaruBuri-Light.uasset</code></td><td>마루부리 글꼴 Light</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>MaruBuri-Light_Font.uasset</code></td><td>마루부리 글꼴 Light 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>MaruBuri-Regular.uasset</code></td><td>마루부리 글꼴 Regular</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>MaruBuri-Regular_Font.uasset</code></td><td>마루부리 글꼴 Regular 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>9</td><td><code>MaruBuri-SemiBold.uasset</code></td><td>마루부리 글꼴 SemiBold</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>10</td><td><code>MaruBuri-SemiBold_Font.uasset</code></td><td>마루부리 글꼴 SemiBold 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-UI-Fonts-maruburi-TTF"><summary><code>Content/Resource/UI/Fonts/maruburi/TTF</code><small>마루부리 TTF · 10개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>MaruBuri-Bold.uasset</code></td><td>마루부리 글꼴 Bold</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>MaruBuri-Bold_Font.uasset</code></td><td>마루부리 글꼴 Bold 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>MaruBuri-ExtraLight.uasset</code></td><td>마루부리 글꼴 ExtraLight</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>MaruBuri-ExtraLight_Font.uasset</code></td><td>마루부리 글꼴 ExtraLight 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>5</td><td><code>MaruBuri-Light.uasset</code></td><td>마루부리 글꼴 Light</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>6</td><td><code>MaruBuri-Light_Font.uasset</code></td><td>마루부리 글꼴 Light 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>7</td><td><code>MaruBuri-Regular.uasset</code></td><td>마루부리 글꼴 Regular</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>8</td><td><code>MaruBuri-Regular_Font.uasset</code></td><td>마루부리 글꼴 Regular 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>9</td><td><code>MaruBuri-SemiBold.uasset</code></td><td>마루부리 글꼴 SemiBold</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>10</td><td><code>MaruBuri-SemiBold_Font.uasset</code></td><td>마루부리 글꼴 SemiBold 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-UI-Material"><summary><code>Content/Resource/UI/Material</code><small>재질 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>MIUI_Logo.uasset</code></td><td>로고 재질 설정값</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>MUI_Logo.uasset</code></td><td>로고 재질</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Resource-UI-Texture"><summary><code>Content/Resource/UI/Texture</code><small>그림 · 9개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>T_E.uasset</code></td><td>E 키 안내 그림</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>T_Logo_Light_SUB.uasset</code></td><td>로고 애니메이션 그림 26장</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>eye_back.uasset</code></td><td>눈 뒤쪽 그림 8장</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>eye_front.uasset</code></td><td>눈 앞쪽 그림 8장</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>pupil.uasset</code></td><td>붉은 눈동자</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>vignetteBottom.uasset</code></td><td>아래쪽 붉은 비네트</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>vignetteLeft.uasset</code></td><td>왼쪽 붉은 비네트</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>vignetteRight.uasset</code></td><td>오른쪽 붉은 비네트</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>vignetteTop.uasset</code></td><td>위쪽 붉은 비네트</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-UI"><summary><code>Content/UI</code><small>인게임 화면 · 4개</small><span class="st st-none">미제작 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>WBP_ChapterEnd.uasset</code></td><td>챕터 클리어 메뉴</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>WBP_ChapterIntro.uasset</code></td><td>챕터 인트로 화면</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>WBP_MPDialogue.uasset</code></td><td>대사 창</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>4</td><td><code>WBP_PauseMenu.uasset</code></td><td>일시정지 메뉴</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-UI-Fonts"><summary><code>Content/UI/Fonts</code><small>글꼴 · 12개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>HSBombaram3_0_Regular.uasset</code></td><td>HS봄바람 글꼴</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>HSBombaram3_0_Regular_Font.uasset</code></td><td>HS봄바람 글꼴 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>HSBombaram3_0_Thin.uasset</code></td><td>HS봄바람 글꼴</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>HSBombaram3_0_Thin_Font.uasset</code></td><td>HS봄바람 글꼴 설정</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>SB_Aggro_B.uasset</code></td><td>SB 어그로 글꼴 B</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>SB_Aggro_B_Font.uasset</code></td><td>SB 어그로 글꼴 B 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>SB_Aggro_L.uasset</code></td><td>SB 어그로 글꼴 L</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>SB_Aggro_L_Font.uasset</code></td><td>SB 어그로 글꼴 L 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>SB_Aggro_M.uasset</code></td><td>SB 어그로 글꼴 M</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>SB_Aggro_M_Font.uasset</code></td><td>SB 어그로 글꼴 M 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>copperplate-gothic-light.uasset</code></td><td>Copperplate Gothic Light 글꼴</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>copperplate-gothic-light_Font.uasset</code></td><td>Copperplate Gothic Light 글꼴 설정</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-UI-MiniGame"><summary><code>Content/UI/MiniGame</code><small>미니게임 화면 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>WBP_MiniGame0Eye.uasset</code></td><td>미니게임 0의 눈 화면</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>WBP_MiniGame1.uasset</code></td><td>미니게임 1의 안내 화면</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-UI-StartScreen"><summary><code>Content/UI/StartScreen</code><small>시작 화면 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>M_StartScreenVideo.uasset</code></td><td>시작 화면 영상 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>WBP_StartScreen.uasset</code></td><td>시작 화면과 팝업</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-UI-UI_Imgsource"><summary><code>Content/UI/UI_Imgsource</code><small>시작 화면 그림 · 17개</small><span class="st st-none">미제작 2</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>Chapter1CardBackgroundImage.uasset</code></td><td>챕터 1 사진 틀</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>Chapter1Image.uasset</code></td><td>챕터 1 사진 (나비)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>Chapter1SelectImage.uasset</code></td><td>챕터 선택 표시</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>Chapter2CardBackgroundImage.uasset</code></td><td>챕터 2 사진 틀</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>Chapter2Image.uasset</code></td><td>챕터 2 사진 (검은 손)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>Chapter3CardBackgroundImage.uasset</code></td><td>챕터 3 사진 틀</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>Chapter3Image.uasset</code></td><td>챕터 3 사진 (달아오른 열선)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>8</td><td><code>Chapter4CardBackgroundImage.uasset</code></td><td>챕터 4 사진 틀</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>9</td><td><code>Chapter4Image.uasset</code></td><td>챕터 4 사진 (마법진이 그려진 책)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>ChapterCloseButton.uasset</code></td><td>챕터 선택 닫기 단추</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>ChapterPopupBackgroundImage.uasset</code></td><td>챕터 선택 배경</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>12</td><td><code>MP_LOGO.uasset</code></td><td>게임 로고</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>MP_LOGO_NOBG.uasset</code></td><td>배경 없는 게임 로고</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>14</td><td><code>START_DUMMY.uasset</code></td><td>시작 화면 임시 배경</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>15</td><td><code>SaveResetWarningLogoImage.uasset</code></td><td>저장 초기화 경고 그림</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>16</td><td><code>Chapter5Image.uasset</code></td><td>챕터 5 사진</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>17</td><td><code>Chapter5CardBackgroundImage.uasset</code></td><td>챕터 5 사진 틀</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="movie">영상</h2>
+<details class="asset-dir" id="Content-Movies"><summary><code>Content/Movies</code><small>영상 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>Redd.mp4</code></td><td>시작 화면 배경 영상 (원본 파일)</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>Redd.uasset</code></td><td>시작 화면 배경 영상</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>mp_cave.mp4</code></td><td>TV에 나오는 의식 영상 (원본 파일)</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-video_test"><summary><code>Content/Test/video_test</code><small>영상 재생 · 6개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>NewMediaPlayer.uasset</code></td><td>영상 재생기</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>NewMediaPlayer_Video.uasset</code></td><td>영상을 그리는 텍스처</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>NewMediaPlayer_Video_Mat.uasset</code></td><td>TV 유리에 입히는 영상 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>mp_cave.mp4</code></td><td>TV에 나오는 의식 영상 (원본 파일)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>vid1.uasset</code></td><td>시험용 영상 연결</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>신규MediaPlaylist.uasset</code></td><td>시험용 재생 목록</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="story">이야기 데이터</h2>
+<details class="asset-dir" id="Content-Localization-Game"><summary><code>Content/Localization/Game</code><small>번역 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>Game.csv</code></td><td>번역 데이터</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>2</td><td><code>Game.manifest</code></td><td>번역 데이터</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>Game_Conflicts.txt</code></td><td>번역 충돌 기록</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Localization-Game-en"><summary><code>Content/Localization/Game/en</code><small>영어 번역 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>Game.archive</code></td><td>번역 데이터</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Localization-Game-ko"><summary><code>Content/Localization/Game/ko</code><small>한국어 번역 · 1개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="제작 완료 · 미적용"><td>1</td><td><code>Game.archive</code></td><td>번역 데이터</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-CSV"><summary><code>Content/Story/CSV</code><small>대사 원본 · 6개</small><span class="st st-none">미제작 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>CH01_Dialogue.csv</code></td><td>챕터 1 대사 35줄</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>CH02_Dialogue.csv</code></td><td>챕터 2 대사 41줄</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>CH03_Dialogue.csv</code></td><td>챕터 3 대사 57줄</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>CH04_Dialogue.csv</code></td><td>챕터 4 대사 초안 12줄</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>Speakers.csv</code></td><td>말하는 사람 이름</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>6</td><td><code>CH05_Dialogue.csv</code></td><td>챕터 5 대사</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-Data"><summary><code>Content/Story/Data</code><small>게임 흐름 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>DA_GameFlow.uasset</code></td><td>챕터 순서 데이터</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>DA_Speakers.uasset</code></td><td>말하는 사람 이름표 데이터</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-Data-Chapter"><summary><code>Content/Story/Data/Chapter</code><small>챕터 진행 · 5개</small><span class="st st-none">미제작 3</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>DA_CH01.uasset</code></td><td>챕터 1 진행 데이터</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>DA_CH02.uasset</code></td><td>챕터 2 진행 데이터</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>3</td><td><code>DA_CH03.uasset</code></td><td>챕터 3 진행 데이터</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>4</td><td><code>DA_CH04.uasset</code></td><td>챕터 4 진행 데이터</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>5</td><td><code>DA_CH05.uasset</code></td><td>챕터 5 진행 데이터</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-Data-Dialogue"><summary><code>Content/Story/Data/Dialogue</code><small>대사 데이터 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>DA_CH01_Dialogue.uasset</code></td><td>챕터 1 대사 데이터</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>DA_CH02_Dialogue.uasset</code></td><td>챕터 2 대사 데이터</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>DA_CH03_Dialogue.uasset</code></td><td>챕터 3 대사 데이터</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-MiniGame"><summary><code>Content/Story/MiniGame</code><small>미니게임 · 4개</small><span class="st st-none">미제작 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>BP_MG0.uasset</code></td><td>미니게임 0</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>BP_MG1.uasset</code></td><td>미니게임 1</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>BP_TVVideo.uasset</code></td><td>TV 영상 재생</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="none" data-state="미제작"><td>4</td><td><code>BP_MG2.uasset</code></td><td>미니게임 2</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Story-StringTables"><summary><code>Content/Story/StringTables</code><small>문자표 · 5개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>ST_CH01_Dialogue.uasset</code></td><td>챕터 1 대사 문자표</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>ST_CH02_Dialogue.uasset</code></td><td>챕터 2 대사 문자표</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>3</td><td><code>ST_CH03_Dialogue.uasset</code></td><td>챕터 3 대사 문자표</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="제작 완료 · 미적용"><td>4</td><td><code>ST_CH04_Dialogue.uasset</code></td><td>챕터 4 대사 문자표</td><td><span class="st st-wait">제작 완료 · 미적용</span></td></tr>
+<tr data-state="적용 완료"><td>5</td><td><code>ST_Speakers.uasset</code></td><td>말하는 사람 이름 문자표</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="input">조작</h2>
+<details class="asset-dir" id="Content-Core-Input"><summary><code>Content/Core/Input</code><small>입력 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>IA_MG1_Direction.uasset</code></td><td>미니게임 1의 방향키 입력</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>IA_MG1_Interact.uasset</code></td><td>미니게임 1의 E 키 입력</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>IMC_MG1.uasset</code></td><td>미니게임 1의 키 배치</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="test">Test 폴더</h2>
+<details class="asset-dir" id="Content-Test"><summary><code>Content/Test</code><small>나비와 시퀀스 · 13개</small><span class="st st-sub">대체 에셋 사용 중 1</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>Butterfly.uasset</code></td><td>나비 뼈대 모델</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>Butterfly_Anim.uasset</code></td><td>나비 날갯짓</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>Butterfly_Idle.uasset</code></td><td>앉은 나비 모델</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>4</td><td><code>Butterfly_Idle_Anim.uasset</code></td><td>앉은 나비 동작</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>Butterfly_Idle_PhysicsAsset.uasset</code></td><td>앉은 나비 물리 설정</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>6</td><td><code>Butterfly_PhysicsAsset.uasset</code></td><td>나비 물리 설정</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>7</td><td><code>Butterfly_Skeleton.uasset</code></td><td>나비 뼈대</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr class="sub" data-state="대체 에셋 사용 중"><td>8</td><td><code>Dummy_sequence.uasset</code></td><td>TV 영상과 함께 도는 임시 시퀀스</td><td><span class="st st-sub">대체 에셋 사용 중</span> <small>임시 시퀀스</small></td></tr>
+<tr data-state="참고 · 이전 버전"><td>9</td><td><code>GM_Lobby.uasset</code></td><td>로비 게임 모드</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>10</td><td><code>GM_Test.uasset</code></td><td>게임 모드</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>11</td><td><code>WorldGridMaterial.uasset</code></td><td>격자 재질</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>12</td><td><code>videotape_sequence.uasset</code></td><td>테이프 회전 시퀀스 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="적용 완료"><td>13</td><td><code>videotape_sequence1.uasset</code></td><td>테이프 회전 시퀀스</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-Butter_Fly_Sequence"><summary><code>Content/Test/Butter_Fly_Sequence</code><small>나비 이동 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>ButterFly.uasset</code></td><td>나비의 첫 번째 이동</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>ButterFly1.uasset</code></td><td>나비의 두 번째 이동</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>ButterFly2.uasset</code></td><td>나비의 세 번째 이동</td><td><span class="st st-done">적용 완료</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-Data-T_DataTables"><summary><code>Content/Test/Data/T_DataTables</code><small>이전 데이터 표 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>DT_KumaStoryBranch.uasset</code></td><td>이야기 분기 표 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>DT_KumaStoryStep.uasset</code></td><td>이야기 단계 표 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-R_Test"><summary><code>Content/Test/R_Test</code><small>대사 시험 · 8개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="적용 완료"><td>1</td><td><code>IA_R.uasset</code></td><td>대사 넘기기 입력</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>2</td><td><code>IMC_R.uasset</code></td><td>대사 넘기기 키 배치</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="적용 완료"><td>3</td><td><code>PC_Rcom.uasset</code></td><td>플레이어 컨트롤러</td><td><span class="st st-done">적용 완료</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>4</td><td><code>R_DWidget.uasset</code></td><td>대사 창 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>5</td><td><code>R_Gamemode.uasset</code></td><td>게임 모드 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>6</td><td><code>R_block.uasset</code></td><td>대사 블록 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>7</td><td><code>R_chapter.uasset</code></td><td>챕터 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>8</td><td><code>RefactoringTest.umap</code></td><td>시험용 레벨</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-T_Game"><summary><code>Content/Test/T_Game</code><small>게임 시험 · 3개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>BP_KumaMiniGame0CameraAlign.uasset</code></td><td>미니게임 0 (이전)</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>BP_TestGameMode.uasset</code></td><td>게임 모드 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>3</td><td><code>BP_TestPlayerController.uasset</code></td><td>플레이어 컨트롤러 시험</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+<details class="asset-dir" id="Content-Test-T_Lobby"><summary><code>Content/Test/T_Lobby</code><small>로비 시험 · 2개</small></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr data-state="참고 · 이전 버전"><td>1</td><td><code>BP_LobbyGameMode.uasset</code></td><td>로비 게임 모드</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr>
+<tr data-state="참고 · 이전 버전"><td>2</td><td><code>BP_LobbyPlayerController.uasset</code></td><td>로비 플레이어 컨트롤러</td><td><span class="st st-ref">참고 · 이전 버전</span></td></tr></tbody></table></div></details>
+</section>
+<section><h2 id="docs">기획서에 넣을 게임 화면</h2>
+<details class="asset-dir" id="site-assets-img-shot"><summary><code>site/assets/img/shot</code><small>게임을 실행해 찍은 화면 · 7개</small><span class="st st-none">미제작 7</span></summary><div class="table-wrapper"><table><thead><tr><th>번호</th><th>파일명</th><th>내용</th><th>제작 상태</th></tr></thead><tbody><tr class="none" data-state="미제작"><td>1</td><td><code>title.png</code></td><td>시작 화면</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>2</td><td><code>chapters.png</code></td><td>챕터 선택 화면</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>3</td><td><code>option.png</code></td><td>옵션 팝업</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>4</td><td><code>dialogue.png</code></td><td>대사가 나오는 침실</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>5</td><td><code>minigame0.png</code></td><td>미니게임 0</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>6</td><td><code>minigame1.png</code></td><td>미니게임 1</td><td><span class="st st-none">미제작</span></td></tr>
+<tr class="none" data-state="미제작"><td>7</td><td><code>clear.png</code></td><td>챕터 클리어 메뉴</td><td><span class="st st-none">미제작</span></td></tr></tbody></table></div></details>
+</section>
+</main></div>
+<script src="assets/search-index.js" defer></script>
+<script src="assets/site.js" defer></script>
+</body>
+</html>
