@@ -3,7 +3,7 @@
 
 하는 일
   1. data/assets.json 으로 에셋 리스트 페이지(site/assets.html)를 만든다.
-  2. 검색용 목록(site/assets/search-index.js)을 만든다.
+  2. 검색용 목록(site/assets/search-index.js)을 만들고, 문서 머리의 미완성 항목 수를 채운다.
   3. 깨진 링크, 없는 그림, 중복된 주소(id), 잘못 적은 제작 상태를 찾는다.
      제목 번호가 건너뛰거나, 링크에 적은 번호가 도착하는 제목의 번호와 다른 곳도 찾는다. 하나라도 있으면 실패로 끝난다.
 
@@ -22,7 +22,9 @@ from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / 'site'
-DOCS = [('gdd', '통합 기획서')]
+PAGE = SITE / 'gdd.html'
+# 한 페이지 안에서 탭으로 나뉜 문서. 절의 id는 앞쪽 이름으로 시작한다 (예: system-4-2)
+DOCS = [('intro', '게임 소개서'), ('scenario', '시나리오 기획서'), ('design', '디자인 바이블'), ('system', '시스템 기획서')]
 # 제작 상태: 이름 -> (표시 색, 표의 줄 색, 설명)
 STATES = {
     '적용 완료': ('st-done', '', '게임에서 불러 쓰고 있다'),
@@ -46,9 +48,7 @@ class Doc(HTMLParser):
     def __init__(self, source):
         super().__init__(convert_charrefs=True)
         self.ids, self.links, self.sections, self.errors = [], [], [], []
-        self.version = ''
         self._stack, self._skip, self._main, self._head = [], 0, False, None
-        self._ver = False
         self.feed(source)
         self.close()
         if self._stack:
@@ -63,8 +63,6 @@ class Doc(HTMLParser):
                 self.links.append(a[key])
         if tag == 'main':
             self._main = True
-        if a.get('class') == 'version':
-            self._ver = True
         if self._main and tag in ('h2', 'h3', 'h4') and a.get('id'):
             self.sections.append({'id': a['id'], 'title': '', 'text': ''})
             self._head = tag
@@ -100,8 +98,6 @@ class Doc(HTMLParser):
             self._skip -= 1
 
     def handle_data(self, data):
-        if self._ver and data.strip():
-            self.version, self._ver = data.strip(), False
         if self._skip or not self.sections or not self._main:
             return
         self.sections[-1]['title' if self._head else 'text'] += data if self._head else data + ' '
@@ -147,11 +143,9 @@ def build_assets(data, home):
     return page, problems
 
 
-def build_index(docs, assets):
-    rows = []
-    for key, name in DOCS:
-        for s in docs[key].sections:
-            rows.append({'u': f'{key}.html#{s["id"]}', 'd': name, 'h': clean(s['title']), 't': clean(s['text'])})
+def build_index(doc, assets):
+    names = dict(DOCS)
+    rows = [{'u': f'gdd.html#{s["id"]}', 'd': names[s['id'].split('-')[0]], 'h': clean(s['title']), 't': clean(s['text'])} for s in doc.sections]
     for group in assets['groups']:
         for f in group['folders']:
             text = ' · '.join(f'{r[0]} {r[1]} ({r[2]})' for r in f['files'])
@@ -160,10 +154,30 @@ def build_index(docs, assets):
     return '// tools/build.py 가 만든 파일이다. 직접 고치지 않는다.\nwindow.GDD_INDEX = [\n' + body + '\n];\n'
 
 
-def build_home(source, docs):
+def split_docs(text):
+    """탭으로 나뉜 문서를 이름별로 잘라 낸다."""
+    return {k: body for k, body in re.findall(r'<article class="doc" id="(\w+)".*?>(.*?)</article>', text, re.S)}
+
+
+def version_of(body):
+    return re.search(r'class="version">([^<]+)', body)[1]
+
+
+def build_summary(text):
+    """문서마다 머리의 미완성 항목 수를 본문에서 세어 채운다. 표시를 설명하는 표(.legend)는 세지 않는다."""
+    def fill(match):
+        body = re.sub(r'<div class="legend">.*?</table></div>\s*</div>', '', match[0], flags=re.S)
+        counts = (('정하지 않음', body.count('status-tbd"') + body.count('status-wip"')), ('검토 필요', body.count('status-review"')),
+                  ('기획과 다름', body.count('st-sub"')), ('미구현', body.count('st-none"')), ('미확인', body.count('st-ref"')))
+        words = ' · '.join(f'{name} {n}' for name, n in counts if n) or '미완성 항목 없음'
+        return re.sub(r'(class="doc-summary">)[^<]*', rf'\g<1>{words}', match[0], count=1)
+    return re.sub(r'<article class="doc".*?</article>', fill, text, flags=re.S)
+
+
+def build_home(source, bodies):
     """첫 화면 문서 목록의 버전 표시를 각 문서에서 읽어 채운다."""
     for key, _ in DOCS:
-        source = re.sub(rf'(data-doc="{key}".*?<small>)[^<]*(</small>)', rf'\g<1>{docs[key].version}\g<2>', source)
+        source = re.sub(rf'(data-doc="{key}".*?<small>)[^<]*(</small>)', rf'\g<1>{version_of(bodies[key])}\g<2>', source)
     return source
 
 
@@ -194,49 +208,41 @@ def check(pages):
     return problems
 
 
-def check_numbers():
+def check_numbers(bodies):
     """제목 번호가 1씩 이어지는지, 링크 글자의 번호가 도착하는 제목과 같은지 본다."""
     problems, titles = [], {}
-    pages = {f'{k}.html': (SITE / f'{k}.html').read_text(encoding='utf-8') for k, _ in DOCS}
-    for name, text in pages.items():
-        chapter, section = -1, 0
-        for tag, anchor, title in re.findall(r'<(h[23])[^>]*\bid="(s\d[^"]*)"[^>]*>(.*?)</h[23]>', text, re.S):
+    for key, name in DOCS:
+        chapter, section = 0, 0
+        for tag, anchor, title in re.findall(r'<(h[23])[^>]*\bid="([^"]*\d)"[^>]*>(.*?)</h[23]>', bodies[key], re.S):
             number = re.match(r'\d+(?:\.\d+)?', re.sub(r'<[^>]+>', '', title).strip())
             number = number[0] if number else ''
-            titles[name, anchor] = number
+            titles[anchor] = number
             if tag == 'h2':
                 chapter, section = chapter + 1, 0
                 expected = str(chapter)
             else:
                 section += 1
                 expected = f'{chapter}.{section}'
-            if number != expected:
-                problems.append(f'{name}: 제목 번호 {number or "없음"} 자리는 {expected}이어야 함 (#{anchor})')
-                chapter, section = [int(n) for n in (number + '.0').split('.')[:2]] if number else (chapter, section)
-    for name, text in pages.items():
-        for page, anchor, label in re.findall(r'<a [^>]*href="([a-z]*(?:\.html)?)#(s\d[^"]*)"[^>]*>(.*?)</a>', text, re.S):
+            if number != expected or anchor != f'{key}-{expected.replace(".", "-")}':
+                problems.append(f'{name}: 제목 번호 {number or "없음"}, id {anchor} 자리는 {expected}이어야 함')
+    for key, name in DOCS:
+        for anchor, label in re.findall(r'<a [^>]*href="#([^"]*\d)"[^>]*>(.*?)</a>', bodies[key], re.S):
             written = re.search(r'(\d+(?:\.\d+)?)장?$', re.sub(r'<[^>]+>', '', label).strip())
-            real = titles.get((page or name, anchor))
+            real = titles.get(anchor)
             if written and real and written[1] != real:
-                problems.append(f'{name}: 링크에는 {written[1]}, 도착한 제목은 {real} ({page}#{anchor})')
+                problems.append(f'{name}: 링크에는 {written[1]}, 도착한 제목은 {real} (#{anchor})')
     return problems
 
 
-def check_summary():
-    """문서 머리의 미완성 항목 수와 버전이 본문과 같은지 본다."""
+def check_versions(bodies):
+    """문서마다 큰 제목과 변경 이력 첫 줄의 버전이 같은지 본다."""
     problems = []
-    for key, _ in DOCS:
-        text = (SITE / f'{key}.html').read_text(encoding='utf-8')
-        body = re.sub(r'<div class="legend">.*?</div>\s*</div>', '', text, flags=re.S)
-        want = (body.count('status-tbd"') + body.count('status-wip"'), body.count('status-review"'))
-        written = tuple(int(n) for n in re.findall(r'\d+', re.search(r'class="doc-summary">([^<]*)', text)[1]))
-        if written != want:
-            problems.append(f'{key}.html: 미완성 항목 수가 {written}로 적혀 있지만 본문에는 {want}개')
-        version = re.search(r'class="version">([^<]+)', text)[1]
-        for place, pattern in (('title', r'<title>[^<]*(v[\d.]+)'), ('H1', r'class="ver">([^<]+)'), ('변경 이력', r'id="changes".*?<tbody>\s*<tr><td>([^<]+)')):
-            found = re.search(pattern, text, re.S)
+    for key, name in DOCS:
+        version = version_of(bodies[key])
+        for place, pattern in (('큰 제목', r'class="ver">([^<]+)'), ('변경 이력', rf'id="{key}-changes".*?<tbody>\s*<tr><td>([^<]+)')):
+            found = re.search(pattern, bodies[key], re.S)
             if not found or found[1] != version:
-                problems.append(f'{key}.html: {place}의 버전이 {version}과 다름')
+                problems.append(f'{name}: {place}의 버전이 {version}과 다름')
     return problems
 
 
@@ -254,13 +260,14 @@ def report(problems):
 def main():
     check_only = '--check' in sys.argv
     assets = json.loads((ROOT / 'data' / 'assets.json').read_text(encoding='utf-8'))
-    sources = {k: (SITE / f'{k}.html').read_text(encoding='utf-8') for k, _ in DOCS}
-    docs = {k: Doc(text) for k, text in sources.items()}
-    home = build_home((SITE / 'index.html').read_text(encoding='utf-8'), docs)
+    gdd = build_summary(PAGE.read_text(encoding='utf-8'))
+    bodies = split_docs(gdd)
+    home = build_home((SITE / 'index.html').read_text(encoding='utf-8'), bodies)
     assets_page, problems = build_assets(assets, home)
     made = {
+        PAGE: gdd,
         SITE / 'assets.html': assets_page,
-        SITE / 'assets' / 'search-index.js': build_index(docs, assets),
+        SITE / 'assets' / 'search-index.js': build_index(Doc(gdd), assets),
         SITE / 'index.html': home,
     }
     for path, text in made.items():
@@ -271,7 +278,7 @@ def main():
         else:
             path.write_text(text, encoding='utf-8', newline='\n')
     pages = {p: Doc(p.read_text(encoding='utf-8')) for p in sorted(SITE.rglob('*.html'))}
-    problems += check(pages) + check_numbers() + check_summary()
+    problems += check(pages) + check_numbers(bodies) + check_versions(bodies)
     for p in problems:
         print('문제:', p)
     report(problems)

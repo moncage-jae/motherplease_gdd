@@ -1,4 +1,4 @@
-// 마더 플리즈 기획서 공통 동작: 목차, 미완성 집계, 검색, 밝기, 다이어그램
+// 마더 플리즈 기획서 공통 동작: 문서 탭, 목차, 검색, 밝기, 다이어그램
 (function () {
   'use strict';
   const $ = (s, r = document) => r.querySelector(s);
@@ -9,58 +9,96 @@
     return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
   };
 
+  const nav = $('.docs-nav');
   // 좁은 화면에서는 지금 문서의 이름이 보이도록 위쪽 메뉴를 옮긴다
-  const nav = $('.docs-nav'), here = $('[aria-current]', nav);
-  if (here) nav.scrollLeft = here.offsetLeft - nav.offsetLeft - 8;
+  const markNav = (link) => {
+    $$('[aria-current]', nav).forEach((a) => a.removeAttribute('aria-current'));
+    link.setAttribute('aria-current', 'page');
+    nav.scrollLeft = link.offsetLeft - nav.offsetLeft - 8;
+  };
+  if ($('[aria-current]', nav)) markNav($('[aria-current]', nav));
 
-  // 1) 목차: h2 아래에 h3를 접어 두고, 지금 읽는 장만 펼친다
+  // 1) 목차: h2 아래에 h3를 접어 두고, 지금 읽는 장만 펼친다. 탭으로 나뉜 문서는 저마다 목차를 갖는다
   const toc = $('#toc');
+  const docs = $$('article.doc');
+  let spy = () => {};
   if (toc) {
-    const top = document.createElement('ul');
-    const links = new Map();
-    let sub = null;
-    $$('main h2[id], main h3[id]').forEach((h) => {
-      const li = document.createElement('li');
-      const a = document.createElement('a');
-      a.href = '#' + h.id;
-      a.textContent = h.textContent.replace(/\s*\[(TBD|WIP|검토필요|삭제예정)\]/g, '').replace(/\s*\(v[\d.]+[^)]*\)/g, '').trim();
-      li.append(a);
-      if (h.tagName === 'H2') { sub = null; top.append(li); }
-      else {
-        if (!sub) { sub = document.createElement('ul'); (top.lastElementChild || top).append(sub); }
-        sub.append(li);
-      }
-      links.set(h, a);
-      const mark = document.createElement('a');
-      mark.className = 'anchor'; mark.href = '#' + h.id; mark.textContent = '#';
-      mark.setAttribute('aria-label', '이 항목의 주소');
-      h.append(mark);
-    });
-    toc.append(top);
+    const build = (box) => {
+      const top = document.createElement('ul');
+      const links = new Map();
+      let sub = null;
+      $$('h2[id], h3[id]', box).forEach((h) => {
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        a.href = '#' + h.id;
+        a.textContent = h.textContent.trim();
+        li.append(a);
+        if (h.tagName === 'H2') { sub = null; top.append(li); }
+        else {
+          if (!sub) { sub = document.createElement('ul'); (top.lastElementChild || top).append(sub); }
+          sub.append(li);
+        }
+        links.set(h, a);
+        const mark = document.createElement('a');
+        mark.className = 'anchor'; mark.href = '#' + h.id; mark.textContent = '#';
+        mark.setAttribute('aria-label', '이 항목의 주소');
+        h.append(mark);
+      });
+      return { top, links, heads: [...links.keys()] };
+    };
+    const lists = new Map((docs.length ? docs : [$('main')]).map((box) => [box, build(box)]));
+    let list = null, current = null;
 
-    const heads = [...links.keys()];
-    let current = null;
-    const spy = () => {
-      let now = heads[0];
-      for (const h of heads) { if (h.getBoundingClientRect().top < 110) now = h; else break; }
+    spy = () => {
+      let now = list.heads[0];
+      for (const h of list.heads) { if (h.getBoundingClientRect().top < 130) now = h; else break; }
       if (now === current || !now) return;
       current = now;
       $$('[aria-current]', toc).forEach((a) => a.removeAttribute('aria-current'));
       $$('li.open', toc).forEach((li) => li.classList.remove('open'));
-      const a = links.get(now);
+      const a = list.links.get(now);
       a.setAttribute('aria-current', 'true');
       let li = a.parentElement;
       while (li && li !== toc) { if (li.tagName === 'LI') li.classList.add('open'); li = li.parentElement; }
       const box = toc.getBoundingClientRect(), r = a.getBoundingClientRect();
       if (r.top < box.top + 20 || r.bottom > box.bottom - 20) toc.scrollTop += r.top - box.top - box.height / 3;
     };
+    const useList = (box) => { list = lists.get(box); current = null; toc.replaceChildren(list.top); };
+    useList(docs[0] || $('main'));
+
     let queued = false;
     addEventListener('scroll', () => {
       if (queued) return;
       queued = true;
       requestAnimationFrame(() => { queued = false; spy(); });
     }, { passive: true });
-    spy();
+
+    // 탭: 주소의 # 뒤에 적힌 문서나 절이 들어 있는 문서 하나만 보여 준다
+    if (docs.length) {
+      const siteTitle = document.title;
+      let shown = null;
+      const route = () => {
+        const target = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+        const doc = (target && target.closest('article.doc')) || shown || docs[0];
+        if (doc !== shown) {
+          shown = doc;
+          docs.forEach((d) => { d.hidden = d !== doc; });
+          markNav($(`a[href="gdd.html#${doc.id}"]`, nav));
+          document.title = `${doc.dataset.title} · ${siteTitle}`;
+          useList(doc);
+          draw();
+        }
+        if (target && target !== doc) target.scrollIntoView(); else scrollTo(0, 0);
+        spy();
+      };
+      addEventListener('hashchange', route);
+      // 같은 주소를 다시 누르면 hashchange가 일어나지 않으므로 직접 옮긴다
+      document.addEventListener('click', (e) => {
+        const a = e.target.closest('a[href*="#"]');
+        if (a && a.href === location.href) route();
+      });
+      addEventListener('DOMContentLoaded', route);
+    } else spy();
 
     const btn = $('.menu-btn');
     const setOpen = (on) => { document.body.classList.toggle('toc-open', on); btn.setAttribute('aria-expanded', on); };
@@ -70,39 +108,31 @@
     addEventListener('keydown', (e) => { if (e.key === 'Escape') setOpen(false); });
   }
 
-  // 2) 미완성 항목 집계
-  const summary = $('.doc-summary');
-  if (summary) {
-    // 표기를 설명하는 표(.legend) 안의 것은 세지 않는다
-    const n = (c) => $$('main .' + c).filter((e) => !e.closest('.legend')).length;
-    const parts = [['정하지 않음', n('status-tbd') + n('status-wip')], ['검토 필요', n('status-review')], ['임의 제안값', n('arb')]];
-    summary.textContent = parts.filter((p) => p[1]).map((p) => `${p[0]} ${p[1]}`).join(' · ') || '미완성 항목 없음';
-  }
-
-  // 3) 다이어그램
+  // 2) 다이어그램: 숨은 탭의 것은 크기를 잴 수 없으므로, 탭이 보일 때 그린다
   const diagrams = $$('.mermaid');
   diagrams.forEach((d) => { d.dataset.src = d.textContent; });
-  function draw() {
-    if (!window.mermaid || !diagrams.length) return;
-    diagrams.forEach((d) => { d.removeAttribute('data-processed'); d.textContent = d.dataset.src; });
+  function draw(again) {
+    if (!window.mermaid) return;
+    if (again) diagrams.forEach((d) => { d.removeAttribute('data-processed'); d.textContent = d.dataset.src; });
+    const nodes = diagrams.filter((d) => !d.dataset.processed && !d.closest('[hidden]'));
+    if (!nodes.length) return;
     window.mermaid.initialize({ startOnLoad: false, securityLevel: 'strict', theme: isDark() ? 'dark' : 'neutral', fontFamily: 'inherit' });
-    window.mermaid.run({ nodes: diagrams }).then(() => {
+    window.mermaid.run({ nodes }).then(() => {
       // 좁은 화면에서 글자가 너무 작아지지 않게 하고, 넘치면 옆으로 밀어 본다
-      $$('.mermaid svg').forEach((svg) => { svg.style.minWidth = Math.min(parseFloat(svg.style.maxWidth) || 640, 640) + 'px'; });
+      nodes.forEach((d) => { const svg = $('svg', d); if (svg) svg.style.minWidth = Math.min(parseFloat(svg.style.maxWidth) || 640, 640) + 'px'; });
     }).catch((e) => console.error('다이어그램 오류', e));
   }
-  addEventListener('DOMContentLoaded', () => (document.fonts ? document.fonts.ready : Promise.resolve()).then(draw));
 
-  // 4) 밝기
+  // 3) 밝기
   $('.theme-btn').addEventListener('click', () => {
     const next = isDark() ? 'light' : 'dark';
     document.documentElement.dataset.theme = next;
     try { localStorage.setItem('gdd-theme', next); } catch (e) { /* 저장 못 해도 이번 화면에는 적용된다 */ }
-    draw();
+    draw(true);
     dispatchEvent(new Event('gdd-theme'));
   });
 
-  // 5) 전체 문서 검색
+  // 4) 전체 문서 검색
   const dlg = document.createElement('dialog');
   dlg.className = 'search';
   dlg.setAttribute('aria-label', '전체 문서 검색');
@@ -138,7 +168,7 @@
         if (!words.every((w) => title.includes(w) || body.includes(w))) continue;
         let score = 0;
         words.forEach((w) => { if (title.includes(w)) score += 20; score += Math.min(body.split(w).length - 1, 8); });
-        if (e.u.includes('#changes')) score -= 15;
+        if (e.u.endsWith('-changes')) score -= 15;
         hits.push([score, e]);
       }
       hits.sort((a, b) => b[0] - a[0]);
@@ -174,7 +204,7 @@
     if (e.key === '/' || ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k')) { e.preventDefault(); if (homeInput) homeInput.focus(); else open(); }
   });
 
-  // 6) 에셋 리스트: 모두 펼치기, 접기, 만들어야 할 것만 보기
+  // 5) 에셋 리스트: 모두 펼치기, 접기, 만들어야 할 것만 보기
   const dirs = $$('.asset-dir');
   const openTarget = () => { const d = dirs.find((x) => x.id === location.hash.slice(1)); if (d) { d.open = true; d.scrollIntoView(); } };
   openTarget();

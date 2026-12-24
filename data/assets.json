@@ -3,8 +3,8 @@
 "groups": [
 {"id": "sound", "title": "소리", "folders": [
   {"path": "Content/Audio", "name": "소리", "files": [
-    ["MP_themesong.mp3", "시작 화면 음악 (원본 파일)", "적용 완료"],
-    ["MP_themesong.uasset", "시작 화면 음악", "적용 완료"],
+    ["MP_themesong.mp3", "시작 화면 음악 (원본 파일)", "제작 완료 · 미적용"],
+    ["MP_themesong.uasset", "시작 화면 음악", "제작 완료 · 미적용"],
     ["ambience.uasset", "방 배경음", "적용 완료"],
     ["ambience.wav", "방 배경음 (원본 파일)", "적용 완료"],
     ["bird.uasset", "새소리", "제작 완료 · 미적용"],

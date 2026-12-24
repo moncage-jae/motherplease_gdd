@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>마더 플리즈 통합 기획서 v1.0.0</title>
-<meta name="description" content="MOTHER. PLEASE의 이야기, 조작, 미니게임, 화면, 아트, 소리와 개발 현황을 담은 통합 기획서입니다.">
+<title>마더 플리즈 기획서</title>
+<meta name="description" content="MOTHER. PLEASE의 게임 소개서, 시나리오 기획서, 디자인 바이블, 시스템 기획서와 에셋 리스트입니다.">
 <meta name="robots" content="noindex">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -13,37 +13,17 @@
 </head>
 <body data-root="" data-page="gdd">
 <a class="skip" href="#main">본문으로 건너뛰기</a>
-<header class="topbar"><button class="icon-btn menu-btn" type="button" aria-label="목차 열기" aria-expanded="false" aria-controls="toc">☰</button><a class="brand" href="index.html"><img class="brand-mark" src="assets/icon.svg" alt="첫 화면" width="24" height="24">마더 플리즈 기획서</a><nav class="docs-nav" aria-label="문서"><a href="gdd.html" aria-current=page>통합 기획서</a><a href="assets.html">에셋 리스트</a></nav><button class="search-btn" type="button" aria-haspopup="dialog"><span>검색</span><kbd>/</kbd></button><button class="icon-btn theme-btn" type="button" aria-label="밝기 바꾸기"></button></header>
+<header class="topbar"><button class="icon-btn menu-btn" type="button" aria-label="목차 열기" aria-expanded="false" aria-controls="toc">☰</button><a class="brand" href="index.html"><img class="brand-mark" src="assets/icon.svg" alt="첫 화면" width="24" height="24">마더 플리즈 기획서</a><nav class="docs-nav" aria-label="문서"><a href="gdd.html#intro">게임 소개서</a><a href="gdd.html#scenario">시나리오 기획서</a><a href="gdd.html#design">디자인 바이블</a><a href="gdd.html#system">시스템 기획서</a><a href="assets.html">에셋 리스트</a></nav><button class="search-btn" type="button" aria-haspopup="dialog"><span>검색</span><kbd>/</kbd></button><button class="icon-btn theme-btn" type="button" aria-label="밝기 바꾸기"></button></header>
 <div class="layout"><nav id="toc" class="toc" aria-label="이 문서의 목차"></nav>
-<main id="main"><header class="doc-head"><h1>마더 플리즈 통합 기획서 <span class="ver">v1.0.0</span></h1><p class="lede">온몸이 마비된 소년이 되어 어머니의 '치료'에서 살아남는 1인칭 공포 게임, MOTHER. PLEASE의 기획서.</p>
-<div class="doc-meta"><span class="version">v1.0.0</span><span class="doc-date">2026-12-24</span><span class="doc-author">재현</span><span class="doc-summary">정하지 않음 32 · 검토 필요 12</span></div>
-<div class="doc-tools"><a href="#s17">개발 현황</a><a href="#s18">미정 항목</a><a href="#changes">변경 이력</a></div></header>
+<main id="main">
+<article class="doc" id="intro" data-title="게임 소개서">
+<header class="doc-head"><h1>게임 소개서 <span class="ver">v1.3.0</span></h1><p class="lede">온몸이 마비된 소년이 되어 어머니의 치료에서 살아남는 1인칭 공포 게임, MOTHER. PLEASE를 소개한다.</p>
+<div class="doc-meta"><span class="version">v1.3.0</span><span class="doc-date">2026-12-24</span><span class="doc-author">재현</span><span class="doc-summary">정하지 않음 5</span></div>
+<div class="doc-tools"><a href="#intro-changes">변경 이력</a></div></header>
 <section>
-<h2 id="s0">0. 문서 개요</h2>
-<p>MOTHER. PLEASE의 게임 내용, 규칙, 화면, 아트, 소리와 현재 개발 상태를 한곳에 모은 문서다. 1장부터 16장까지는 만들어야 할 게임의 모습을 적고, <a class="xref" href="#s17">17</a>장은 지금 게임이 어디까지 만들어졌는지 적는다.</p>
-<h3 id="s0-1">0.1 표기</h3>
-<div class="legend">
-<div class="table-wrapper"><table><thead><tr><th>표시</th><th>뜻</th></tr></thead><tbody>
-<tr><td><span class="status status-tbd">[TBD]</span></td><td>정하지 않았다</td></tr>
-<tr><td><span class="status status-wip">[WIP]</span></td><td>작업 중이다</td></tr>
-<tr><td><span class="status status-review">[검토필요]</span></td><td>적었지만 확인이 필요하다</td></tr>
-</tbody></table></div>
-</div>
-<h3 id="s0-2">0.2 용어</h3>
-<div class="table-wrapper"><table><thead><tr><th>용어</th><th>뜻</th></tr></thead><tbody>
-<tr><td>챕터</td><td>이야기의 큰 단위. 저장, 챕터 선택, 인트로 화면의 기준이다</td></tr>
-<tr><td>스텝</td><td>챕터를 이루는 한 단계. 대사 묶음, 연출 시퀀스, 미니게임, 화면 중 하나다</td></tr>
-<tr><td>대사 블록</td><td>한 번에 이어서 나오는 대사 묶음. 이름(블록 ID)으로 부른다</td></tr>
-<tr><td>시퀀스</td><td>언리얼 시퀀서로 만든 연출. 어머니의 움직임과 소리를 담는다</td></tr>
-<tr><td>체크포인트</td><td>자동 저장이 일어나고, 이어하기와 미니게임 실패 때 돌아오는 지점</td></tr>
-<tr><td>미니게임 0 / 1 / 2</td><td>나비 찾기 / 버튼 누르기 / 손 뿌리치기. 각각 챕터 1, 2, 3에 나온다</td></tr>
-</tbody></table></div>
-</section>
-
-<section>
-<h2 id="s1">1. 게임 개요</h2>
+<h2 id="intro-1">1. 게임 개요</h2>
 <p><img src="assets/img/art/logo.png" alt="원 안에 삼각형과 MOTHER PLEASE 글자를 넣은 붉은 로고" width="187" height="184" loading="lazy"></p>
-<h3 id="s1-1">1.1 기본 정보</h3>
+<p>어머니의 사랑은 깊고 헤아릴 수 없다.</p>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>제목</td><td>MOTHER. PLEASE</td></tr>
 <tr><td>장르</td><td>1인칭 공포 · 시뮬레이션</td></tr>
@@ -56,43 +36,115 @@
 <tr><td>구성</td><td>챕터 5개. 챕터 1~3이 데모 범위다</td></tr>
 <tr><td>제작</td><td>KUMAMARU STUDIO</td></tr>
 </tbody></table></div>
-<h3 id="s1-2">1.2 플레이어가 하는 일</h3>
-<p>플레이어는 온몸이 마비된 16세 소년 토마스다. 눈을 움직이고, 챕터 2부터는 왼팔을 아주 천천히 움직인다. 침대를 떠날 수 없다. 유일한 간병인인 어머니가 아들을 고치려고 들여오는 '치료'에서 살아남는 것이 목표다.</p>
-<div class="table-wrapper"><table><thead><tr><th>경험</th><th>만드는 방법</th></tr></thead><tbody>
-<tr><td>느린 조작의 긴장감</td><td>팔은 1초에 1cm만 움직인다. 위험이 눈앞에 있어도 서두를 수 없다 (<a class="xref" href="#s9-2">9.2</a>)</td></tr>
-<tr><td>무력감</td><td>말할 수 없고 침대를 벗어날 수 없다. 화면에 체력이나 남은 시간이 나오지 않는다 (<a class="xref" href="#s13-7">13.7</a>)</td></tr>
-<tr><td>어머니가 무너지는 과정</td><td>치료가 실패할 때마다 어머니는 다음 방법에 더 매달린다. 의료기기에서 종교로 옮겨 간다 (<a class="xref" href="#s4-2">4.2</a>)</td></tr>
-</tbody></table></div>
-<h3 id="s1-3">1.3 지키는 원칙</h3>
-<div class="table-wrapper"><table><thead><tr><th>원칙</th><th>지키는 법</th></tr></thead><tbody>
-<tr><td>악인이 없는 공포</td><td>어머니는 아들을 사랑하고 살리려 한다. 해치려는 의도로 연출하지 않는다</td></tr>
-<tr><td>점프스케어 없음</td><td>갑자기 튀어나오는 연출 대신 평범한 방이 조금씩 어긋나는 모습을 보인다</td></tr>
-<tr><td>다가오는 것을 피할 수 없음</td><td>위협이 움직이고 플레이어는 누워 있다. 도망치는 조작을 넣지 않는다</td></tr>
-<tr><td>첫인상은 따뜻한 방</td><td>챕터 1의 방은 위협적으로 보이지 않게 한다</td></tr>
-</tbody></table></div>
-<h3 id="s1-4">1.4 참고 작품</h3>
-<div class="table-wrapper"><table><thead><tr><th>작품</th><th>가져오는 것</th></tr></thead><tbody>
-<tr><td>The Longing</td><td>극도로 느린 이동과 기다림 자체를 플레이로 삼는 방식</td></tr>
-<tr><td>Arrow Key Error</td><td>벌어지는 일에 대처할 수 없는 수동적인 플레이</td></tr>
-<tr><td>Visage</td><td>어두운 복도 너머로 보이는 불빛, 평범한 가구와 이상한 사건의 공존</td></tr>
-<tr><td>What Remains of Edith Finch</td><td>움직일 수 없는 고정 시점에서 물건을 바라보는 장면</td></tr>
-<tr><td>Layers of Fear</td><td>채도가 낮은 오래된 집 안의 조명</td></tr>
-</tbody></table></div>
-<h3 id="s1-5">1.5 전체 흐름</h3>
-<div class="mermaid">
-flowchart LR
-  A["챕터 1 · 붉은 나비"] --> B["챕터 2 · 엄마.제발"]
-  B --> C["챕터 3 · 솟구치는 악"]
-  C --> D["챕터 4 · 양귀비와 호수"]
-  D --> E["챕터 5 · 바르바탄"]
-  E --> F["결말"]
-</div>
-<p>갈림길 없이 순서대로 진행한다. 미니게임에 실패하면 가까운 체크포인트에서 다시 하고, 이야기가 갈라지지 않는다.</p>
 </section>
 
 <section>
-<h2 id="s2">2. 세계관</h2>
-<h3 id="s2-1">2.1 시대와 장소</h3>
+<h2 id="intro-2">2. 플레이 목표</h2>
+<p>플레이어는 온몸이 마비된 소년 토마스다. 겨우 움직일 수 있는 것은 왼손뿐이다. 유일한 간병인은 어머니다. 어머니가 아들을 고치려고 들여오는 '치료'에서 살아남아 결말에 도달하는 것이 목표다.</p>
+</section>
+
+<section>
+<h2 id="intro-3">3. 주고자 하는 경험</h2>
+<div class="table-wrapper"><table><thead><tr><th>경험</th><th>만드는 방법</th></tr></thead><tbody>
+<tr><td>느린 조작의 긴장감</td><td>위험이 눈앞에 있어도 서두를 수 없다. 팔을 옮기는 데 시간이 걸린다</td></tr>
+<tr><td>무력감</td><td>말할 수 없고 침대를 벗어날 수 없다. 할 수 있는 대처가 늘 소극적이다</td></tr>
+<tr><td>어머니가 무너지는 과정</td><td>치료가 실패할 때마다 어머니는 다음 방법에 더 매달린다</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="intro-4">4. 게임 플로우</h2>
+<p>갈림길이 없는 선형 구조다. 챕터를 순서대로 지나며 어머니의 정신이 무너지는 과정을 지켜본다. 챕터의 제목과 사건은 <a class="xref" href="#scenario-4-1">시나리오 기획서 4.1</a>에 있다.</p>
+<div class="mermaid">
+flowchart LR
+  A["치료"] --> B["벗어나기"]
+  B --> C["다음 치료"]
+  C --> D["벗어나기"]
+  D --> E["결말"]
+</div>
+</section>
+
+<section>
+<h2 id="intro-5">5. 조작</h2>
+<p>누운 채로 할 수 있는 일은 세 가지다. 키와 속도의 정확한 값은 <a class="xref" href="#system-2">시스템 기획서 2</a>장에서 정한다.</p>
+<div class="table-wrapper"><table><thead><tr><th>할 수 있는 일</th><th>설명</th></tr></thead><tbody>
+<tr><td>시선 옮기기</td><td>나비를 찾는 장면에서 마우스로 눈동자를 잡고 끌어 둘러본다</td></tr>
+<tr><td>왼팔 옮기기</td><td>방향키로 왼팔을 앞뒤, 좌우로 아주 천천히 옮긴다</td></tr>
+<tr><td>만지기</td><td>손이 닿은 물건을 E 키로 누른다</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="intro-6">6. 치료</h2>
+<p>치료 장면은 왼손과 시선으로 푸는 미니게임이다. 느리게 진행되고, 한순간에 끝나는 게임오버 대신 조금씩 나빠지는 상황으로 압박한다. 규칙은 <a class="xref" href="#system-4">시스템 기획서 4</a>장에 있다. 게임에 들어 있는 것은 챕터 1과 2의 미니게임이다.</p>
+<div class="table-wrapper"><table><thead><tr><th>챕터</th><th>플레이어가 마주하는 것</th><th>미니게임</th></tr></thead><tbody>
+<tr><td>챕터 1</td><td>혼자 남은 오후의 지루함</td><td>창가의 나비를 눈으로 좇는다</td></tr>
+<tr><td>챕터 2</td><td>과열된 온열 치료기</td><td>손을 리모컨까지 옮겨 기계를 멈춘다</td></tr>
+<tr><td>챕터 3</td><td>십자가 목걸이를 노리는 검은 손</td><td>왼손으로 손을 뿌리친다</td></tr>
+<tr><td>챕터 4</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="status status-tbd">[TBD]</span></td></tr>
+<tr><td>챕터 5</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="status status-tbd">[TBD]</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="intro-7">7. 차별점 · 느림의 미학</h2>
+<p>공포 게임의 다수는 추격, 숨기, 점프스케어로 순간적인 판단을 요구한다. 이 게임은 모든 것이 느리다. 느리기 때문에 플레이어가 공포에 빠져들 시간이 충분하다. 공포 게임의 슬로푸드를 목표로 한다.</p>
+<div class="table-wrapper"><table><thead><tr><th>비교 대상</th><th>공포를 만드는 방식</th></tr></thead><tbody>
+<tr><td>Escape the Backrooms</td><td>점프스케어, 추격</td></tr>
+<tr><td>Poppy Playtime 3</td><td>숨기, 추격</td></tr>
+<tr><td>DEVOUR</td><td>협동 추격 생존</td></tr>
+<tr><td>Phasmophobia</td><td>협동 추리. 중요한 순간에는 추격을 쓴다</td></tr>
+<tr><td>MOTHER. PLEASE</td><td>피할 수 없는 상황을 느리게 겪는다</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="intro-8">8. 차별점 · 수동적 플레이</h2>
+<p>공포는 튀어나오는 귀신이나 쫓아오는 좀비에게서만 생기지 않는다. 거대한 존재나 끝이 보이지 않는 바다 앞에서도 사람은 무력감과 공포를 느낀다. 플레이어는 악신에게 물들어 가는 어머니를 마주하지만 도망칠 수도, 소리를 지를 수도 없다. 어찌할 수 없는 악이 다가오는 과정을 끝까지 지켜본다.</p>
+</section>
+
+<section>
+<h2 id="intro-9">9. 참고 작품과 에스테틱</h2>
+<div class="table-wrapper"><table><thead><tr><th>작품</th><th>가져오는 것</th></tr></thead><tbody>
+<tr><td>The Longing</td><td>목표에 느리게 다가가는 플레이</td></tr>
+<tr><td>Arrow Key Error</td><td>벌어지는 일에 대처할 수 없는 수동적인 플레이</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>요소</th><th>의도</th></tr></thead><tbody>
+<tr><td>면이 적은 3D 모델</td><td>불쾌한 골짜기를 만들고 과거의 시대를 간접적으로 나타낸다</td></tr>
+<tr><td>낮은 채도</td><td>공포 분위기를 만든다. 피가 나오거나 고조되는 장면에만 높은 채도를 쓴다</td></tr>
+<tr><td>1950년대 미국 가정</td><td>화려한 무늬와 옷차림을 게임의 분위기와 대비시킨다</td></tr>
+</tbody></table></div>
+<p>화면을 만드는 규칙은 <a class="xref" href="#design-4">디자인 바이블 4</a>장부터 정한다.</p>
+</section>
+<section>
+<h2 id="intro-changes">변경 이력</h2>
+<details class="rules"><summary>변경 이력 표</summary>
+<div class="table-wrapper"><table><thead><tr><th>버전</th><th>구분</th><th>항목</th><th>기존 내용</th><th>변경 내용</th><th>비고</th></tr></thead><tbody>
+<tr><td>v1.3.0</td><td>수정</td><td>플레이타임과 가격</td><td>400분 이상, 9,000원</td><td>3시간, 12,000원</td><td>더 나중에 쓴 시스템 기획서의 값</td></tr>
+<tr><td>v1.3.0</td><td>수정</td><td>치료 미니게임</td><td>코드 뽑기, 거머리 내쫓기, 손 들기, 신고하기</td><td>나비 찾기, 버튼 누르기, 손 뿌리치기. 챕터 4와 5는 미정</td><td>대사와 게임에 맞춤</td></tr>
+<tr><td>v1.3.0</td><td>수정</td><td>상호작용 입력</td><td>마우스 휠</td><td>E 키</td><td>게임에 맞춤</td></tr>
+<tr><td>v1.3.0</td><td>추가</td><td>시선 조작</td><td>없음</td><td>마우스로 눈동자를 끈다</td><td>게임에 맞춤</td></tr>
+</tbody></table></div>
+</details>
+</section>
+</article>
+<article class="doc" id="scenario" data-title="시나리오 기획서">
+<header class="doc-head"><h1>시나리오 기획서 <span class="ver">v2.0.0</span></h1><p class="lede">세계관, 인물, 챕터별 장면과 대사를 정한다.</p>
+<div class="doc-meta"><span class="version">v2.0.0</span><span class="doc-date">2026-12-24</span><span class="doc-author">재현</span><span class="doc-summary">정하지 않음 9 · 검토 필요 2</span></div>
+<div class="doc-tools"><a href="#scenario-6">대사</a><a href="#scenario-8">미정 항목</a><a href="#scenario-changes">변경 이력</a></div></header>
+<section>
+<h2 id="scenario-1">1. 문서 개요</h2>
+<p>세계관, 인물, 서사, 챕터별 장면, 대사를 정한다. 조작과 판정 규칙은 <a class="xref" href="#system">시스템 기획서</a>, 화면의 모습은 <a class="xref" href="#design">디자인 바이블</a>에서 정한다. 장면이 게임에 들어갔는지는 <a class="xref" href="#system-10">시스템 기획서 10</a>장에서 확인한다.</p>
+<div class="table-wrapper"><table><thead><tr><th>표시</th><th>뜻</th></tr></thead><tbody>
+<tr><td><span class="status status-tbd">[TBD]</span></td><td>정하지 않았다</td></tr>
+<tr><td><span class="status status-wip">[WIP]</span></td><td>작업 중이다</td></tr>
+<tr><td><span class="status status-review">[검토필요]</span></td><td>적었지만 확인이 필요하다</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="scenario-2">2. 세계관</h2>
+<h3 id="scenario-2-1">2.1 시대와 장소</h3>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>시대</td><td>1955년. 전쟁이 끝난 지 10년이 지났다</td></tr>
 <tr><td>장소</td><td>미국 시골의 2층 단독주택. 게임은 2층에 있는 토마스의 침실에서만 진행한다</td></tr>
@@ -100,14 +152,14 @@ flowchart LR
 <tr><td>의료 환경</td><td>현대 의학이 도시를 중심으로 퍼지던 때다. 시골에는 민간요법과 종교가 함께 남아 있다</td></tr>
 <tr><td>집 안의 물건</td><td>삼촌 행크가 보낸 자동응답기, 텔레비전, 의료기기가 있다. 이웃집에서는 보기 어려운 물건이다</td></tr>
 </tbody></table></div>
-<h3 id="s2-2">2.2 지난 일</h3>
+<h3 id="scenario-2-2">2.2 지난 일</h3>
 <div class="table-wrapper"><table><thead><tr><th>때</th><th>일어난 일</th></tr></thead><tbody>
 <tr><td>1942년 여름</td><td>이름 모를 열병으로 토마스의 아버지가 죽는다. 토마스는 세 살이다</td></tr>
 <tr><td>1942년 가을</td><td>토마스도 열병에 걸린다. 살아남지만 온몸이 마비된다</td></tr>
 <tr><td>전쟁이 끝난 뒤</td><td>행크가 묘지에 들른 뒤 아시아로 떠난다. 돈과 물건을 계속 보낸다</td></tr>
 <tr><td>1955년</td><td>애니가 토마스를 돌본 지 13년째다. 게임이 시작된다</td></tr>
 </tbody></table></div>
-<h3 id="s2-3">2.3 바르바탄</h3>
+<h3 id="scenario-2-3">2.3 바르바탄</h3>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>정체</td><td>피의 공물과 어둠의 의식으로 숭배받던 고대의 악신</td></tr>
 <tr><td>지금 상태</td><td>추종자를 거의 잃고 극도로 약해졌다. 낡은 책과 유적에만 흔적이 남아 있다</td></tr>
@@ -118,11 +170,33 @@ flowchart LR
 <tr><td>모습</td><td>챕터 3의 손 말고는 <span class="status status-tbd">[TBD]</span></td></tr>
 <tr><td>막는 것</td><td>신부가 축성한 십자가 목걸이. 목걸이가 있으면 손이 토마스를 잡지 못한다</td></tr>
 </tbody></table></div>
+<h3 id="scenario-2-4">2.4 애니를 고른 이유</h3>
+<p>약해진 바르바탄에게 애니는 수백 년 만에 나타난 기회다. 아들을 살리겠다는 강한 욕망이 있고, 그 헌신을 조금만 비틀면 자신에게 향하게 할 수 있다. 바르바탄은 서두르지 않는다. 치료가 실패할 때마다 성공처럼 보이는 순간을 만들어 애니의 믿음을 키운다.</p>
+<p>바르바탄이 애니를 타락시킨 것이 아니다. 애니의 절박함을 찾아내고 방향을 조금 틀었을 뿐이다.</p>
+<h3 id="scenario-2-5">2.5 바르바탄을 보여 주는 원칙</h3>
+<div class="table-wrapper"><table><thead><tr><th>원칙</th><th>내용</th></tr></thead><tbody>
+<tr><td>토마스만 안다</td><td>애니는 바르바탄을 보거나 듣지 못한다</td></tr>
+<tr><td>조금씩 드러난다</td><td>애니의 종교적 확신이 강해질수록 또렷해진다</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>챕터</th><th>드러나는 모습</th></tr></thead><tbody>
+<tr><td>챕터 1</td><td>TV에 스치는 의식 장면</td></tr>
+<tr><td>챕터 2</td><td>없음</td></tr>
+<tr><td>챕터 3</td><td>알아듣기 어려운 목소리, 안개, 검은 손</td></tr>
+<tr><td>챕터 4</td><td>이름을 부르는 또렷한 목소리</td></tr>
+<tr><td>챕터 5</td><td>애니와 겹쳐 보인다. 사라지지 않는다</td></tr>
+</tbody></table></div>
+<h3 id="scenario-2-6">2.6 행크가 보낸 물건</h3>
+<div class="table-wrapper"><table><thead><tr><th>물건</th><th>이야기에서 하는 일</th></tr></thead><tbody>
+<tr><td>자동응답기</td><td>행크의 목소리를 들려준다</td></tr>
+<tr><td>텔레비전</td><td>의식 장면이 저절로 나온다</td></tr>
+<tr><td>온열 치료기 THERMACORE-3000</td><td>챕터 2의 위협이다</td></tr>
+<tr><td>링거</td><td>토마스의 의료 환경을 보여 준다</td></tr>
+</tbody></table></div>
 </section>
 
 <section>
-<h2 id="s3">3. 인물</h2>
-<h3 id="s3-1">3.1 토마스 칼드웰</h3>
+<h2 id="scenario-3">3. 인물</h2>
+<h3 id="scenario-3-1">3.1 토마스 칼드웰</h3>
 <p><img src="assets/img/prop/tomas_noarm.jpg" alt="마른 소년 토마스의 3D 모델" width="192" height="192" loading="lazy"></p>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>역할</td><td>플레이어. 1인칭 시점의 주인공</td></tr>
@@ -133,7 +207,7 @@ flowchart LR
 <tr><td>대사</td><td>전부 속마음이다. 소리 없이 글자로만 나온다</td></tr>
 <tr><td>화면에 보이는 몸</td><td>침대 위의 발끝과 왼팔</td></tr>
 </tbody></table></div>
-<h3 id="s3-2">3.2 애니 칼드웰</h3>
+<h3 id="scenario-3-2">3.2 애니 칼드웰</h3>
 <p><img src="assets/img/prop/annie.jpg" alt="토마스의 어머니 애니의 3D 모델 상반신" width="192" height="192" loading="lazy"></p>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>역할</td><td>토마스의 어머니이자 유일한 간병인</td></tr>
@@ -143,7 +217,7 @@ flowchart LR
 <tr><td>외형</td><td>처음에는 단정하다. 챕터가 지날수록 지쳐 보인다</td></tr>
 <tr><td>대사</td><td>음성을 넣는다</td></tr>
 </tbody></table></div>
-<h3 id="s3-3">3.3 행크 칼드웰</h3>
+<h3 id="scenario-3-3">3.3 행크 칼드웰</h3>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>역할</td><td>토마스의 큰아버지. 게임에서는 삼촌이라고 부른다</td></tr>
 <tr><td>나이</td><td>51세</td></tr>
@@ -153,24 +227,24 @@ flowchart LR
 <tr><td>이야기에서 하는 일</td><td>바깥소식을 전하고, 치료기를 보내고, 바르바탄의 유물을 집으로 보낸다</td></tr>
 <tr><td>대사</td><td>음성을 넣는다. 자동응답기를 거친 소리로 들린다</td></tr>
 </tbody></table></div>
-<h3 id="s3-4">3.4 조셉 신부</h3>
+<h3 id="scenario-3-4">3.4 조셉 신부</h3>
 <p>마을 교회의 신부다. 토마스에게 영어를 가르쳤고, 챕터 3에서 토마스가 받는 십자가 목걸이를 축성했다. 챕터 4에서는 애니가 모으는 종교 물건을 걱정한다. 화면에 직접 나오는지는 <span class="status status-tbd">[TBD]</span></p>
-<h3 id="s3-5">3.5 바르바탄의 목소리</h3>
-<p>챕터 3에서 알아듣기 어려운 소리로 시작해 챕터 4에서는 토마스의 이름을 또렷이 부른다. 존재의 설정은 <a class="xref" href="#s2-3">2.3</a>을 따른다. 음성 제작 방식은 <span class="status status-tbd">[TBD]</span></p>
+<h3 id="scenario-3-5">3.5 바르바탄의 목소리</h3>
+<p>챕터 3에서 알아듣기 어려운 소리로 시작해 챕터 4에서는 토마스의 이름을 또렷이 부른다. 존재의 설정은 <a class="xref" href="#scenario-2-3">2.3</a>을 따른다. 음성 제작 방식은 <span class="status status-tbd">[TBD]</span></p>
 </section>
 
 <section>
-<h2 id="s4">4. 이야기 구성</h2>
-<h3 id="s4-1">4.1 챕터 목록</h3>
-<div class="table-wrapper"><table><thead><tr><th>그림</th><th>번호</th><th>제목</th><th>영문 제목</th><th>중심 사건</th><th>미니게임</th></tr></thead><tbody>
-<tr><td class="pic"><img src="assets/img/art/chapter1.jpg" alt="붉은 나비" width="256" height="238" loading="lazy"></td><td>챕터 1</td><td>붉은 나비</td><td>Red Butterfly</td><td>평범한 오후, 혼자 남은 방에서 나비를 좇는다</td><td><a class="xref" href="#s5-3">5.3</a></td></tr>
-<tr><td class="pic"><img src="assets/img/art/chapter2.jpg" alt="붉은 배경 앞의 검은 손" width="256" height="238" loading="lazy"></td><td>챕터 2</td><td>엄마.제발</td><td>Mother. Please</td><td>온열 치료기가 과열되고 손이 처음 움직인다</td><td><a class="xref" href="#s6-3">6.3</a></td></tr>
-<tr><td class="pic"><img src="assets/img/art/chapter3.jpg" alt="붉게 달아오른 치료기의 열선" width="256" height="238" loading="lazy"></td><td>챕터 3</td><td>솟구치는 악</td><td>Scorching Evil</td><td>목소리가 들리고 검은 손이 십자가를 노린다</td><td><a class="xref" href="#s7-3">7.3</a></td></tr>
-<tr><td class="pic"><img src="assets/img/art/chapter4.jpg" alt="마법진이 그려진 낡은 책" width="256" height="238" loading="lazy"></td><td>챕터 4</td><td>양귀비와 호수</td><td>Poppy and Lake</td><td>방이 종교 물건으로 채워지고 목소리가 이름을 부른다</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td class="pic">미제작</td><td>챕터 5</td><td>바르바탄</td><td>Barbatan</td><td>결말 (<a class="xref" href="#s4-3">4.3</a>)</td><td><span class="status status-tbd">[TBD]</span></td></tr>
+<h2 id="scenario-4">4. 전체 서사 구조</h2>
+<p>이 이야기에는 악인이 없다. 어머니는 진심으로 아들을 살리고 싶었고, 그 마음이 비뚤어져 최악의 결말에 이른다. 플레이어는 어머니를 두려워하면서도 불쌍히 여긴다.</p>
+<h3 id="scenario-4-1">4.1 챕터 목록</h3>
+<div class="table-wrapper"><table><thead><tr><th>그림</th><th>번호</th><th>제목</th><th>영문 제목</th><th>중심 사건</th></tr></thead><tbody>
+<tr><td class="pic"><img src="assets/img/art/chapter1.jpg" alt="붉은 나비" width="256" height="238" loading="lazy"></td><td>챕터 1</td><td>붉은 나비</td><td>Red Butterfly</td><td>평범한 오후, 혼자 남은 방에서 나비를 좇는다</td></tr>
+<tr><td class="pic"><img src="assets/img/art/chapter3.jpg" alt="붉게 달아오른 치료기의 열선" width="256" height="238" loading="lazy"></td><td>챕터 2</td><td>엄마.제발</td><td>Mother. Please</td><td>온열 치료기가 과열되고 손이 처음 움직인다</td></tr>
+<tr><td class="pic"><img src="assets/img/art/chapter2.jpg" alt="붉은 배경 앞의 검은 손" width="256" height="238" loading="lazy"></td><td>챕터 3</td><td>솟구치는 악</td><td>Scorching Evil</td><td>목소리가 들리고 검은 손이 십자가를 노린다</td></tr>
+<tr><td class="pic"><img src="assets/img/art/chapter4.jpg" alt="마법진이 그려진 낡은 책" width="256" height="238" loading="lazy"></td><td>챕터 4</td><td>양귀비와 호수</td><td>Poppy and Lake</td><td>방이 종교 물건으로 채워지고 목소리가 이름을 부른다</td></tr>
+<tr><td class="pic">미제작</td><td>챕터 5</td><td>바르바탄</td><td>Barbatan</td><td>결말</td></tr>
 </tbody></table></div>
-<p>챕터 2와 3의 그림은 내용이 서로 바뀐 것으로 보인다. 열선 그림은 챕터 2의 치료기를, 손 그림은 챕터 3의 검은 손을 나타낸다. <span class="status status-review">[검토필요]</span></p>
-<h3 id="s4-2">4.2 인물의 변화</h3>
+<h3 id="scenario-4-2">4.2 인물의 변화</h3>
 <div class="table-wrapper"><table><thead><tr><th>챕터</th><th>어머니의 상태</th><th>어머니의 방법</th><th>바르바탄</th><th>토마스의 감정</th></tr></thead><tbody>
 <tr><td>챕터 1</td><td>안정. 교회에 쿠키를 구워 간다</td><td>일상적인 돌봄</td><td>고장 난 TV에 의식 장면이 스친다</td><td>지루함, 체념</td></tr>
 <tr><td>챕터 2</td><td>희망. 이번에는 나을 거라 믿는다</td><td>군용 온열 치료기</td><td>나타나지 않는다</td><td>공포, 살고 싶은 의지</td></tr>
@@ -179,7 +253,7 @@ flowchart LR
 <tr><td>챕터 5</td><td>확신. 차분하다</td><td>신의 뜻이라 믿는 마지막 치료</td><td>완전히 드러난다</td><td>체념과 사랑</td></tr>
 </tbody></table></div>
 <p>토마스가 스스로 기계를 멈췄다는 사실을 어머니는 모른다. 어머니는 기계가 마지막 순간에 고장 났다고 믿고 신에게 감사한다. 이 오해가 종교로 기우는 출발점이다.</p>
-<h3 id="s4-3">4.3 결말</h3>
+<h3 id="scenario-4-3">4.3 결말</h3>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
 <tr><td>유형</td><td>비극. 희망이 가장 커진 순간에 무너진다</td></tr>
 <tr><td>사건</td><td>토마스가 행크에게 연락하는 데 성공한다. 그때 어머니가 다가온다. 신의 뜻이라 확신하는 어머니의 손에 토마스가 죽는다</td></tr>
@@ -189,44 +263,81 @@ flowchart LR
 <tr><td>남기는 감정</td><td>어머니가 사랑했다는 사실은 부정하지 않는다. 사랑이 비뚤어졌을 뿐이다</td></tr>
 </tbody></table></div>
 <p>챕터 1~4의 대사와 이어지도록 연락 방법과 계기를 다시 짜야 한다. <span class="status status-review">[검토필요]</span></p>
-<h3 id="s4-4">4.4 챕터 진행 방식</h3>
-<p>챕터는 스텝을 순서대로 실행한다. 스텝의 순서와 설정은 챕터 데이터(<code>DA_CH01</code> 등)에 있다.</p>
-<div class="table-wrapper"><table><thead><tr><th>스텝 종류</th><th>하는 일</th></tr></thead><tbody>
-<tr><td>대사 블록</td><td>대사 묶음을 끝까지 보여 준다</td></tr>
-<tr><td>시퀀스</td><td>어머니의 움직임, 카메라, 소리를 재생한다</td></tr>
-<tr><td>미니게임</td><td>미니게임을 시작하고 성공 신호를 기다린다</td></tr>
-<tr><td>화면</td><td>챕터 인트로나 클리어 메뉴를 띄운다</td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>설정</th><th>고를 수 있는 값</th><th>예</th></tr></thead><tbody>
-<tr><td>다음으로 넘어가는 때</td><td>끝난 뒤 · 시작하자마자 · 신호를 받았을 때</td><td>테이프가 도는 동안 행크의 대사가 함께 나온다</td></tr>
-<tr><td>멈추는 때</td><td>스스로 끝날 때 · 지정한 스텝이 끝날 때 · 챕터가 끝날 때</td><td>테이프는 행크의 대사가 끝나면 멈춘다</td></tr>
-<tr><td>반복</td><td>켬 · 끔</td><td>테이프 회전</td></tr>
-<tr><td>체크포인트</td><td>켬 · 끔</td><td>미니게임 시작</td></tr>
-<tr><td>마지막 자세 유지</td><td>켬 · 끔</td><td>어머니가 의자에 앉은 채로 대사가 이어진다</td></tr>
-</tbody></table></div>
 </section>
 
 <section>
-<h2 id="s5">5. 챕터 1 · 붉은 나비</h2>
-<h3 id="s5-1">5.1 장면의 목적</h3>
-<p>방과 인물을 소개하고 시선 조작을 가르친다. 어머니는 평범하고 다정하다. 공포는 마지막에 TV가 저절로 켜지는 순간에만 넣는다.</p>
-<h3 id="s5-2">5.2 진행 순서</h3>
-<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>데이터 이름</th></tr></thead><tbody>
-<tr><td class="n">1</td><td>소리</td><td>배경음을 챕터가 끝날 때까지 반복한다. 새소리를 한 번 낸다</td><td><code>ambience</code>, <code>bird</code></td></tr>
-<tr><td class="n">2</td><td>화면</td><td>챕터 인트로 (<a class="xref" href="#s13-6">13.6</a>)</td><td><code>Intro</code></td></tr>
-<tr><td class="n">3</td><td>대사</td><td>토마스가 오후의 방을 묘사한다</td><td><code>CH01_ROOM_NARRATION</code></td></tr>
-<tr><td class="n">4</td><td>시퀀스</td><td>자동응답기의 테이프가 돈다. 행크의 대사가 끝나면 멈춘다</td><td><code>videotape_sequence1</code></td></tr>
-<tr><td class="n">5</td><td>대사</td><td>행크가 안부를 묻는다. 토마스가 열병과 마비를 떠올린다. 행크가 터널 공사를 자랑한다</td><td><code>CH01_HANK_CALL</code></td></tr>
-<tr><td class="n">6</td><td>시퀀스</td><td>어머니가 들어와 앉는다</td><td><code>Comein1</code></td></tr>
-<tr><td class="n">7</td><td>대사</td><td>토마스가 어머니를 소개하고, 어머니가 교회에 다녀오겠다고 말한다</td><td><code>CH01_MOTHER_ENTER</code>, <code>CH01_MOTHER_CONVERSATION</code></td></tr>
-<tr><td class="n">8</td><td>시퀀스</td><td>어머니가 나간다</td><td><code>goout1</code></td></tr>
-<tr><td class="n">9</td><td>대사</td><td>혼자 남은 토마스가 '쳐다보기' 게임을 시작한다</td><td><code>CH01_MOTHER_EXIT</code></td></tr>
-<tr><td class="n">10</td><td>미니게임</td><td>체크포인트 저장. 미니게임 0 (<a class="xref" href="#s5-3">5.3</a>)</td><td><code>MG0</code></td></tr>
-<tr><td class="n">11</td><td>시퀀스</td><td>TV가 저절로 켜지고 의식 장면이 나온다 (<a class="xref" href="#s5-4">5.4</a>)</td><td><code>TVVideo</code></td></tr>
-<tr><td class="n">12</td><td>대사</td><td>토마스가 놀란 뒤, 할 일이 없어 자기로 한다</td><td><code>MG0_END</code></td></tr>
-<tr><td class="n">13</td><td>시퀀스</td><td>잠드는 연출</td><td>이름 <span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td class="n">14</td><td>화면</td><td>챕터 클리어 메뉴 (<a class="xref" href="#s13-6">13.6</a>)</td><td><code>EndMenu</code></td></tr>
+<h2 id="scenario-5">5. 챕터별 시나리오</h2>
+<h3 id="scenario-5-1">5.1 챕터 1 · 붉은 나비</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>장면 의도</td><td>방과 인물을 소개한다. 따뜻하고 평범하게 시작해야 뒤의 변화가 무섭다</td></tr>
+<tr><td>어머니 상태</td><td>안정되어 있다. 교회에 가져갈 쿠키를 굽고 아들에게 다정하게 말을 건다</td></tr>
+<tr><td>연출 방향</td><td>어머니가 들어와 앉아 이야기하고 나간다. 공포는 마지막에 TV가 저절로 켜지는 순간에만 넣는다</td></tr>
+<tr><td>목표 감정</td><td>지루함과 체념. 이 방이 안전하다는 착각</td></tr>
 </tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>장면</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>새가 지저귀는 오후, 토마스가 방을 바라본다</td></tr>
+<tr><td class="n">2</td><td>행크가 자동응답기로 안부를 묻는다. 토마스가 열병과 마비를 떠올린다. 행크가 터널 공사를 자랑한다</td></tr>
+<tr><td class="n">3</td><td>어머니가 들어와 교회에 다녀오겠다고 말하고 나간다</td></tr>
+<tr><td class="n">4</td><td>혼자 남은 토마스가 '쳐다보기' 게임을 시작해 나비를 좇는다</td></tr>
+<tr><td class="n">5</td><td>TV가 저절로 켜져 의식 장면이 나온다. 토마스가 놀란다</td></tr>
+<tr><td class="n">6</td><td>할 일이 없어진 토마스가 자기로 한다</td></tr>
+</tbody></table></div>
+<h3 id="scenario-5-2">5.2 챕터 2 · 엄마.제발</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>장면 의도</td><td>어머니의 선의가 아들을 죽일 뻔한다. 어머니는 나쁜 뜻이 없고 결과를 모른다</td></tr>
+<tr><td>어머니 상태</td><td>이번에는 나을 거라는 희망에 차 있다</td></tr>
+<tr><td>연출 방향</td><td>온기가 뜨거움으로 바뀌는 과정을 토마스의 속마음으로 끌고 간다. 왼손이 처음 움직이는 순간이 절정이다</td></tr>
+<tr><td>목표 감정</td><td>공포와 살고 싶은 의지</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>장면</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>아래층 인부들의 소리에 잠에서 깬 토마스가 못 보던 기계를 발견한다</td></tr>
+<tr><td class="n">2</td><td>행크가 군용 치료기를 보냈다고 알린다. 토마스가 지난 치료기들의 실패를 떠올린다</td></tr>
+<tr><td class="n">3</td><td>어머니가 THERMACORE-3000을 소개하고 켠다</td></tr>
+<tr><td class="n">4</td><td>어머니가 신부를 모시러 나간다</td></tr>
+<tr><td class="n">5</td><td>기계가 과열된다. 토마스가 마비된 손을 움직여 기계를 멈춘다</td></tr>
+<tr><td class="n">6</td><td>어머니가 신부와 함께 돌아와 토마스를 부른다. 토마스가 정신을 잃는다</td></tr>
+</tbody></table></div>
+<h3 id="scenario-5-3">5.3 챕터 3 · 솟구치는 악</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>장면 의도</td><td>토마스가 바르바탄을 처음 마주한다. 어머니의 신앙과 초자연적 위협이 같은 십자가에서 만난다</td></tr>
+<tr><td>어머니 상태</td><td>자책하면서도 신에게 감사한다. 기계는 버렸다</td></tr>
+<tr><td>연출 방향</td><td>안개가 끼고 방이 어두워진 뒤 손이 다가온다</td></tr>
+<tr><td>목표 감정</td><td>불안. 믿지 않던 토마스가 신을 부르게 된다</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>장면</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>어머니가 살아난 토마스에게 감사 기도를 한다. 토마스가 다시 손을 움직이려 하지만 움직이지 않는다</td></tr>
+<tr><td class="n">2</td><td>어머니가 축성한 십자가 목걸이를 걸어 주고 음식을 가지러 간다</td></tr>
+<tr><td class="n">3</td><td>TV가 다시 저절로 켜진다</td></tr>
+<tr><td class="n">4</td><td>행크가 동굴 유적과 빼돌린 유물 이야기를 한다</td></tr>
+<tr><td class="n">5</td><td>알아들을 수 없는 목소리가 들리고 안개가 낀다</td></tr>
+<tr><td class="n">6</td><td>검은 손이 목걸이를 벗기려 한다. 토마스가 손을 뿌리친다</td></tr>
+<tr><td class="n">7</td><td>어머니가 밥을 가지고 들어온다. 토마스가 정신을 잃는다</td></tr>
+</tbody></table></div>
+<h3 id="scenario-5-4">5.4 챕터 4 · 양귀비와 호수</h3>
+<p>앞부분의 대사 초안만 있다. <span class="status status-wip">[WIP]</span></p>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
+<tr><td>시점</td><td>챕터 3에서 몇 주가 지난 뒤</td></tr>
+<tr><td>장면 의도</td><td>어머니가 기계 대신 종교적인 방법에 매달린다. 방 곳곳에 어떤 종교인지 알 수 없는 물건이 들어찬다</td></tr>
+<tr><td>어머니 상태</td><td>광적으로 몰두한다. 신부의 조심스러운 충고도 듣지 않는다</td></tr>
+<tr><td>목소리</td><td>토마스의 이름을 또렷이 부른다. 손을 뻗지는 않지만 머릿속에 머문다</td></tr>
+<tr><td>제목의 의미</td><td>양귀비와 호수가 이야기에서 가리키는 것 <span class="status status-tbd">[TBD]</span></td></tr>
+</tbody></table></div>
+<h3 id="scenario-5-5">5.5 챕터 5 · 바르바탄</h3>
+<p>결말(<a class="xref" href="#scenario-4-3">4.3</a>)을 담는다. 장면 순서와 대사는 <span class="status status-tbd">[TBD]</span></p>
+</section>
+
+<section>
+<h2 id="scenario-6">6. 대사 스크립트</h2>
+<h3 id="scenario-6-1">6.1 작성 방침</h3>
+<div class="table-wrapper"><table><thead><tr><th>대상</th><th>방침</th></tr></thead><tbody>
+<tr><td>토마스</td><td>짧게 끊는다. 상황을 비꼬는 농담을 섞는다</td></tr>
+<tr><td>애니</td><td>'아가'라고 부른다. 질문해도 대답을 기다리지 않는다</td></tr>
+<tr><td>행크</td><td>자랑과 농담이 많다. 걱정은 돌려서 말한다</td></tr>
+<tr><td>바르바탄</td><td>처음에는 끊어진 소리, 뒤로 갈수록 또렷한 말</td></tr>
+<tr><td>분량</td><td>대사 창 두 줄을 넘지 않는다</td></tr>
+</tbody></table></div>
+<p>대사의 정본은 게임 프로젝트의 챕터별 CSV 파일이다. 파일 형식은 <a class="xref" href="#system-6-2">시스템 기획서 6.2</a>를 따른다.</p>
+<h3 id="scenario-6-2">6.2 챕터 1 대사</h3>
 <details class="rules"><summary>챕터 1 전체 대사 35줄</summary>
 <div class="table-wrapper"><table><thead><tr><th>대사 블록</th><th>말하는 사람</th><th>대사</th></tr></thead><tbody>
 <tr><td><code>CH01_ROOM_NARRATION</code></td><td>토마스</td><td>새들이 지저귄다</td></tr>
@@ -265,60 +376,7 @@ flowchart LR
 <tr><td></td><td>토마스</td><td>눈이 뻐근하다. 오늘은 여기까지 해야겠다.</td></tr>
 <tr><td></td><td>토마스</td><td>이렇게 달리 할 일이 없으면, 자야한다. 더 있으면 깨어있는 것 자체가 고통스러워진다.</td></tr>
 </tbody></table></div></details>
-<h3 id="s5-3">5.3 미니게임 0 · 나비 찾기</h3>
-<p>창가를 날아다니는 나비를 눈으로 좇는다. 나비가 세 번 자리를 옮기고, 세 번 모두 찾으면 끝난다. 실패는 없다.</p>
-<div class="table-wrapper"><table><thead><tr><th>단계</th><th>화면과 행동</th><th>대사 블록</th></tr></thead><tbody>
-<tr><td>시작</td><td>나비가 첫 번째 자리로 날아간다. "화면을 드래그해 나비를 찾으세요"를 2초 동안 보여 준다</td><td>없음</td></tr>
-<tr><td>첫 번째 발견</td><td>가운데 조준점을 나비에 맞춘다</td><td><code>MG0_FIRST_FOUND</code></td></tr>
-<tr><td>두 번째 발견</td><td>나비가 옮겨 간 자리를 다시 찾는다</td><td><code>MG0_SECOND_FOUND</code></td></tr>
-<tr><td>세 번째 발견</td><td>찾는 순간 배경음이 멎고 TV가 켜진다. 조준점이 사라진다</td><td><code>MG0_END</code></td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>규칙</th><th>값</th></tr></thead><tbody>
-<tr><td>조작</td><td>화면 가운데의 눈동자를 마우스로 잡고 끈다. 끄는 방향으로 시선이 돌아간다</td></tr>
-<tr><td>시선 속도</td><td>최대 1초에 3도. 눈동자를 멀리 끌수록 빨라진다</td></tr>
-<tr><td>시선 범위</td><td>좌우 90도, 위아래 45도</td></tr>
-<tr><td>발견 판정</td><td>조준점과 나비의 거리가 7.5cm 안이면 바로 발견으로 친다</td></tr>
-<tr><td>판정하는 때</td><td>나비가 자리에 멈춘 뒤. 날아가는 동안에도 시선은 움직일 수 있다</td></tr>
-<tr><td>대사 중</td><td>눈동자를 잡을 수 없다</td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>눈 화면 요소</th><th>동작</th></tr></thead><tbody>
-<tr><td>눈꺼풀</td><td>그림 8장을 1초에 45장 속도로 재생한다</td></tr>
-<tr><td>눈동자</td><td>끌 수 있는 거리는 화면 높이의 6.1%. 놓으면 0.15초 만에 가운데로 돌아온다</td></tr>
-<tr><td>움직이지 않는 구간</td><td>끌 수 있는 거리의 안쪽 15%</td></tr>
-<tr><td>비네트</td><td>끄는 방향의 화면 가장자리가 붉어진다. 최대 불투명도 50%, 나타나는 데 0.1초, 사라지는 데 0.2초</td></tr>
-</tbody></table></div>
-<h3 id="s5-4">5.4 TV 영상</h3>
-<p><img src="assets/img/anim/tv-cave.gif" alt="두건을 쓴 사람들이 제단을 둘러싼 흑백 영상 가운데 붉은 빛이 번지는 장면" width="408" height="270" loading="lazy"></p>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody>
-<tr><td>내용</td><td>두건을 쓴 사람들이 동굴의 제단 앞에서 의식을 치른다. 챕터 3에서 행크가 발견하는 유적과 같은 곳이다</td></tr>
-<tr><td>재생 위치</td><td>방 안 TV의 유리 화면</td></tr>
-<tr><td>시작</td><td>나비를 세 번째로 찾은 지 1초 뒤</td></tr>
-<tr><td>길이</td><td>2.85초</td></tr>
-<tr><td>색</td><td>흑백. 가운데의 빛만 붉다</td></tr>
-</tbody></table></div>
-</section>
-
-<section>
-<h2 id="s6">6. 챕터 2 · 엄마.제발</h2>
-<h3 id="s6-1">6.1 장면의 목적</h3>
-<p>어머니의 선의가 아들을 죽일 뻔한다. 어머니는 나쁜 뜻이 없고 결과를 모른다. 토마스의 왼손이 처음 움직이고, 플레이어는 이때부터 팔을 조작한다.</p>
-<h3 id="s6-2">6.2 진행 순서</h3>
-<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>데이터 이름</th></tr></thead><tbody>
-<tr><td class="n">1</td><td>화면</td><td>챕터 인트로</td><td><code>Intro</code></td></tr>
-<tr><td class="n">2</td><td>소리와 시퀀스</td><td>아래층 인부들의 소리와 함께 잠에서 깬다. 깨어나는 연출의 이름은 <span class="status status-tbd">[TBD]</span></td><td><code>worker</code></td></tr>
-<tr><td class="n">3</td><td>대사</td><td>체크포인트 저장. 못 보던 기계를 발견한다</td><td><code>CH02_OPENING</code></td></tr>
-<tr><td class="n">4</td><td>시퀀스와 대사</td><td>테이프가 돌고, 행크가 치료기를 보냈다고 알린다</td><td><code>CH02_HANK_CALL</code></td></tr>
-<tr><td class="n">5</td><td>대사</td><td>지난 치료기들의 실패를 떠올린다</td><td><code>CH02_POST_HANK</code></td></tr>
-<tr><td class="n">6</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 들어온다</td><td><code>Comein1</code></td></tr>
-<tr><td class="n">7</td><td>대사</td><td>어머니가 THERMACORE-3000을 소개한다</td><td><code>CH02_MOTHER_DIALOGUE</code></td></tr>
-<tr><td class="n">8</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 기계를 켠다</td><td><code>playmachine1</code></td></tr>
-<tr><td class="n">9</td><td>대사</td><td>효과를 묻고, 신부를 모시러 가겠다고 한다</td><td><code>CH02_MOTHER_MACHINE</code>, <code>CH02_POST_MACHINE</code></td></tr>
-<tr><td class="n">10</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 나간다</td><td><code>goout1</code></td></tr>
-<tr><td class="n">11</td><td>대사</td><td>온기가 점점 뜨거움으로 바뀐다</td><td><code>CH02_HEAT_NARRATION</code></td></tr>
-<tr><td class="n">12</td><td>미니게임</td><td>체크포인트 저장. 미니게임 1 (<a class="xref" href="#s6-3">6.3</a>)</td><td><code>MG1</code></td></tr>
-<tr><td class="n">13</td><td>대사</td><td>어머니가 토마스를 부르고, 토마스가 정신을 잃는다</td><td><code>CH02_MG1_SUCCESS</code></td></tr>
-<tr><td class="n">14</td><td>화면</td><td>챕터 클리어 메뉴</td><td><code>EndMenu</code></td></tr>
-</tbody></table></div>
+<h3 id="scenario-6-3">6.3 챕터 2 대사</h3>
 <details class="rules"><summary>챕터 2 전체 대사 41줄</summary>
 <div class="table-wrapper"><table><thead><tr><th>대사 블록</th><th>말하는 사람</th><th>대사</th></tr></thead><tbody>
 <tr><td><code>CH02_OPENING</code></td><td>토마스</td><td>아침이다. 아래층에서 말소리가 들린다. 손님인가?</td></tr>
@@ -363,52 +421,7 @@ flowchart LR
 <tr><td></td><td>토마스</td><td>엄마.. 엄마..</td></tr>
 <tr><td><code>CH02_MG1_FAILURE</code></td><td>토마스</td><td>엄마.. 엄마..</td></tr>
 </tbody></table></div></details>
-<h3 id="s6-3">6.3 미니게임 1 · 버튼 누르기</h3>
-<p>과열된 치료기를 멈춘다. 마비된 손을 억지로 움직여 리모컨 버튼까지 옮긴 뒤 누른다.</p>
-<div class="mermaid">
-flowchart LR
-  A["안내 · 움직이세요"] -->|"방향키"| B["화면이 흔들린다"]
-  B -->|"방향키"| C["왼팔 조작 시작"]
-  C --> D{"60초 안에 버튼을 눌렀나"}
-  D -->|"예"| E["성공"]
-  D -->|"아니오"| F["실패"]
-  F --> A
-</div>
-<div class="table-wrapper"><table><thead><tr><th>단계</th><th>화면과 행동</th><th>대사 블록</th></tr></thead><tbody>
-<tr><td>첫 번째 시도</td><td>"움직이세요 (방향키를 조작하세요)"를 2초 보여 준다. 방향키를 누르면 화면이 0.55초 흔들리지만 손은 움직이지 않는다</td><td><code>CH02_MG1_FIRST_MOVE</code></td></tr>
-<tr><td>두 번째 시도</td><td>같은 안내가 다시 나온다. 방향키를 누르면 손이 움직이기 시작한다</td><td><code>CH02_MG1_SECOND_MOVE</code></td></tr>
-<tr><td>본 게임</td><td>"버튼을 눌러 기계의 작동을 멈추세요 (E 키로 상호작용)"를 2초 보여 준다. 방향키로 손을 옮긴다</td><td>없음</td></tr>
-<tr><td>성공</td><td>버튼 위에서 E를 연타한다. 어머니가 신부와 함께 돌아오는 시퀀스가 나오고 화면이 0.75초 동안 어두워진다</td><td><code>CH02_MG1_END_SEQUENCE</code></td></tr>
-<tr><td>실패</td><td>60초가 지나면 실패 연출이 나오고 0.85초 동안 어두워진다. 이 미니게임의 처음으로 돌아간다</td><td><code>CH02_MG1_FAILURE</code></td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>규칙</th><th>값</th></tr></thead><tbody>
-<tr><td>조작</td><td>방향키로 왼팔 이동, E로 버튼 누르기. 시선은 고정한다</td></tr>
-<tr><td>제한 시간</td><td>60초. 본 게임이 시작될 때부터 센다. 남은 시간은 화면에 표시하지 않는다</td></tr>
-<tr><td>버튼 판정 거리</td><td>손과 버튼의 거리 5cm 이내 <span class="status status-review">[검토필요]</span></td></tr>
-<tr><td>연타 횟수</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>소리</td><td><code>minigame1</code>을 끝날 때까지 반복한다</td></tr>
-</tbody></table></div>
-<p>남은 시간은 기계의 붉은빛, 소리의 빠르기, 화면 가장자리의 변화로 알린다. 방법별 수치는 <span class="status status-tbd">[TBD]</span></p>
-</section>
-
-<section>
-<h2 id="s7">7. 챕터 3 · 솟구치는 악</h2>
-<h3 id="s7-1">7.1 장면의 목적</h3>
-<p>토마스가 바르바탄을 처음 마주한다. 어머니의 종교적 확신과 초자연적 위협이 같은 십자가에서 만난다. 믿지 않던 토마스가 신을 부르게 된다.</p>
-<h3 id="s7-2">7.2 진행 순서</h3>
-<p>대사는 완성되었고 연출과 미니게임은 만드는 중이다. <span class="status status-wip">[WIP]</span></p>
-<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>대사 블록</th></tr></thead><tbody>
-<tr><td class="n">1</td><td>화면</td><td>챕터 인트로</td><td>없음</td></tr>
-<tr><td class="n">2</td><td>대사</td><td>어머니가 살아난 토마스에게 감사 기도를 한다. 기계는 버렸다고 말한다. 토마스가 다시 손을 움직이려 한다</td><td><code>CH03_OPEN</code></td></tr>
-<tr><td class="n">3</td><td>대사</td><td>손이 움직이지 않는다. 어머니가 축성한 목걸이를 걸어 주고 음식을 가지러 간다. 토마스가 혼자 남는다</td><td><code>CH03_ALONE</code></td></tr>
-<tr><td class="n">4</td><td>시퀀스와 대사</td><td>TV가 다시 저절로 켜진다</td><td><code>CH03_TV</code></td></tr>
-<tr><td class="n">5</td><td>시퀀스와 대사</td><td>테이프가 돌고, 행크가 동굴 유적과 빼돌린 유물 이야기를 한다</td><td><code>CH03_HANK</code></td></tr>
-<tr><td class="n">6</td><td>대사</td><td>알아들을 수 없는 목소리가 들린다</td><td><code>CH03_CROSS</code></td></tr>
-<tr><td class="n">7</td><td>시퀀스와 대사</td><td>안개가 끼고 방이 어두워진다. 손이 다가온다</td><td><code>CH03_POSTMINI</code></td></tr>
-<tr><td class="n">8</td><td>미니게임</td><td>체크포인트 저장. 미니게임 2 (<a class="xref" href="#s7-3">7.3</a>)</td><td><code>CH03_MG2_START</code></td></tr>
-<tr><td class="n">9</td><td>대사</td><td>어머니가 밥을 가지고 들어온다. 토마스가 정신을 잃는다</td><td><code>CH03_MG2_SUCCESS</code></td></tr>
-<tr><td class="n">10</td><td>화면</td><td>챕터 클리어 메뉴</td><td>없음</td></tr>
-</tbody></table></div>
+<h3 id="scenario-6-4">6.4 챕터 3 대사</h3>
 <details class="rules"><summary>챕터 3 전체 대사 57줄</summary>
 <div class="table-wrapper"><table><thead><tr><th>대사 블록</th><th>말하는 사람</th><th>대사</th></tr></thead><tbody>
 <tr><td><code>CH03_OPEN</code></td><td>애니</td><td>오 아가 일어났니?</td></tr>
@@ -469,29 +482,7 @@ flowchart LR
 <tr><td></td><td>토마스</td><td>정신이 옅어진다. 생존의 안도감에 긴장이 풀린다.</td></tr>
 <tr><td><code>CH03_MG2_FAILURE</code></td><td>바르바탄</td><td>나를 받아들여라.</td></tr>
 </tbody></table></div></details>
-<h3 id="s7-3">7.3 미니게임 2 · 손 뿌리치기</h3>
-<p>검은 손이 십자가 목걸이를 벗기려 한다. 토마스는 왼손으로 손을 뿌리친다.</p>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
-<tr><td>목표</td><td>목걸이를 빼앗기지 않고 손을 떼어 낸다</td></tr>
-<tr><td>조작</td><td>방향키와 E 키를 쓴다. 구체적인 방식은 <span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>성공</td><td>어머니가 들어오면서 손과 안개가 사라진다</td></tr>
-<tr><td>실패</td><td>바르바탄이 "나를 받아들여라."라고 말한다(<code>CH03_MG2_FAILURE</code>). 체크포인트로 돌아간다</td></tr>
-<tr><td>판정 수치</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-</tbody></table></div>
-</section>
-
-<section>
-<h2 id="s8">8. 챕터 4와 5</h2>
-<h3 id="s8-1">8.1 챕터 4 · 양귀비와 호수</h3>
-<p>대사의 앞부분만 초안이 있다. <span class="status status-wip">[WIP]</span></p>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>내용</th></tr></thead><tbody>
-<tr><td>시점</td><td>챕터 3에서 몇 주가 지난 뒤</td></tr>
-<tr><td>상황</td><td>어머니가 행크의 기계 대신 종교적인 방법에 매달린다. 방 곳곳에 어떤 종교인지 알 수 없는 물건이 들어찬다</td></tr>
-<tr><td>신부</td><td>물건들이 토마스를 도울지 모르겠다고 조심스럽게 충고한다</td></tr>
-<tr><td>목소리</td><td>토마스의 이름을 또렷이 부른다. 손을 뻗지는 않지만 머릿속에 머문다</td></tr>
-<tr><td>제목의 의미</td><td>양귀비와 호수가 이야기에서 가리키는 것 <span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>미니게임</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-</tbody></table></div>
+<h3 id="scenario-6-5">6.5 챕터 4 대사 초안</h3>
 <details class="rules"><summary>챕터 4 전체 대사 12줄</summary>
 <div class="table-wrapper"><table><thead><tr><th>대사 블록</th><th>말하는 사람</th><th>대사</th></tr></thead><tbody>
 <tr><td></td><td>미정</td><td>몇 주가 흘렀다.</td></tr>
@@ -507,233 +498,107 @@ flowchart LR
 <tr><td></td><td>미정</td><td>이 정체를알 수 없는 목소리는 무얼 원하는지 잘 모르겠다.</td></tr>
 <tr><td></td><td>미정</td><td>이전처럼 직접 손을 뻗어 다가오지는 않지만, 내 머릿속에 머문다.</td></tr>
 </tbody></table></div></details>
-<h3 id="s8-2">8.2 챕터 5 · 바르바탄</h3>
-<p>결말(<a class="xref" href="#s4-3">4.3</a>)을 담는 챕터다. 대사, 진행 순서, 미니게임은 <span class="status status-tbd">[TBD]</span></p>
-</section>
-
-<section>
-<h2 id="s9">9. 조작</h2>
-<h3 id="s9-1">9.1 입력</h3>
-<div class="table-wrapper"><table><thead><tr><th>입력</th><th>동작</th><th>쓰는 때</th></tr></thead><tbody>
-<tr><td>마우스 끌기</td><td>눈동자를 잡고 끌어 시선을 옮긴다</td><td>미니게임 0</td></tr>
-<tr><td>방향키</td><td>왼팔을 앞뒤, 좌우로 옮긴다. 누르고 있는 동안만 움직인다</td><td>미니게임 1, 2</td></tr>
-<tr><td>E</td><td>손이 닿은 물건을 누른다</td><td>미니게임 1, 2</td></tr>
-<tr><td>스페이스바</td><td>대사를 끝까지 보여 주거나 다음 대사로 넘긴다</td><td>대사</td></tr>
-<tr><td>ESC</td><td>일시정지 메뉴를 연다 (<a class="xref" href="#s13-8">13.8</a>)</td><td>챕터 진행 중</td></tr>
-</tbody></table></div>
-<h3 id="s9-2">9.2 왼팔 이동</h3>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>값</th></tr></thead><tbody>
-<tr><td>이동 속도</td><td>1초에 1cm <span class="status status-review">[검토필요]</span></td></tr>
-<tr><td>이동 평면</td><td>침대와 나란한 수평면. 팔을 들어 올릴 수 없다</td></tr>
-<tr><td>최대 거리</td><td>어깨에서 60cm. 위팔 30cm와 아래팔 30cm를 더한 길이다</td></tr>
-<tr><td>거리 끝에 닿았을 때</td><td>그 방향만 막히고 다른 방향은 움직인다</td></tr>
-<tr><td>멈출 때</td><td>키를 놓으면 부드럽게 멈춘다</td></tr>
-<tr><td>팔꿈치</td><td>손의 위치에 맞춰 저절로 굽는다</td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>옮기는 거리</th><th>걸리는 시간</th></tr></thead><tbody>
-<tr><td>5cm</td><td>5초</td></tr>
-<tr><td>10cm</td><td>10초</td></tr>
-<tr><td>30cm</td><td>30초</td></tr>
-<tr><td>60cm</td><td>60초</td></tr>
-</tbody></table></div>
-<p>버튼은 60초 안에 닿을 수 있는 거리에 두고, 헤맬 시간을 함께 계산한다.</p>
-<h3 id="s9-3">9.3 시선 이동</h3>
-<p>평소에는 침대에 누운 자세로 앞을 본다. 시선을 직접 옮기는 것은 미니게임 0에서만 할 수 있고 속도와 범위는 <a class="xref" href="#s5-3">5.3</a>을 따른다. 다른 장면에서도 시선을 열어 둘지는 <span class="status status-tbd">[TBD]</span></p>
-<h3 id="s9-4">9.4 입력을 막는 때</h3>
-<div class="table-wrapper"><table><thead><tr><th>상황</th><th>막는 입력</th><th>풀리는 때</th></tr></thead><tbody>
-<tr><td>연출 시퀀스 재생 중</td><td>전부</td><td>시퀀스가 끝날 때</td></tr>
-<tr><td>대사 출력 중</td><td>시선 끌기. 팔 이동은 막지 않는다</td><td>대사 블록이 끝날 때</td></tr>
-<tr><td>미니게임의 안내와 실패 연출 중</td><td>팔 이동, E</td><td>안내나 연출이 끝날 때</td></tr>
-<tr><td>챕터 인트로와 클리어 메뉴</td><td>전부. 메뉴 단추는 누를 수 있다</td><td>화면이 닫힐 때</td></tr>
-</tbody></table></div>
-<p>방향키와 E는 동시에 눌러도 둘 다 작동한다.</p>
-</section>
-
-<section>
-<h2 id="s10">10. 미니게임 공통 규칙</h2>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>규칙</th></tr></thead><tbody>
-<tr><td>시작</td><td>챕터의 미니게임 스텝이 시작시킨다. 시작할 때 체크포인트를 저장한다</td></tr>
-<tr><td>끝</td><td>성공 또는 실패 신호를 챕터에 돌려준다</td></tr>
-<tr><td>성공</td><td>다음 스텝으로 넘어간다</td></tr>
-<tr><td>실패</td><td>실패 연출 뒤 가까운 체크포인트에서 다시 시작한다. 인트로 화면은 다시 보여 주지 않는다</td></tr>
-<tr><td>판정</td><td>미니게임마다 따로 정한다. 공통 체력이나 피해량은 없다</td></tr>
-<tr><td>안내 문구</td><td>처음 하는 조작만 2초 동안 보여 주고 0.5초에 걸쳐 지운다</td></tr>
-<tr><td>재시도 횟수</td><td>제한이 없다</td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>미니게임</th><th>챕터</th><th>조작</th><th>실패 조건</th><th>규칙</th></tr></thead><tbody>
-<tr><td>0 · 나비 찾기</td><td>1</td><td>시선</td><td>없음</td><td><a class="xref" href="#s5-3">5.3</a></td></tr>
-<tr><td>1 · 버튼 누르기</td><td>2</td><td>왼팔, E</td><td>60초 초과</td><td><a class="xref" href="#s6-3">6.3</a></td></tr>
-<tr><td>2 · 손 뿌리치기</td><td>3</td><td>왼팔, E</td><td><span class="status status-tbd">[TBD]</span></td><td><a class="xref" href="#s7-3">7.3</a></td></tr>
+<h3 id="scenario-6-6">6.6 고쳐야 할 문장</h3>
+<div class="table-wrapper"><table><thead><tr><th>지금 문장의 글자</th><th>바른 글자</th></tr></thead><tbody>
+<tr><td>제작년</td><td>재작년</td></tr>
+<tr><td>또렸히</td><td>또렷이</td></tr>
+<tr><td>정체를알 수 없는</td><td>정체를 알 수 없는</td></tr>
+<tr><td>이번 건 만</td><td>이번 건만</td></tr>
 </tbody></table></div>
 </section>
 
 <section>
-<h2 id="s11">11. 대사</h2>
-<h3 id="s11-1">11.1 출력 규칙</h3>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>규칙</th></tr></thead><tbody>
-<tr><td>글자가 나오는 속도</td><td>한 글자에 0.1초</td></tr>
-<tr><td>나오는 중에 스페이스바</td><td>그 줄을 끝까지 바로 보여 준다</td></tr>
-<tr><td>다 나온 뒤</td><td>자동 대사는 2초 뒤 넘어가고, 입력 대사는 스페이스바를 기다린다</td></tr>
-<tr><td>나타나고 사라질 때</td><td>0.3초에 걸쳐 나타나고 0.5초에 걸쳐 사라진다</td></tr>
-<tr><td>말하는 사람</td><td>대사 위에 이름을 보여 준다</td></tr>
-<tr><td>자동으로 넘길 대사</td><td>음성이 있는 행크와 어머니의 대사, 시퀀스 사이에 끼는 대사</td></tr>
-<tr><td>입력을 기다릴 대사</td><td>토마스의 속마음 <span class="status status-review">[검토필요]</span></td></tr>
+<h2 id="scenario-7">7. 연출 방침</h2>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>방침</th></tr></thead><tbody>
+<tr><td>어머니</td><td>정해진 움직임을 재생한다. 스스로 판단해 움직이지 않는다</td></tr>
+<tr><td>점프스케어</td><td>갑자기 튀어나오는 연출을 쓰지 않는다. 평범한 방이 조금씩 어긋나는 모습을 보인다</td></tr>
+<tr><td>위협의 방향</td><td>위협이 다가오고 플레이어는 누워 있다. 도망치는 조작을 넣지 않는다</td></tr>
+<tr><td>어머니의 의도</td><td>해치려는 뜻으로 보이게 연출하지 않는다</td></tr>
 </tbody></table></div>
-<h3 id="s11-2">11.2 말하는 사람</h3>
-<div class="table-wrapper"><table><thead><tr><th>ID</th><th>한국어 이름</th><th>음성</th></tr></thead><tbody>
-<tr><td><code>tomas</code></td><td>토마스</td><td>없음</td></tr>
-<tr><td><code>annie</code></td><td>애니</td><td>있음</td></tr>
-<tr><td><code>hank</code></td><td>행크</td><td>있음. 자동응답기를 거친 소리</td></tr>
-<tr><td><code>varbatan</code></td><td>바르바탄</td><td><span class="status status-tbd">[TBD]</span></td></tr>
+<p>시퀀스의 목록과 재생 방식은 <a class="xref" href="#system-7">시스템 기획서 7</a>장에 있다.</p>
+</section>
+
+<section>
+<h2 id="scenario-8">8. 미정 항목</h2>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>정해야 할 것</th><th>영향받는 곳</th></tr></thead><tbody>
+<tr><td>결말</td><td>행크에게 연락하는 방법과 계기, 어머니가 다가오는 이유</td><td><a class="xref" href="#scenario-4-3">4.3</a>, <a class="xref" href="#scenario-5-5">5.5</a></td></tr>
+<tr><td>챕터 4</td><td>제목의 의미와 사건 순서</td><td><a class="xref" href="#scenario-5-4">5.4</a></td></tr>
+<tr><td>바르바탄</td><td>전체 형태, 음성 제작 방식, 유물이 집에 닿는 과정</td><td><a class="xref" href="#scenario-2-3">2.3</a>, <a class="xref" href="#scenario-3-5">3.5</a></td></tr>
+<tr><td>조셉 신부</td><td>화면에 직접 나오는지</td><td><a class="xref" href="#scenario-3-4">3.4</a></td></tr>
 </tbody></table></div>
-<h3 id="s11-3">11.3 대사 창</h3>
-<div class="table-wrapper"><table><thead><tr><th>요소</th><th>값</th></tr></thead><tbody>
-<tr><td>배경 상자</td><td>1500 × 180px, 색 #070604, 불투명</td></tr>
-<tr><td>위치</td><td>화면 아래 가운데. 정확한 여백 <span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>글꼴</td><td>나눔스퀘어 <span class="status status-review">[검토필요]</span></td></tr>
-<tr><td>글자 크기</td><td>본문 22, 이름 28</td></tr>
-<tr><td>글자 색</td><td>#FFFFFF</td></tr>
-<tr><td>줄 수</td><td>최대 2줄. 상자 폭을 넘으면 줄을 바꾼다</td></tr>
+</section>
+<section>
+<h2 id="scenario-changes">변경 이력</h2>
+<details class="rules"><summary>변경 이력 표</summary>
+<div class="table-wrapper"><table><thead><tr><th>버전</th><th>구분</th><th>항목</th><th>기존 내용</th><th>변경 내용</th><th>비고</th></tr></thead><tbody>
+<tr><td>v2.0.0</td><td>수정</td><td>챕터 구성</td><td>오프닝, 챕터 1~4, 엔딩</td><td>챕터 1 붉은 나비부터 챕터 5 바르바탄까지</td><td>게임의 챕터 이름에 맞춤</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>이야기</td><td>전기 치료, 거머리, 생존 신호, 탈출</td><td>온열 치료기, 십자가와 검은 손, 종교 물건</td><td>챕터별 대사 파일에 맞춤</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>주인공 이름</td><td>게임에서 밝히지 않는다</td><td>어머니와 행크가 토마스라고 부른다</td><td>대사 파일에 맞춤</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>바르바탄의 행동</td><td>직접 행동하지 않는다</td><td>챕터 3에서 손으로 다가온다</td><td>대사 파일에 맞춤</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>챕터 2와 3의 그림</td><td>파일 번호대로 놓았다</td><td>열선은 챕터 2, 검은 손은 챕터 3</td><td>시작 화면 위젯의 카드 그림과 같게 함</td></tr>
+<tr><td>v2.0.0</td><td>추가</td><td>대사 스크립트</td><td>작성 대기</td><td>챕터 1~4 전체 대사</td><td>대사 파일이 완성됨</td></tr>
 </tbody></table></div>
-<h3 id="s11-4">11.4 대사 파일</h3>
-<p>대사의 정본은 게임 프로젝트의 <code>Content/Story/CSV/CH01_Dialogue.csv</code> 같은 챕터별 CSV 파일이다.</p>
-<div class="table-wrapper"><table><thead><tr><th>열</th><th>내용</th><th>예</th></tr></thead><tbody>
-<tr><td><code>Key</code></td><td>대사 한 줄의 고유 이름</td><td><code>CH01_HANK_01</code></td></tr>
-<tr><td><code>SourceString</code></td><td>화면에 나오는 문장</td><td>여보세요? 토마스!</td></tr>
-<tr><td><code>BlockID</code></td><td>함께 나오는 대사 묶음</td><td><code>CH01_HANK_CALL</code></td></tr>
-<tr><td><code>SpeakerID</code></td><td>말하는 사람 (<a class="xref" href="#s11-2">11.2</a>)</td><td><code>hank</code></td></tr>
-<tr><td><code>AdvanceMode</code></td><td>넘어가는 방식. <code>WaitForInput</code>, <code>Auto</code>, <code>WaitForEvent</code></td><td><code>Auto</code></td></tr>
-<tr><td><code>DelaySeconds</code></td><td>자동일 때 기다리는 시간(초)</td><td><code>2</code></td></tr>
-<tr><td><code>EventSignal</code></td><td>이 신호가 오면 넘어간다</td><td>비워 둠</td></tr>
-<tr><td><code>VoiceAudio</code></td><td>음성 파일</td><td>비워 둠</td></tr>
-</tbody></table></div>
-<h3 id="s11-5">11.5 문장 쓰기</h3>
-<div class="table-wrapper"><table><thead><tr><th>대상</th><th>방침</th></tr></thead><tbody>
-<tr><td>토마스</td><td>짧게 끊는다. 상황을 비꼬는 농담을 섞는다</td></tr>
-<tr><td>애니</td><td>'아가'라고 부른다. 질문해도 대답을 기다리지 않는다</td></tr>
-<tr><td>행크</td><td>자랑과 농담이 많다. 걱정은 돌려서 말한다</td></tr>
-<tr><td>바르바탄</td><td>처음에는 끊어진 소리, 뒤로 갈수록 또렷한 말</td></tr>
-<tr><td>분량</td><td>대사 창 두 줄을 넘지 않는다</td></tr>
+</details>
+</section>
+</article>
+<article class="doc" id="design" data-title="디자인 바이블">
+<header class="doc-head"><h1>디자인 바이블 <span class="ver">v2.0.0</span></h1><p class="lede">화풍, 색, 조명, 캐릭터와 방의 모습을 정한다.</p>
+<div class="doc-meta"><span class="version">v2.0.0</span><span class="doc-date">2026-12-24</span><span class="doc-author">재현</span><span class="doc-summary">정하지 않음 3 · 검토 필요 4 · 미구현 3 · 미확인 8</span></div>
+<div class="doc-tools"><a href="#design-11">등장물 도감</a><a href="#design-12">미정 항목</a><a href="#design-changes">변경 이력</a></div></header>
+<section>
+<h2 id="design-1">1. 문서 개요</h2>
+<p>화면에 보이는 것의 기준을 정한다. 이야기는 <a class="xref" href="#scenario">시나리오 기획서</a>, 조작과 화면 동작은 <a class="xref" href="#system">시스템 기획서</a>에서 정한다. 이 문서의 값은 만들 때 따르는 목표다. 게임에 적용했는지 확인한 것은 <a class="xref" href="#design-4-2">4.2</a>의 '적용 상태'에 적는다.</p>
+<div class="table-wrapper"><table><thead><tr><th>용어</th><th>뜻</th></tr></thead><tbody>
+<tr><td>픽셀 로우폴리</td><td>면이 적은 3D 모델을 화면 효과로 픽셀처럼 보이게 한 화풍. 픽셀 아트가 아니며 3D의 공간감을 유지한다</td></tr>
+<tr><td>악신</td><td>바르바탄. 픽셀 효과를 적용하지 않는 대상이다. 어머니는 사람이므로 픽셀 효과를 적용한다</td></tr>
+<tr><td>문틈 역광</td><td>문 뒤에서 새어 나오는 붉은 빛. 어머니가 온다는 첫 신호다</td></tr>
 </tbody></table></div>
 </section>
 
 <section>
-<h2 id="s12">12. 저장과 이어하기</h2>
-<h3 id="s12-1">12.1 저장</h3>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>규칙</th></tr></thead><tbody>
-<tr><td>방식</td><td>자동 저장만 있다. 저장 칸은 하나다</td></tr>
-<tr><td>저장하는 때</td><td>챕터 시작, 체크포인트, 챕터 클리어</td></tr>
-<tr><td>저장하는 값</td><td>현재 챕터, 현재 체크포인트, 클리어한 챕터, 누적 플레이 시간, 마지막 저장 시각</td></tr>
-<tr><td>저장하지 않는 값</td><td>손의 위치, 물건의 상태. 체크포인트의 처음 상태로 되돌린다</td></tr>
-<tr><td>저장 파일을 읽을 수 없을 때</td><td>챕터를 열지 않는다. 옵션에서 초기화하면 다시 시작할 수 있다</td></tr>
-</tbody></table></div>
-<h3 id="s12-2">12.2 시작과 챕터 선택</h3>
-<div class="table-wrapper"><table><thead><tr><th>입구</th><th>시작 지점</th></tr></thead><tbody>
-<tr><td>시작 (저장 없음)</td><td>챕터 1의 처음</td></tr>
-<tr><td>시작 (저장 있음)</td><td>마지막 체크포인트</td></tr>
-<tr><td>챕터 선택</td><td>고른 챕터의 처음. 이후 '시작'도 이 챕터에서 이어진다</td></tr>
-<tr><td>메인 메뉴로 나간 뒤 시작</td><td>마지막 체크포인트. 클리어 메뉴에서 나갔다면 다음 챕터의 처음</td></tr>
-</tbody></table></div>
-<p>클리어한 챕터와 그다음 챕터가 열린다. 앞 챕터를 다시 해도 열린 챕터는 잠기지 않는다.</p>
-<p>처음부터 다시 하려면 옵션에서 저장 파일을 초기화한다. 플레이어가 이 길을 쉽게 찾는지 확인한다. <span class="status status-review">[검토필요]</span></p>
-<p>마지막 챕터를 클리어한 뒤 '시작'을 눌렀을 때의 동작은 <span class="status status-tbd">[TBD]</span></p>
-</section>
-
-<section>
-<h2 id="s13">13. 화면</h2>
-<p>기준 해상도는 1920 × 1080이다.</p>
-<h3 id="s13-1">13.1 화면 이동</h3>
-<div class="mermaid">
-flowchart TD
-  A["시작 화면"] -->|"시작"| D["챕터 인트로"]
-  A -->|"챕터 선택"| B["챕터 선택"]
-  A -->|"옵션"| C["옵션"]
-  B --> D
-  D --> E["챕터 진행"]
-  E -->|"ESC"| F["일시정지"]
-  E -->|"끝"| G["챕터 클리어"]
-  G -->|"다음 챕터"| D
-</div>
-<p>일시정지와 챕터 클리어에서는 시작 화면으로 나갈 수 있다. 시작 화면의 나가기는 확인 팝업(<a class="xref" href="#s13-5">13.5</a>)을 거친다.</p>
-<h3 id="s13-2">13.2 시작 화면</h3>
-<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="시작 화면 배치. 왼쪽에 로고와 메뉴 네 개, 오른쪽 아래에 총 플레이타임" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><circle cx="1330" cy="500" r="330" fill="none" stroke="#3a1512" stroke-width="60"/><circle cx="1330" cy="500" r="190" fill="none" stroke="#2a0f0d" stroke-width="50"/><text x="1330" y="512" font-size="34" fill="#a2a9b2" text-anchor="middle" font-weight="400">배경 영상</text><circle cx="330" cy="260" r="130" fill="none" stroke="#d6414c" stroke-width="4"/><text x="330" y="272" font-size="36" fill="#d6414c" text-anchor="middle" font-weight="400">로고</text><text x="200" y="520" font-size="48" fill="#fff" text-anchor="start" font-weight="400">시작</text><text x="200" y="620" font-size="48" fill="#c6cbd2" text-anchor="start" font-weight="400">챕터 선택</text><text x="200" y="720" font-size="48" fill="#c6cbd2" text-anchor="start" font-weight="400">옵션</text><text x="200" y="820" font-size="48" fill="#c6cbd2" text-anchor="start" font-weight="400">나가기</text><text x="1760" y="985" font-size="44" fill="#e6e8ea" text-anchor="end" font-weight="400">00:00:00</text><text x="1760" y="1030" font-size="26" fill="#a2a9b2" text-anchor="end" font-weight="400">총 플레이타임</text></svg></div>
-<div class="table-wrapper"><table><thead><tr><th>요소</th><th>동작</th></tr></thead><tbody>
-<tr><td>시작</td><td>확인 창 없이 바로 시작하거나 이어서 한다 (<a class="xref" href="#s12-2">12.2</a>)</td></tr>
-<tr><td>챕터 선택</td><td>클리어한 챕터가 하나 이상일 때 켜진다</td></tr>
-<tr><td>옵션</td><td>옵션 팝업을 연다</td></tr>
-<tr><td>나가기</td><td>확인 팝업을 연다</td></tr>
-<tr><td>총 플레이타임</td><td>시:분:초. 저장이 있을 때만 보인다</td></tr>
-</tbody></table></div>
-<div class="table-wrapper"><table><thead><tr><th>연출</th><th>내용</th></tr></thead><tbody>
-<tr><td>배경</td><td>붉은 세포가 이어진 굴로 끝없이 떨어지는 2초짜리 영상을 반복한다</td></tr>
-<tr><td>로고</td><td>그림을 0.12초마다 바꿔 글자와 삼각형이 차례로 나타난다</td></tr>
-<tr><td>음악</td><td><code>MP_themesong</code> 반복</td></tr>
-<tr><td>메뉴 글꼴</td><td>영문 제목은 Copperplate Gothic Light, 한글은 SB 어그로</td></tr>
-<tr><td>메뉴에 마우스를 올렸을 때</td><td>글자를 5pt 키우고 빛으로 강조한다 <span class="status status-wip">[WIP]</span></td></tr>
-<tr><td>시작을 눌렀을 때</td><td>떨어지는 속도가 빨라지며 어두워진다 <span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>화면 가장자리</td><td>항상 어둡게 한다 <span class="status status-review">[검토필요]</span></td></tr>
-</tbody></table></div>
-<p><img src="assets/img/anim/title-tunnel.gif" alt="검은 구멍이 난 붉은 세포로 둘러싸인 굴 속으로 떨어지는 배경 영상" width="480" height="270" loading="lazy"></p>
-<h3 id="s13-3">13.3 챕터 선택</h3>
-<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="챕터 선택 화면 배치. 폴라로이드 사진 다섯 장을 흐트러지게 놓고 잠긴 챕터는 회색으로 표시" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><text x="960" y="140" font-size="60" fill="#fff" text-anchor="middle" font-weight="400">Select Chapter</text><text x="960" y="195" font-size="28" fill="#a2a9b2" text-anchor="middle" font-weight="400">클리어한 챕터는 다시 플레이할 수 있습니다</text><g transform="rotate(-6 320 490)"><rect x="170" y="300" width="300" height="380" fill="#d9d4cb" stroke="#d9d4cb" stroke-width="2" /><rect x="190" y="320" width="260" height="240" fill="#7a1f1a" stroke="none" stroke-width="2" /><text x="320" y="605" font-size="24" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 01</text><text x="320" y="648" font-size="30" fill="#222" text-anchor="middle" font-weight="400">붉은 나비</text></g><g transform="rotate(4 710 450)"><rect x="560" y="260" width="300" height="380" fill="#d9d4cb" stroke="#d9d4cb" stroke-width="2" /><rect x="580" y="280" width="260" height="240" fill="#7a1f1a" stroke="none" stroke-width="2" /><text x="710" y="565" font-size="24" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 02</text><text x="710" y="608" font-size="30" fill="#222" text-anchor="middle" font-weight="400">엄마.제발</text></g><g transform="rotate(-3 1100 510)"><rect x="950" y="320" width="300" height="380" fill="#d9d4cb" stroke="#d9d4cb" stroke-width="2" /><rect x="970" y="340" width="260" height="240" fill="#3c3c3c" stroke="none" stroke-width="2" /><text x="1100" y="625" font-size="24" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 03</text><text x="1100" y="668" font-size="30" fill="#222" text-anchor="middle" font-weight="400">잠김</text></g><g transform="rotate(6 1480 440)"><rect x="1330" y="250" width="300" height="380" fill="#d9d4cb" stroke="#d9d4cb" stroke-width="2" /><rect x="1350" y="270" width="260" height="240" fill="#3c3c3c" stroke="none" stroke-width="2" /><text x="1480" y="555" font-size="24" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 04</text><text x="1480" y="598" font-size="30" fill="#222" text-anchor="middle" font-weight="400">잠김</text></g><g transform="rotate(3 890 855)"><rect x="740" y="665" width="300" height="380" fill="#d9d4cb" stroke="#d9d4cb" stroke-width="2" /><rect x="760" y="685" width="260" height="240" fill="#3c3c3c" stroke="none" stroke-width="2" /><text x="890" y="970" font-size="24" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 05</text><text x="890" y="1013" font-size="30" fill="#222" text-anchor="middle" font-weight="400">잠김</text></g><rect x="160" y="930" width="200" height="70" fill="none" stroke="#5b626b" stroke-width="2" /><text x="260" y="976" font-size="30" fill="#e6e8ea" text-anchor="middle" font-weight="400">닫기</text></svg></div>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>규칙</th></tr></thead><tbody>
-<tr><td>배치</td><td>폴라로이드 사진 5장을 흐트러지게 놓는다</td></tr>
-<tr><td>열린 챕터</td><td>컬러 사진, 번호, 제목</td></tr>
-<tr><td>잠긴 챕터</td><td>회색 사진, 번호, '잠김'</td></tr>
-<tr><td>클리어한 챕터</td><td>클리어 표시를 덧붙인다</td></tr>
-<tr><td>고르기</td><td>마우스를 올리면 선택 표시, 누르면 그 챕터를 처음부터 시작한다</td></tr>
-<tr><td>안내 문구</td><td>클리어한 챕터는 다시 플레이할 수 있습니다</td></tr>
-<tr><td>등장 연출</td><td>사진이 아래에서 던져지듯 나타난다. 차례로 나올지 한꺼번에 나올지 <span class="status status-tbd">[TBD]</span></td></tr>
-</tbody></table></div>
-<h3 id="s13-4">13.4 옵션</h3>
-<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="옵션 팝업 배치. 사운드, 언어, 화면 밝기, 옵션 초기화, 저장 파일 초기화를 세로로 놓는다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><rect x="540" y="150" width="840" height="780" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><text x="960" y="240" font-size="52" fill="#fff" text-anchor="middle" font-weight="400">OPTION</text><text x="620" y="350" font-size="32" fill="#e6e8ea" text-anchor="start" font-weight="400">사운드</text><path d="M930 340H1200" stroke="#5b626b" stroke-width="6"/><circle cx="1200" cy="340" r="13" fill="#d6414c"/><text x="1300" y="350" font-size="30" fill="#e6e8ea" text-anchor="end" font-weight="400">100</text><text x="620" y="450" font-size="32" fill="#e6e8ea" text-anchor="start" font-weight="400">언어</text><rect x="1100" y="408" width="200" height="60" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1200" y="450" font-size="28" fill="#e6e8ea" text-anchor="middle" font-weight="400">English</text><text x="620" y="550" font-size="32" fill="#e6e8ea" text-anchor="start" font-weight="400">화면 밝기</text><path d="M930 540H1200" stroke="#5b626b" stroke-width="6"/><circle cx="1200" cy="540" r="13" fill="#d6414c"/><text x="1300" y="550" font-size="30" fill="#e6e8ea" text-anchor="end" font-weight="400">100</text><text x="620" y="650" font-size="32" fill="#e6e8ea" text-anchor="start" font-weight="400">옵션 초기화</text><rect x="1100" y="608" width="200" height="60" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1200" y="650" font-size="28" fill="#e6e8ea" text-anchor="middle" font-weight="400">초기화</text><text x="620" y="750" font-size="32" fill="#e6e8ea" text-anchor="start" font-weight="400">저장 파일 초기화</text><rect x="1100" y="708" width="200" height="60" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1200" y="750" font-size="28" fill="#e6e8ea" text-anchor="middle" font-weight="400">초기화</text><rect x="860" y="830" width="200" height="66" fill="none" stroke="#5b626b" stroke-width="2" /><text x="960" y="874" font-size="30" fill="#e6e8ea" text-anchor="middle" font-weight="400">닫기</text></svg></div>
-<div class="table-wrapper"><table><thead><tr><th>항목</th><th>형태</th><th>범위</th><th>처음 값</th></tr></thead><tbody>
-<tr><td>사운드</td><td>슬라이더</td><td>0~100</td><td>100</td></tr>
-<tr><td>언어</td><td>목록</td><td>English, 한국어</td><td>English</td></tr>
-<tr><td>화면 밝기</td><td>슬라이더</td><td>0~100</td><td>100</td></tr>
-<tr><td>옵션 초기화</td><td>단추</td><td>위 세 값을 처음 값으로 되돌린다</td><td>해당 없음</td></tr>
-<tr><td>저장 파일 초기화</td><td>단추</td><td>경고 팝업을 연다 (<a class="xref" href="#s13-5">13.5</a>)</td><td>해당 없음</td></tr>
-</tbody></table></div>
-<p>언어를 바꾸면 메뉴와 대사가 함께 바뀐다. 화면 밝기는 게임 전체에 적용한다.</p>
-<h3 id="s13-5">13.5 확인 팝업</h3>
-<div class="table-wrapper"><table><thead><tr><th>팝업</th><th>문구</th><th>단추</th></tr></thead><tbody>
-<tr><td>저장 파일 초기화</td><td>모든 세이브 파일이 영구적으로 삭제됩니다. 삭제된 진행 상황은 되돌릴 수 없습니다. 정말 초기화하시겠습니까?</td><td>취소, 초기화</td></tr>
-<tr><td>나가기</td><td>게임을 종료할까요?</td><td>취소, 종료</td></tr>
-</tbody></table></div>
-<h3 id="s13-6">13.6 챕터 인트로와 클리어</h3>
-<div class="table-wrapper"><table><thead><tr><th>화면</th><th>구성</th><th>동작</th></tr></thead><tbody>
-<tr><td>인트로</td><td>검은 화면에 "Chapter 01"과 제목을 띄운다</td><td>인트로 소리(<code>chapter_intro</code>)를 낸다. 3초 뒤 밝아지며 챕터가 시작된다</td></tr>
-<tr><td>클리어 메뉴</td><td>"CHAPTER CLEAR"와 챕터 이름을 띄운다. 배경을 40% 어둡게 한다</td><td>'다음 챕터 계속'은 다음 인트로로, '메인 메뉴로'는 저장 뒤 시작 화면으로 간다</td></tr>
-</tbody></table></div>
-<p>마지막 챕터에서는 '다음 챕터 계속' 대신 엔딩으로 이어진다. 엔딩 뒤에는 시작 화면으로 돌아간다. <span class="status status-review">[검토필요]</span></p>
-<h3 id="s13-7">13.7 챕터 진행 화면</h3>
-<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="챕터 진행 화면 배치. 화면 대부분은 침실이고 아래 가운데에 1500 × 180 크기의 대사 창이 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><path d="M0 0L520 200V560L0 900Z" fill="#17120e"/><path d="M1920 0L1400 200V560L1920 900Z" fill="#17120e"/><rect x="520" y="200" width="880" height="360" fill="#1f1812"/><rect x="130" y="260" width="210" height="300" fill="#26313a" stroke="#5b626b" stroke-width="2" /><text x="235" y="420" font-size="28" fill="#a2a9b2" text-anchor="middle" font-weight="400">창문</text><rect x="1160" y="250" width="180" height="310" fill="#2a100d" stroke="#d6414c" stroke-width="2" /><text x="1250" y="420" font-size="28" fill="#e6a29c" text-anchor="middle" font-weight="400">문</text><rect x="600" y="470" width="200" height="90" fill="#2e2118"/><path d="M660 470l20-70h40l20 70z" fill="#c97c25"/><text x="700" y="385" font-size="26" fill="#e0a93f" text-anchor="middle" font-weight="400">램프</text><path d="M560 800L680 580H1240L1360 800Z" fill="#4b4a48"/><ellipse cx="880" cy="590" rx="34" ry="46" fill="#8b7464"/><ellipse cx="1010" cy="590" rx="34" ry="46" fill="#8b7464"/><text x="945" y="690" font-size="28" fill="#e6e8ea" text-anchor="middle" font-weight="400">침대와 발끝</text><path d="M360 800L600 650l36 26L440 800Z" fill="#8b7464"/><text x="400" y="690" font-size="28" fill="#e6e8ea" text-anchor="middle" font-weight="400">왼팔</text><rect x="210" y="820" width="1500" height="180" fill="#070604" stroke="#5b626b" stroke-width="2" /><text x="270" y="880" font-size="28" fill="#e0a93f" text-anchor="start" font-weight="400">토마스</text><text x="270" y="940" font-size="34" fill="#fff" text-anchor="start" font-weight="400">평범한 오후다. 지루하고, 반복적이다.</text><text x="1690" y="985" font-size="22" fill="#a2a9b2" text-anchor="end" font-weight="400">1500 × 180</text></svg></div>
-<div class="table-wrapper"><table><thead><tr><th>요소</th><th>보이는가</th><th>대신 알리는 방법</th></tr></thead><tbody>
-<tr><td>체력, 피해량</td><td>보이지 않는다</td><td>발끝의 혈색, 화면 효과</td></tr>
-<tr><td>남은 시간</td><td>보이지 않는다</td><td>소리의 빠르기, 빛</td></tr>
-<tr><td>조작 안내</td><td>처음 하는 조작에서만 2초</td><td>해당 없음</td></tr>
-<tr><td>대사 창</td><td>대사가 있을 때</td><td>해당 없음</td></tr>
-<tr><td>만질 수 있는 물건</td><td>외곽선으로 항상 표시한다</td><td>해당 없음</td></tr>
-</tbody></table></div>
-<h3 id="s13-8">13.8 일시정지 메뉴</h3>
-<p>챕터 진행 중 ESC를 누르면 게임을 멈추고 메뉴를 연다.</p>
-<div class="table-wrapper"><table><thead><tr><th>단추</th><th>동작</th></tr></thead><tbody>
-<tr><td>재개</td><td>메뉴를 닫고 이어서 한다</td></tr>
-<tr><td>챕터 처음부터</td><td>이 챕터를 처음부터 다시 시작한다</td></tr>
-<tr><td>메인 메뉴</td><td>시작 화면으로 돌아간다. 마지막 체크포인트가 남는다</td></tr>
+<h2 id="design-2">2. 비전</h2>
+<p class="shot"><img src="assets/img/art/bedroom-target.jpg" alt="어두운 침실에 램프 하나가 켜져 있고 열린 문 너머로 붉은 빛과 검은 사람 형체가 보이는 목표 그림" width="1200" height="674" loading="lazy"></p>
+<p>위 그림은 목표로 삼는 분위기를 그린 것이며 게임 화면이 아니다. 1950년대 가정집의 왜곡된 기억처럼 보이고, 빠져나올 수 없는 악몽 속에서 숨을 참는 느낌을 준다.</p>
+<div class="table-wrapper"><table><thead><tr><th>감정</th><th>만드는 방법</th></tr></thead><tbody>
+<tr><td>무력감</td><td>반응 자체가 불가능한 상황을 보여 준다</td></tr>
+<tr><td>불쾌감</td><td>점프스케어 없이 픽셀과 어색한 면, 평범한 집 아래 숨은 이상함으로 만든다</td></tr>
+<tr><td>기다림의 공포</td><td>램프 불빛 하나에 기대는 침실에서 아무것도 하지 못하고 기다리게 한다</td></tr>
 </tbody></table></div>
 </section>
 
 <section>
-<h2 id="s14">14. 아트</h2>
-<p class="shot"><img src="assets/img/art/bedroom-target.jpg" alt="어두운 침실에 램프 하나가 켜져 있고 열린 문 너머로 붉은 빛과 검은 사람 형체가 보이는 목표 화면" width="1200" height="674" loading="lazy"></p>
-<h3 id="s14-1">14.1 화풍</h3>
+<h2 id="design-3">3. 톤앤무드와 참고 작품</h2>
+<p>고요함, 무력함, 은근한 공포가 기준이다. 방의 첫인상은 평범하고 따뜻해야 한다. 공포는 그 평범함이 조금씩 깨지면서 생긴다.</p>
+<div class="table-wrapper"><table><thead><tr><th>작품</th><th>참고할 점</th></tr></thead><tbody>
+<tr><td>Visage</td><td>어두운 복도에서 방 안 불빛만 보이는 장면. 평범한 가구와 이상한 사건의 공존</td></tr>
+<tr><td>What Remains of Edith Finch</td><td>움직일 수 없는 고정 시점에서 물건을 바라보는 장면</td></tr>
+<tr><td>The Longing</td><td>기다림 자체를 플레이로 삼는 극도로 느린 이동</td></tr>
+<tr><td>Layers of Fear</td><td>오래된 집 안의 채도 낮은 조명. 평범한 물건의 이상한 배치</td></tr>
+</tbody></table></div>
+<p>참고 작품은 모두 자유롭게 걸어 다닌다. MOTHER. PLEASE는 침대에서 한 발짝도 움직일 수 없다.</p>
+</section>
+
+<section>
+<h2 id="design-4">4. 비주얼 아이덴티티</h2>
+<h3 id="design-4-1">4.1 픽셀 로우폴리</h3>
 <p>면이 적은 3D 모델로 만들고, 화면 전체를 픽셀로 뭉개 보여 준다. 입체감과 조명은 유지한다. 1950년대 가정집의 왜곡된 기억처럼 보이는 것이 목표다.</p>
 <div class="table-wrapper"><table><thead><tr><th>대상</th><th>픽셀 효과</th></tr></thead><tbody>
 <tr><td>방, 가구, 토마스, 어머니</td><td>적용한다</td></tr>
 <tr><td>바르바탄과 그가 바꾼 물건, 관련 이펙트</td><td>적용하지 않는다. 혼자 선명해서 이질감이 난다</td></tr>
 </tbody></table></div>
-<h3 id="s14-2">14.2 픽셀 크기</h3>
+<p>바르바탄만 픽셀 효과에서 빼는 기능은 게임 코드에 없다. <span class="st st-none">미구현</span></p>
+<h3 id="design-4-2">4.2 화면 효과</h3>
+<div class="table-wrapper"><table><thead><tr><th>효과</th><th>목표 값</th><th>쓰는 때</th><th>적용 상태</th></tr></thead><tbody>
+<tr><td>픽셀</td><td>320 × 180칸, 칸 하나의 크기 4~6</td><td>항상</td><td><span class="st st-done">구현됨</span> 픽셀 재질이 게임 레벨에 들어 있다. 재질의 <code>Pixel</code> 값은 256이며 목표 값과의 관계는 <span class="st st-ref">미확인</span></td></tr>
+<tr><td>비네트</td><td>0.6~0.9</td><td>항상. 장면에 따라 바꾼다</td><td><span class="st st-ref">미확인</span></td></tr>
+<tr><td>채도</td><td>0.3~0.7</td><td>공포가 커질수록 바꾼다</td><td><span class="st st-ref">미확인</span></td></tr>
+<tr><td>대비</td><td>1.2</td><td>항상</td><td><span class="st st-ref">미확인</span></td></tr>
+<tr><td>색수차</td><td>0에서 0.8까지</td><td>어머니가 다가올 때, 절정</td><td><span class="st st-ref">미확인</span></td></tr>
+<tr><td>필름 그레인</td><td>세기 0.3, 알갱이 1.5</td><td>항상</td><td><span class="st st-ref">미확인</span></td></tr>
+<tr><td>블룸</td><td>램프 0.4, 바르바탄 1.2, 문턱값 0.8</td><td>두 광원에만</td><td><span class="st st-ref">미확인</span></td></tr>
+</tbody></table></div>
+<p>목표 값은 게임 화면에서 비교해 확정한다. <span class="status status-review">[검토필요]</span></p>
+<h3 id="design-4-3">4.3 픽셀 크기의 단계</h3>
 <p>화면을 가로 320, 세로 180칸으로 나눈 것을 기준으로 삼고 장면의 긴장에 따라 칸의 크기를 바꾼다.</p>
 <div class="table-wrapper"><table><thead><tr><th>장면</th><th>칸 하나의 크기 (화면 픽셀)</th><th>보이는 느낌</th></tr></thead><tbody>
 <tr><td>평소</td><td>4~6</td><td>형체로만 물건을 알아본다</td></tr>
@@ -741,63 +606,123 @@ flowchart TD
 <tr><td>절정</td><td>2~3</td><td>가장 붉고 가장 선명하다</td></tr>
 </tbody></table></div>
 <p>칸 크기의 최종 값은 게임 화면에서 비교해 정한다. <span class="status status-review">[검토필요]</span></p>
-<h3 id="s14-3">14.3 화면 효과</h3>
-<div class="table-wrapper"><table><thead><tr><th>효과</th><th>값</th><th>쓰는 때</th></tr></thead><tbody>
-<tr><td>비네트</td><td>0.6~0.9</td><td>항상. 장면에 따라 바꾼다</td></tr>
-<tr><td>채도</td><td>0.3~0.7</td><td>공포가 커질수록 바꾼다</td></tr>
-<tr><td>대비</td><td>1.2</td><td>항상</td></tr>
-<tr><td>색수차</td><td>0에서 0.8까지</td><td>어머니가 다가올 때, 절정</td></tr>
-<tr><td>필름 그레인</td><td>세기 0.3, 알갱이 1.5</td><td>항상</td></tr>
-<tr><td>블룸</td><td>램프 0.4, 바르바탄 1.2, 문턱값 0.8</td><td>두 광원에만</td></tr>
+<p>장면에 따라 칸 크기를 바꾸는 기능은 게임 코드에 없다. <span class="st st-none">미구현</span></p>
+</section>
+
+<section>
+<h2 id="design-5">5. 이펙트 제작 규칙</h2>
+<h3 id="design-5-1">5.1 세 가지 종류</h3>
+<div class="table-wrapper"><table><thead><tr><th>종류</th><th>표현</th><th>예</th></tr></thead><tbody>
+<tr><td>A · 악신</td><td>흰색과 네온 레드. 픽셀 효과를 적용하지 않는다</td><td>안개, 검은 손</td></tr>
+<tr><td>B · 신체 피해</td><td>채도가 낮은 갈색 계열의 피, 그림자</td><td>화상, 발끝의 혈색</td></tr>
+<tr><td>C · 환경</td><td>단색과 그림자</td><td>먼지, 링거 방울, 치료기의 열기</td></tr>
 </tbody></table></div>
-<p>위 값은 게임에 넣어 보고 확정한다. <span class="status status-review">[검토필요]</span></p>
-<h3 id="s14-4">14.4 색</h3>
+<p>선명하고 사실적인 피는 이용 등급을 올릴 수 있어 쓰지 않는다.</p>
+<h3 id="design-5-2">5.2 길이 나누기</h3>
+<p>길이가 바뀔 수 있는 이펙트는 시작, 반복, 끝의 세 개로 나눠 만든다. 반복 구간의 길이는 게임이 정한다. 그러면 게임 규칙이 바뀌어도 이펙트를 다시 만들지 않는다.</p>
+<div class="mermaid">
+flowchart LR
+  A["시작 · 고정 길이"] --> B["반복 · 게임이 길이를 정함"]
+  B --> C["끝 · 고정 길이"]
+</div>
+<h3 id="design-5-3">5.3 이펙트 목록</h3>
+<p>종류별 목록, 등급 기준, 입자 수 상한, 파일 이름 규칙은 <span class="status status-tbd">[TBD]</span></p>
+</section>
+
+<section>
+<h2 id="design-6">6. 색</h2>
 <ul class="swatches"><li><i style="background:#070604"></i><b>#070604</b><span>어둠. 화면의 70% 이상</span></li><li><i style="background:#1C1408"></i><b>#1C1408</b><span>어두운 중간색</span></li><li><i style="background:#3A2A18"></i><b>#3A2A18</b><span>갈색 중간색</span></li><li><i style="background:#5A3D22"></i><b>#5A3D22</b><span>침대와 나무 가구</span></li><li><i style="background:#C97C25"></i><b>#C97C25</b><span>램프. 안전</span></li><li><i style="background:#B52B1E"></i><b>#B52B1E</b><span>위협</span></li><li><i style="background:#FF2040"></i><b>#FF2040</b><span>바르바탄 전용</span></li><li><i style="background:#7A3020"></i><b>#7A3020</b><span>피</span></li></ul>
 <p>피는 채도를 낮춘 갈색 계열로만 그린다. 선명하고 사실적인 피는 이용 등급을 올릴 수 있다.</p>
-<h3 id="s14-5">14.5 침실 배치</h3>
+</section>
+
+<section>
+<h2 id="design-7">7. 글꼴</h2>
+<div class="table-wrapper"><table><thead><tr><th>쓰는 곳</th><th>기준</th></tr></thead><tbody>
+<tr><td>대사와 이야기 글</td><td>세리프 한글 글꼴. 상업적으로 쓸 수 있는 무료 글꼴만 고른다</td></tr>
+<tr><td>시작 화면의 영문 메뉴</td><td>Copperplate Gothic Light</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>대사 글꼴 후보</th><th>사용 조건</th><th>비고</th></tr></thead><tbody>
+<tr><td>마루부리</td><td>상업 이용 가능</td><td>대사 창에 들어 있다. 화풍과 맞아 이대로 확정하기를 권한다</td></tr>
+<tr><td>본명조</td><td>SIL OFL</td><td>굵기 3종</td></tr>
+<tr><td>고운바탕</td><td>SIL OFL</td><td>굵기 1종</td></tr>
+<tr><td>나눔명조</td><td>SIL OFL</td><td>굵기 3종</td></tr>
+<tr><td>KoPub 바탕체</td><td>무료 상업 가능</td><td>별도 배포</td></tr>
+</tbody></table></div>
+<p>대사 글꼴의 최종 선택은 게임 화면을 보고 정한다. <span class="status status-review">[검토필요]</span></p>
+</section>
+
+<section>
+<h2 id="design-8">8. 캐릭터</h2>
+<h3 id="design-8-1">8.1 토마스의 발끝과 왼팔</h3>
+<p><img src="assets/img/prop/leftarm03.jpg" alt="왼팔 모델" width="192" height="192" loading="lazy"></p>
+<p>두 발끝은 침대 너머 북쪽을 향해 항상 보인다. 왼팔은 침대 왼쪽에 겹쳐 놓는다. 몸이 상할 때는 발끝의 혈색이 옅어지는 것으로 먼저 알린다. 혈색 표현의 구현 상태는 <a class="xref" href="#system-8-1">시스템 기획서 8.1</a>에 있다.</p>
+<h3 id="design-8-2">8.2 어머니</h3>
+<p><img src="assets/img/prop/annie.jpg" alt="애니의 3D 모델" width="192" height="192" loading="lazy"></p>
+<p>모델 하나를 방 안에서 움직여 모든 장면을 만든다. 다른 모델로 바꾸지 않는다. 위치, 속도, 조명과의 관계로 공포를 만든다. 어머니에게는 픽셀 효과를 적용한다. 악신에게 물들수록 픽셀의 세기를 바꿀지는 <span class="status status-tbd">[TBD]</span></p>
+<h3 id="design-8-3">8.3 바르바탄</h3>
+<p>챕터 3의 검은 손 말고는 모습을 정하지 않았다. <span class="status status-tbd">[TBD]</span></p>
+</section>
+
+<section>
+<h2 id="design-9">9. 환경과 레벨 아트</h2>
+<h3 id="design-9-1">9.1 침실 평면도</h3>
 <div class="mock" data-screen><svg viewBox="0 0 1200 880" role="img" aria-label="침실 평면도. 위가 북쪽이다. 문은 북쪽 벽 오른쪽, 탁자와 램프는 북쪽 벽 왼쪽, 창문은 서쪽 벽, 침대 머리는 남쪽, 왼팔은 침대 왼쪽에 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1200" height="880" fill="#0d0b0a"/><rect x="200" y="90" width="800" height="700" fill="#171310" stroke="#8a919c" stroke-width="2" /><text x="600" y="60" font-size="26" fill="#a2a9b2" text-anchor="middle" font-weight="400">북쪽</text><text x="600" y="840" font-size="26" fill="#a2a9b2" text-anchor="middle" font-weight="400">남쪽 (플레이어의 머리)</text><text x="150" y="450" font-size="26" fill="#a2a9b2" text-anchor="middle" font-weight="400">서쪽</text><text x="1050" y="450" font-size="26" fill="#a2a9b2" text-anchor="middle" font-weight="400">동쪽</text><rect x="186" y="330" width="26" height="220" fill="#7fa0b5"/><text x="230" y="450" font-size="26" fill="#e6e8ea" text-anchor="start" font-weight="400">창문</text><rect x="740" y="76" width="170" height="26" fill="#d6414c"/><text x="825" y="145" font-size="26" fill="#e6e8ea" text-anchor="middle" font-weight="400">문</text><rect x="260" y="110" width="190" height="90" fill="#2e2118" stroke="#5b626b" stroke-width="2" /><circle cx="355" cy="155" r="26" fill="#c97c25"/><text x="355" y="240" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">탁자와 램프</text><rect x="460" y="330" width="280" height="440" fill="#4b4a48" stroke="#5a3d22" stroke-width="2" /><circle cx="560" cy="360" r="16" fill="#8b7464"/><circle cx="640" cy="360" r="16" fill="#8b7464"/><text x="600" y="420" font-size="24" fill="#fff" text-anchor="middle" font-weight="400">발끝</text><text x="600" y="580" font-size="30" fill="#fff" text-anchor="middle" font-weight="400">침대</text><rect x="440" y="500" width="34" height="190" rx="16" fill="#b08d78"/><text x="420" y="610" font-size="26" fill="#e6e8ea" text-anchor="end" font-weight="400">왼팔</text><rect x="780" y="660" width="60" height="80" fill="#26313a" stroke="#5b626b" stroke-width="2" /><text x="860" y="710" font-size="24" fill="#e6e8ea" text-anchor="start" font-weight="400">링거</text><rect x="890" y="340" width="90" height="200" fill="#2e2118" stroke="#5b626b" stroke-width="2" /><text x="870" y="450" font-size="24" fill="#e6e8ea" text-anchor="end" font-weight="400">서랍장</text><path d="M600 330V215" stroke="#a2a9b2" stroke-width="3" stroke-dasharray="8 8"/><text x="600" y="205" font-size="24" fill="#a2a9b2" text-anchor="middle" font-weight="400">시선</text></svg></div>
+<p>창문은 서쪽 벽, 문은 북쪽 벽 오른쪽, 탁자와 램프는 북쪽 벽 왼쪽에 둔다. 발끝은 북쪽을 향한다. 이 배치는 목표 배치이며 게임 레벨의 가구 좌표와는 대조하지 않았다. <span class="st st-ref">미확인</span></p>
+<h3 id="design-9-2">9.2 화면을 나누는 세 층</h3>
 <div class="table-wrapper"><table><thead><tr><th>층</th><th>보이는 것</th><th>역할</th></tr></thead><tbody>
 <tr><td>전경</td><td>침대, 발끝, 왼팔</td><td>항상 고정한다. 움직일 수 없음을 보여 준다</td></tr>
 <tr><td>중경</td><td>탁자, 램프, 서랍장, 창문</td><td>방의 유일한 빛이 있다</td></tr>
 <tr><td>원경</td><td>북쪽 벽, 문</td><td>평소에는 가장 어둡다. 어머니가 나타나는 곳이다</td></tr>
 </tbody></table></div>
-<p>어머니는 모델 하나를 방 안에서 움직여 연출한다. 거리, 속도, 조명과의 관계로 불안을 만든다.</p>
-<h3 id="s14-6">14.6 조명</h3>
+<h3 id="design-9-3">9.3 놓을 수 있는 물건</h3>
+<p>모델이 있는 물건은 <a class="xref" href="#design-11">11</a>장에 있다. 아래는 모델을 만들지 않은 후보다.</p>
+<div class="table-wrapper"><table><thead><tr><th>중요도</th><th>물건</th><th>놓는 곳</th><th>쓰임</th></tr></thead><tbody>
+<tr><td>중간</td><td>꽃병과 조화</td><td>협탁, 서랍장</td><td>겉으로만 아름다운 집을 보여 준다</td></tr>
+<tr><td>중간</td><td>일기장, 편지</td><td>침대 위, 서랍장</td><td>어머니의 심리를 보여 준다</td></tr>
+<tr><td>낮음</td><td>두꺼운 커튼</td><td>창문</td><td>창문의 빛을 조절한다</td></tr>
+<tr><td>낮음</td><td>손거울</td><td>서랍장 위</td><td>토마스의 모습을 비춘다</td></tr>
+<tr><td>낮음</td><td>유리 주사기</td><td>쟁반</td><td>어머니의 치료 도구. 크게 보여 주지 않는다</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="design-10">10. 조명</h2>
+<h3 id="design-10-1">10.1 빛의 뜻</h3>
 <div class="table-wrapper"><table><thead><tr><th>빛</th><th>색</th><th>뜻</th><th>규칙</th></tr></thead><tbody>
 <tr><td>스탠드 램프</td><td>호박색 2700K</td><td>안전</td><td>반경 80cm만 밝힌다. 그림자는 부드럽게 한다</td></tr>
 <tr><td>문틈의 빛</td><td>붉은색</td><td>어머니가 온다는 신호</td><td>문이 열릴수록 넓게 퍼진다</td></tr>
 <tr><td>창문의 빛</td><td>낮에는 자연광, 새벽에는 청회색</td><td>시간</td><td>장면의 시각에 맞춘다</td></tr>
 </tbody></table></div>
-<p>파랑이나 초록 조명으로 공포를 표현하지 않는다. 빛을 자주 깜빡이지 않고, 방 전체를 고르게 밝히지 않는다.</p>
-<p>챕터 1은 오후, 챕터 2는 아침, 챕터 3은 낮에 시작한다. 밤과 새벽의 조명을 쓰는 장면은 <span class="status status-review">[검토필요]</span></p>
-<h3 id="s14-7">14.7 이펙트</h3>
-<div class="table-wrapper"><table><thead><tr><th>종류</th><th>표현</th><th>예</th></tr></thead><tbody>
-<tr><td>바르바탄</td><td>흰색과 네온 레드. 픽셀 효과 제외</td><td>안개, 검은 손</td></tr>
-<tr><td>몸</td><td>갈색 계열의 피, 그림자</td><td>화상, 발끝 혈색</td></tr>
-<tr><td>환경</td><td>단색과 그림자</td><td>먼지, 링거 방울, 치료기의 열기</td></tr>
+<h3 id="design-10-2">10.2 시간에 따른 변화</h3>
+<p>챕터 1은 오후, 챕터 2는 아침, 챕터 3은 낮에 시작한다. 한 장면 안에서 심야부터 새벽까지 빛이 저절로 바뀌는 방식을 쓸지는 <span class="status status-review">[검토필요]</span></p>
+<p>시간에 따라 조명을 바꾸는 기능은 게임 코드에 없다. <span class="st st-none">미구현</span></p>
+<h3 id="design-10-3">10.3 쓰지 않는 조명</h3>
+<div class="table-wrapper"><table><thead><tr><th>조명</th><th>이유</th></tr></thead><tbody>
+<tr><td>파랑이나 초록의 공포 조명</td><td>색의 뜻이 호박색(안전), 붉은색(위협), 청회색(시간)으로 정해져 있다</td></tr>
+<tr><td>잦은 깜빡임</td><td>빛은 서서히 약해지게 한다</td></tr>
+<tr><td>방 전체를 고르게 밝히는 빛</td><td>빛 하나에 기대는 느낌이 사라진다</td></tr>
 </tbody></table></div>
-<p>길이가 바뀔 수 있는 이펙트는 시작, 반복, 끝의 세 개로 나눠 만든다. 반복 구간의 길이는 게임이 정한다. 이펙트별 목록과 입자 수 상한은 <span class="status status-tbd">[TBD]</span></p>
 </section>
 
 <section>
-<h2 id="s15">15. 등장물 도감</h2>
+<h2 id="design-11">11. 등장물 도감</h2>
 <p>그림은 색을 입히기 전의 모델 형태다.</p>
-<h3 id="s15-1">15.1 인물과 생물</h3>
+<h3 id="design-11-1">11.1 인물과 생물</h3>
 <div class="table-wrapper"><table><thead><tr><th>모습</th><th>이름</th><th>모델 파일</th><th>쓰임</th></tr></thead><tbody>
 <tr><td class="pic"><img src="assets/img/prop/tomas.jpg" alt="토마스 모델" width="192" height="192" loading="lazy"></td><td>토마스</td><td><code>SM_Tomas</code></td><td>팔이 붙은 전신 모델. 게임에서는 팔을 뺀 모델과 왼팔을 따로 쓴다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/leftarm03.jpg" alt="왼팔 모델" width="192" height="192" loading="lazy"></td><td>왼팔</td><td><code>LeftArm03</code></td><td>플레이어가 움직이는 팔. 뼈대가 있다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/annie.jpg" alt="애니 모델" width="192" height="192" loading="lazy"></td><td>애니</td><td><code>SM_Annie</code></td><td>어머니. 걷기, 앉기, 일어서기, 기계 조작, 달리기 동작을 쓴다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/butterfly.jpg" alt="나비 모델" width="192" height="192" loading="lazy"></td><td>나비</td><td><code>SM_Butterfly</code></td><td>미니게임 0의 목표</td></tr>
 </tbody></table></div>
-<h3 id="s15-2">15.2 이야기와 미니게임에 쓰는 물건</h3>
+<h3 id="design-11-2">11.2 이야기와 미니게임에 쓰는 물건</h3>
 <div class="table-wrapper"><table><thead><tr><th>모습</th><th>이름</th><th>모델 파일</th><th>쓰임</th></tr></thead><tbody>
 <tr><td class="pic"><img src="assets/img/prop/ir.jpg" alt="온열 치료기 모델" width="192" height="192" loading="lazy"></td><td>온열 치료기</td><td><code>SM_IR</code></td><td>THERMACORE-3000. 챕터 2의 위협</td></tr>
-<tr><td class="pic"><img src="assets/img/prop/ir_rmc.jpg" alt="치료기 리모컨 모델" width="192" height="192" loading="lazy"></td><td>치료기 리모컨</td><td><code>SM_IR_RMC</code></td><td>버튼(<code>SM_IR_RMC_Button</code>)을 눌러 치료기를 멈춘다</td></tr>
+<tr><td class="pic"><img src="assets/img/prop/ir_rmc.jpg" alt="치료기 리모컨 모델" width="192" height="192" loading="lazy"></td><td>치료기 리모컨</td><td><code>SM_IR_RMC</code></td><td>버튼(`SM_IR_RMC_Button`)을 눌러 치료기를 멈춘다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/voicerec.jpg" alt="자동응답기 모델" width="192" height="192" loading="lazy"></td><td>자동응답기</td><td><code>SM_VoiceREC</code></td><td>행크의 메시지가 나온다. 테이프 두 개가 따로 돈다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/tvstand.jpg" alt="텔레비전 모델" width="192" height="192" loading="lazy"></td><td>텔레비전</td><td><code>SM_TVStand</code></td><td>유리 화면에 의식 장면이 나온다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/cross.jpg" alt="십자가 모델" width="192" height="192" loading="lazy"></td><td>십자가</td><td><code>SM_Cross</code></td><td>신앙을 나타내는 벽 장식</td></tr>
 </tbody></table></div>
-<h3 id="s15-3">15.3 의료 물건</h3>
+<h3 id="design-11-3">11.3 의료 물건</h3>
 <div class="table-wrapper"><table><thead><tr><th>모습</th><th>이름</th><th>모델 파일</th><th>쓰임</th></tr></thead><tbody>
 <tr><td class="pic"><img src="assets/img/prop/ivstand.jpg" alt="링거 스탠드 모델" width="192" height="192" loading="lazy"></td><td>링거 스탠드</td><td><code>SM_IVStand</code></td><td>침대 머리맡 오른쪽에 둔다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/iv.jpg" alt="링거 병 모델" width="192" height="192" loading="lazy"></td><td>링거 병</td><td><code>SM_IV</code></td><td>스탠드에 건다</td></tr>
@@ -806,7 +731,7 @@ flowchart TD
 <tr><td class="pic"><img src="assets/img/prop/mdbottle03.jpg" alt="약병 3 모델" width="192" height="192" loading="lazy"></td><td>약병 3</td><td><code>SM_MDBottle03</code></td><td>빈 병과 뚜껑 모델이 따로 있다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/stantray.jpg" alt="스테인리스 쟁반 모델" width="192" height="192" loading="lazy"></td><td>스테인리스 쟁반</td><td><code>SM_StanTray</code></td><td>약병을 올려 둔다</td></tr>
 </tbody></table></div>
-<h3 id="s15-4">15.4 가구</h3>
+<h3 id="design-11-4">11.4 가구</h3>
 <div class="table-wrapper"><table><thead><tr><th>모습</th><th>이름</th><th>모델 파일</th><th>쓰임</th></tr></thead><tbody>
 <tr><td class="pic"><img src="assets/img/prop/bed.jpg" alt="침대 모델" width="192" height="192" loading="lazy"></td><td>침대</td><td><code>SM_Bed</code></td><td>플레이어가 누워 있는 자리</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/stand.jpg" alt="스탠드 램프 모델" width="192" height="192" loading="lazy"></td><td>스탠드 램프</td><td><code>SM_Stand</code></td><td>방의 주된 빛</td></tr>
@@ -824,7 +749,7 @@ flowchart TD
 <tr><td class="pic"><img src="assets/img/prop/door_door.jpg" alt="방문 모델" width="192" height="192" loading="lazy"></td><td>방문</td><td><code>SM_Door_Door</code></td><td>어머니가 드나든다. 문틈으로 붉은 빛이 샌다</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/window.jpg" alt="창문 모델" width="192" height="192" loading="lazy"></td><td>창문</td><td><code>SM_Window</code></td><td>나비와 교회가 보이는 곳</td></tr>
 </tbody></table></div>
-<h3 id="s15-5">15.5 생활 소품</h3>
+<h3 id="design-11-5">11.5 생활 소품</h3>
 <div class="table-wrapper"><table><thead><tr><th>모습</th><th>이름</th><th>모델 파일</th><th>쓰임</th></tr></thead><tbody>
 <tr><td class="pic"><img src="assets/img/prop/radio.jpg" alt="라디오 모델" width="192" height="192" loading="lazy"></td><td>라디오</td><td><code>SM_Radio</code></td><td>1950년대 가정의 필수품</td></tr>
 <tr><td class="pic"><img src="assets/img/prop/frame.jpg" alt="액자 모델" width="192" height="192" loading="lazy"></td><td>액자</td><td><code>SM_Frame</code></td><td>가족사진. 그림을 바꿔 세 종류로 쓴다</td></tr>
@@ -842,117 +767,565 @@ flowchart TD
 </section>
 
 <section>
-<h2 id="s16">16. 소리</h2>
-<div class="table-wrapper"><table><thead><tr><th>소리</th><th>재생</th><th>쓰는 때</th><th>파일</th></tr></thead><tbody>
-<tr><td>시작 화면 음악</td><td>반복</td><td>시작 화면</td><td><code>MP_themesong</code></td></tr>
-<tr><td>챕터 인트로</td><td>한 번</td><td>인트로 화면</td><td><code>chapter_intro</code></td></tr>
-<tr><td>방 배경음</td><td>반복</td><td>챕터 1 전체. 나비를 다 찾으면 멎는다</td><td><code>ambience</code></td></tr>
-<tr><td>새소리</td><td>한 번</td><td>챕터 1 시작</td><td><code>bird</code></td></tr>
-<tr><td>인부 소리</td><td>한 번</td><td>챕터 2 시작부터 어머니가 말할 때까지</td><td><code>worker</code></td></tr>
-<tr><td>어머니 발소리</td><td>시퀀스에 맞춰</td><td>들어오고 나갈 때</td><td><code>hardwook_foot</code></td></tr>
-<tr><td>의자 소리</td><td>시퀀스에 맞춰</td><td>앉고 일어설 때</td><td><code>sittingsound</code></td></tr>
-<tr><td>치료기 켜는 소리</td><td>한 번</td><td>어머니가 기계를 켤 때</td><td><code>playmachine_sound</code></td></tr>
-<tr><td>과열되는 소리</td><td>반복</td><td>미니게임 1</td><td><code>minigame1</code></td></tr>
-<tr><td>테이프 도는 소리</td><td>반복</td><td>행크의 메시지</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>팔 스치는 소리</td><td>반복</td><td>팔이 움직이는 동안</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>버튼 누르는 소리</td><td>한 번</td><td>E를 눌렀을 때</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>미니게임 성공, 실패</td><td>한 번</td><td>결과가 나올 때</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-<tr><td>음성</td><td>대사에 맞춰</td><td>애니, 행크, 바르바탄</td><td><span class="status status-tbd">[TBD]</span></td></tr>
-</tbody></table></div>
-</section>
-
-<section>
-<h2 id="s17">17. 개발 현황</h2>
-<p>2026년 12월 15일의 게임 프로젝트를 읽어 정리했다.</p>
-<h3 id="s17-1">17.1 챕터별 상태</h3>
-<div class="table-wrapper"><table><thead><tr><th>챕터</th><th>대사</th><th>진행 데이터</th><th>시퀀스</th><th>미니게임</th><th>처음부터 끝까지 플레이</th></tr></thead><tbody>
-<tr><td>챕터 1</td><td>완성 (35줄)</td><td>완성</td><td>잠드는 연출 없음</td><td>완성</td><td>가능</td></tr>
-<tr><td>챕터 2</td><td>완성 (41줄)</td><td>완성</td><td>깨어나기, 테이프, 실패 연출 없음</td><td>완성</td><td>가능</td></tr>
-<tr><td>챕터 3</td><td>완성 (57줄)</td><td>없음</td><td>없음</td><td>없음</td><td>불가능</td></tr>
-<tr><td>챕터 4</td><td>초안 (12줄)</td><td>없음</td><td>없음</td><td>없음</td><td>불가능</td></tr>
-<tr><td>챕터 5</td><td>없음</td><td>없음</td><td>없음</td><td>없음</td><td>불가능</td></tr>
-</tbody></table></div>
-<h3 id="s17-2">17.2 기능별 상태</h3>
-<div class="table-wrapper"><table><thead><tr><th>기능</th><th>상태</th><th>남은 일</th></tr></thead><tbody>
-<tr><td>챕터 진행</td><td>작동한다</td><td>마지막 챕터 뒤의 처리</td></tr>
-<tr><td>대사 출력</td><td>작동한다</td><td>이름 표시, 음성, 나타나고 사라지는 연출</td></tr>
-<tr><td>저장과 이어하기</td><td>작동한다</td><td>마지막 저장 시각</td></tr>
-<tr><td>시작 화면, 옵션, 팝업</td><td>작동한다</td><td>챕터 5 카드, 마우스를 올렸을 때의 연출</td></tr>
-<tr><td>챕터 인트로와 클리어</td><td>작동한다</td><td>인트로 소리, CHAPTER CLEAR 문구</td></tr>
-<tr><td>왼팔 조작</td><td>작동한다</td><td>새 캐릭터 코드로 옮기는 중이다</td></tr>
-<tr><td>픽셀 효과</td><td>적용했다</td><td>장면별 칸 크기, 바르바탄 제외 처리</td></tr>
-<tr><td>언어</td><td>메뉴만 영어로 바뀐다</td><td>대사 번역</td></tr>
-<tr><td>일시정지 메뉴</td><td>없다</td><td>전체</td></tr>
-<tr><td>물건 외곽선</td><td>없다</td><td>전체</td></tr>
-<tr><td>바르바탄의 모습</td><td>없다</td><td>모델, 이펙트</td></tr>
-</tbody></table></div>
-<h3 id="s17-3">17.3 기획과 게임이 다른 곳</h3>
-<p>'기획'은 이 문서의 내용이고 '제안'은 어느 쪽에 맞추면 좋을지에 대한 의견이다.</p>
-<div class="table-wrapper"><table><thead><tr><th>번호</th><th>항목</th><th>기획</th><th>지금 게임</th><th>제안</th></tr></thead><tbody>
-<tr><td class="n">1</td><td>남은 시간</td><td>표시하지 않는다 (<a class="xref" href="#s13-7">13.7</a>)</td><td>미니게임 1에서 60초를 숫자로 센다</td><td>기획대로 숨긴다. 대신 소리와 빛으로 알린다</td></tr>
-<tr><td class="n">2</td><td>버튼 누르기</td><td>E를 연타한다 (<a class="xref" href="#s6-3">6.3</a>)</td><td>E를 한 번 누르면 성공한다</td><td>플레이해 보고 정한다</td></tr>
-<tr><td class="n">3</td><td>시작 단추</td><td>바로 시작한다 (<a class="xref" href="#s13-2">13.2</a>)</td><td>확인 창이 항상 뜬다</td><td>이어하기는 바로, 확인 창은 뺀다</td></tr>
-<tr><td class="n">4</td><td>챕터 선택 단추</td><td>클리어한 챕터가 있을 때만 켜진다 (<a class="xref" href="#s13-2">13.2</a>)</td><td>항상 켜져 있다</td><td>기획대로 맞춘다</td></tr>
-<tr><td class="n">5</td><td>대사 넘기기</td><td>음성이 있는 대사는 자동 (<a class="xref" href="#s11-1">11.1</a>)</td><td>대부분 입력을 기다린다</td><td>음성을 넣을 때 바꾼다</td></tr>
-<tr><td class="n">6</td><td>대사 중 팔 조작</td><td>막지 않는다 (<a class="xref" href="#s9-4">9.4</a>)</td><td>막는다</td><td>플레이해 보고 정한다</td></tr>
-<tr><td class="n">7</td><td>대사 창</td><td>1500 × 180, 나눔스퀘어 (<a class="xref" href="#s11-3">11.3</a>)</td><td>1282 × 225, 마루부리</td><td>게임의 마루부리가 화풍에 맞는다. 글꼴은 게임 쪽을 권한다</td></tr>
-<tr><td class="n">8</td><td>말하는 사람 이름</td><td>한국어 이름 (<a class="xref" href="#s11-2">11.2</a>)</td><td><code>tomas</code> 같은 ID가 그대로 나온다</td><td>고쳐야 한다 (<a class="xref" href="#s17-4">17.4</a>)</td></tr>
-<tr><td class="n">9</td><td>클리어 메뉴</td><td>단추 2개와 CHAPTER CLEAR (<a class="xref" href="#s13-6">13.6</a>)</td><td>단추 3개(exit 추가), 문구 없음</td><td>기획대로 맞춘다</td></tr>
-<tr><td class="n">10</td><td>엔딩 뒤</td><td>시작 화면으로 돌아간다 (<a class="xref" href="#s13-6">13.6</a>)</td><td>마지막 챕터 뒤에 시작 화면으로 돌아가지 않는다</td><td>고쳐야 한다</td></tr>
-<tr><td class="n">11</td><td>나비 찾기 안내</td><td>안내 문구를 2초 보여 준다 (<a class="xref" href="#s5-3">5.3</a>)</td><td>문구가 없다</td><td>기획대로 넣는다</td></tr>
-<tr><td class="n">12</td><td>챕터 1의 끝</td><td>잠드는 연출 (<a class="xref" href="#s5-2">5.2</a>)</td><td>바로 클리어 메뉴가 뜬다</td><td>연출을 만든다</td></tr>
-<tr><td class="n">13</td><td>챕터 2의 시작</td><td>인부 소리와 깨어나는 연출 (<a class="xref" href="#s6-2">6.2</a>)</td><td>소리 없이 대사로 시작한다</td><td><code>worker</code> 파일은 이미 있다</td></tr>
-<tr><td class="n">14</td><td>챕터 2의 테이프</td><td>행크가 말할 때 돈다 (<a class="xref" href="#s6-2">6.2</a>)</td><td>돌지 않는다</td><td>챕터 1의 시퀀스를 다시 쓴다</td></tr>
-<tr><td class="n">15</td><td>새소리, 인트로 소리</td><td>재생한다 (<a class="xref" href="#s16">16</a>)</td><td>파일만 있고 쓰지 않는다</td><td>연결한다</td></tr>
-<tr><td class="n">16</td><td>미니게임 1 실패</td><td>실패 연출이 나온다 (<a class="xref" href="#s6-3">6.3</a>)</td><td>대사만 나오고 다시 시작한다</td><td>연출을 만든다</td></tr>
-<tr><td class="n">17</td><td>픽셀 칸</td><td>가로 320칸 기준 (<a class="xref" href="#s14-2">14.2</a>)</td><td>머티리얼 값이 256이다</td><td>화면을 비교해 하나로 정한다</td></tr>
-<tr><td class="n">18</td><td>챕터 사진</td><td>5장 (<a class="xref" href="#s13-3">13.3</a>)</td><td>4장만 놓여 있다</td><td>챕터 5 그림과 카드를 추가한다</td></tr>
-</tbody></table></div>
-<h3 id="s17-4">17.4 고쳐야 할 오류</h3>
-<div class="table-wrapper"><table><thead><tr><th>번호</th><th>증상</th><th>원인</th><th>고칠 곳</th></tr></thead><tbody>
-<tr><td class="n">1</td><td>대사 위에 이름 대신 <code>tomas</code>, <code>hank</code>가 나온다</td><td>이름표의 찾는 말이 한국어(토마스)로 들어 있어 ID로 찾지 못한다</td><td><code>DA_Speakers</code>의 키를 <code>tomas</code>, <code>hank</code>, <code>annie</code>, <code>varbatan</code>으로 바꾼다</td></tr>
-<tr><td class="n">2</td><td>챕터 2 인트로 제목이 "Motehr, Please"로 나온다</td><td>오타</td><td><code>DA_CH02</code>의 부제를 "Mother. Please"로 바꾼다</td></tr>
-<tr><td class="n">3</td><td>손이 버튼에 닿아 보이는데 E가 듣지 않는다</td><td>판정 거리가 5cm다. 12월 16일 플레이 기록에서 5.03~10.68cm 거리에서 E를 40번쯤 눌러 모두 실패했다</td><td><code>BP_MG1</code>의 판정 거리를 10cm쯤으로 늘리거나 손끝을 기준으로 잰다</td></tr>
-<tr><td class="n">4</td><td>챕터 3 대사 데이터가 한 컴퓨터에만 있다</td><td><code>DA_CH03_Dialogue</code>가 저장소에 올라가지 않았다</td><td>저장소에 올린다</td></tr>
-<tr><td class="n">5</td><td>대사에 맞춤법 오류가 있다</td><td>"제작년", "또렸히", "정체를알", "건 만"</td><td>CSV에서 "재작년", "또렷이", "정체를 알", "건만"으로 바꾼다</td></tr>
-</tbody></table></div>
-</section>
-
-<section>
-<h2 id="s18">18. 미정 항목</h2>
+<h2 id="design-12">12. 미정 항목</h2>
 <div class="table-wrapper"><table><thead><tr><th>항목</th><th>정해야 할 것</th><th>영향받는 곳</th></tr></thead><tbody>
-<tr><td>챕터 5와 결말</td><td>행크에게 연락하는 방법과 계기, 어머니가 다가오는 이유</td><td><a class="xref" href="#s4-3">4.3</a>, <a class="xref" href="#s8-2">8.2</a></td></tr>
-<tr><td>챕터 4</td><td>제목의 의미, 사건 순서, 미니게임</td><td><a class="xref" href="#s8-1">8.1</a></td></tr>
-<tr><td>바르바탄의 모습</td><td>전체 형태, 목소리, 유물이 집에 닿는 과정</td><td><a class="xref" href="#s2-3">2.3</a>, <a class="xref" href="#s3-5">3.5</a>, <a class="xref" href="#s14-7">14.7</a></td></tr>
-<tr><td>미니게임 2</td><td>조작 방식과 판정 수치</td><td><a class="xref" href="#s7-3">7.3</a></td></tr>
-<tr><td>미니게임 1</td><td>연타 횟수, 남은 시간을 알리는 방법</td><td><a class="xref" href="#s6-3">6.3</a></td></tr>
-<tr><td>조셉 신부</td><td>화면에 직접 나오는지</td><td><a class="xref" href="#s3-4">3.4</a></td></tr>
-<tr><td>시선 조작</td><td>미니게임 0 밖에서도 쓰는지</td><td><a class="xref" href="#s9-3">9.3</a></td></tr>
-<tr><td>대사 창</td><td>글꼴과 위치, 자동으로 넘길 대사</td><td><a class="xref" href="#s11-1">11.1</a>, <a class="xref" href="#s11-3">11.3</a></td></tr>
-<tr><td>엔딩 뒤의 시작 단추</td><td>새 게임인지, 챕터 선택으로 보내는지</td><td><a class="xref" href="#s12-2">12.2</a>, <a class="xref" href="#s13-6">13.6</a></td></tr>
-<tr><td>시작 화면 연출</td><td>시작할 때의 가속, 사진이 나타나는 순서</td><td><a class="xref" href="#s13-2">13.2</a>, <a class="xref" href="#s13-3">13.3</a></td></tr>
-<tr><td>밤과 새벽 조명</td><td>어느 챕터에서 쓰는지</td><td><a class="xref" href="#s14-6">14.6</a></td></tr>
-<tr><td>화면 효과 값</td><td>픽셀 칸 크기와 효과 세기</td><td><a class="xref" href="#s14-2">14.2</a>, <a class="xref" href="#s14-3">14.3</a></td></tr>
-<tr><td>소리</td><td>테이프, 팔, 버튼, 성공과 실패 소리, 음성</td><td><a class="xref" href="#s16">16</a></td></tr>
-<tr><td>일본어</td><td>지원 여부</td><td><a class="xref" href="#s1-1">1.1</a></td></tr>
+<tr><td>화면 효과 값</td><td>픽셀 칸 크기와 효과 세기</td><td><a class="xref" href="#design-4-2">4.2</a>, <a class="xref" href="#design-4-3">4.3</a></td></tr>
+<tr><td>이펙트 목록</td><td>종류별 목록과 제작 규격</td><td><a class="xref" href="#design-5-3">5.3</a></td></tr>
+<tr><td>대사 글꼴</td><td>마루부리로 확정할지</td><td><a class="xref" href="#design-7">7</a></td></tr>
+<tr><td>바르바탄의 모습</td><td>전체 형태</td><td><a class="xref" href="#design-8-3">8.3</a></td></tr>
+<tr><td>어머니의 픽셀 세기</td><td>물들수록 바꿀지</td><td><a class="xref" href="#design-8-2">8.2</a></td></tr>
+<tr><td>시간에 따른 조명</td><td>챕터마다 고정할지, 저절로 바뀌게 할지</td><td><a class="xref" href="#design-10-2">10.2</a></td></tr>
+<tr><td>화면 요소의 모양</td><td>메뉴, 팝업, 자막의 디자인 기준</td><td><a class="xref" href="#system-8">시스템 기획서 8</a></td></tr>
+<tr><td>에셋 관리</td><td>이름 규칙과 폴더 구조</td><td><a class="xref" href="assets.html">에셋 리스트</a></td></tr>
 </tbody></table></div>
 </section>
 <section>
-<h2 id="changes">변경 이력</h2>
+<h2 id="design-changes">변경 이력</h2>
 <details class="rules"><summary>변경 이력 표</summary>
 <div class="table-wrapper"><table><thead><tr><th>버전</th><th>구분</th><th>항목</th><th>기존 내용</th><th>변경 내용</th><th>비고</th></tr></thead><tbody>
-<tr><td>v1.0.0</td><td>신규</td><td>전체</td><td>게임 소개서, 시나리오, 디자인 바이블, 시스템 기획서로 나뉜 문서 4개</td><td>통합 기획서 하나로 합쳤다</td><td>게임 프로젝트의 2026년 12월 15일 상태와 비교</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>챕터 번호와 제목</td><td>챕터 0 My home, 챕터 1 Mother. Please</td><td>챕터 1 붉은 나비, 챕터 2 엄마.제발부터 5개</td><td>챕터 선택 화면과 게임 데이터에 맞춤</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>플레이타임과 가격</td><td>400분 이상, 9,000원</td><td>3시간, 12,000원</td><td>더 나중에 쓴 문서의 값</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>이야기</td><td>전기 치료, 거머리, 생존 신호, 탈출</td><td>온열 치료기, 십자가와 검은 손, 종교 물건</td><td>챕터 1~4 대사 파일에 맞춤</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>바르바탄의 행동</td><td>토마스를 직접 해치지 않는다</td><td>목소리와 손으로 접근한다</td><td>챕터 3 대사에 맞춤</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>주인공 이름</td><td>게임에서 밝히지 않는다</td><td>어머니와 행크가 토마스라고 부른다</td><td>대사 파일에 맞춤</td></tr>
-<tr><td>v1.0.0</td><td>수정</td><td>대사 화자</td><td>화자 표시 없음</td><td>이름을 표시한다</td><td>여러 사람의 대사가 생김</td></tr>
-<tr><td>v1.0.0</td><td>추가</td><td>조작과 미니게임 수치</td><td>대부분 미정</td><td>팔과 시선 속도, 판정 거리, 제한 시간을 적었다</td><td>게임에 들어간 값</td></tr>
-<tr><td>v1.0.0</td><td>추가</td><td>개발 현황</td><td>없음</td><td>챕터별, 기능별 상태와 기획과 다른 곳 18건, 오류 5건</td><td>없음</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>문서 구성</td><td>0장부터 12장, 3-A장</td><td>1장부터 12장</td><td>문서마다 따로 읽을 수 있게 나눔</td></tr>
+<tr><td>v2.0.0</td><td>추가</td><td>화면 효과의 적용 상태</td><td>모두 적용한 것처럼 읽혔다</td><td>픽셀 말고는 확인하지 못했다고 표시</td><td>게임 파일과 대조</td></tr>
+<tr><td>v2.0.0</td><td>추가</td><td>등장물 도감</td><td>없음</td><td>모델 그림과 파일 이름</td><td>게임에 모델이 생김</td></tr>
+<tr><td>v2.0.0</td><td>삭제</td><td>휴대폰, 전기 치료기, 어머니의 4단계 등장</td><td>물건 후보와 삭제 예정 항목</td><td>뺐다</td><td>지금 이야기에 나오지 않음</td></tr>
+<tr><td>v2.0.0</td><td>수정</td><td>대사 글꼴 후보</td><td>4종</td><td>마루부리를 더한 5종</td><td>게임의 대사 창이 쓰고 있음</td></tr>
 </tbody></table></div>
 </details>
 </section>
+</article>
+<article class="doc" id="system" data-title="시스템 기획서">
+<header class="doc-head"><h1>시스템 기획서 <span class="ver">v4.0.0</span></h1><p class="lede">조작, 미니게임, 저장, 화면의 동작과 게임에 구현된 정도를 정리한다.</p>
+<div class="doc-meta"><span class="version">v4.0.0</span><span class="doc-date">2026-12-24</span><span class="doc-author">재현</span><span class="doc-summary">정하지 않음 29 · 검토 필요 7 · 기획과 다름 28 · 미구현 46 · 미확인 6</span></div>
+<div class="doc-tools"><a href="#system-1-4">개발 현황</a><a href="#system-11">차이와 오류</a><a href="#system-12">미정 항목</a><a href="#system-changes">변경 이력</a></div></header>
+<section>
+<h2 id="system-1">1. 문서 개요</h2>
+<p>게임이 어떻게 동작하는지 정한다. 이야기는 <a class="xref" href="#scenario">시나리오 기획서</a>, 화면의 모습은 <a class="xref" href="#design">디자인 바이블</a>에서 정한다. '지금 게임'은 2026년 12월 16일까지의 게임 프로젝트를 읽어 적은 내용이다.</p>
+<h3 id="system-1-1">1.1 구현 상태 표시</h3>
+<p>모든 기능에 아래 표시 중 하나를 붙인다. 표시가 <code>구현됨</code>이 아니면 게임에 없거나 기획과 다르다.</p>
+<div class="legend">
+<div class="table-wrapper"><table><thead><tr><th>표시</th><th>뜻</th></tr></thead><tbody>
+<tr><td><span class="st st-done">구현됨</span></td><td>게임에 들어 있고 기획과 같다</td></tr>
+<tr><td><span class="st st-sub">기획과 다름</span></td><td>게임에 들어 있지만 기획과 다르게 동작한다</td></tr>
+<tr><td><span class="st st-none">미구현</span></td><td>기획만 있고 게임에는 없다</td></tr>
+<tr><td><span class="st st-ref">미확인</span></td><td>파일만 읽어서는 알 수 없다. 게임을 실행해 봐야 한다</td></tr>
+<tr><td><span class="status status-tbd">[TBD]</span></td><td>기획을 정하지 않았다</td></tr>
+<tr><td><span class="status status-review">[검토필요]</span></td><td>기획을 적었지만 확인이 필요하다</td></tr>
+</tbody></table></div>
+</div>
+<h3 id="system-1-2">1.2 확인 방법</h3>
+<p>게임을 직접 실행해 확인한 항목은 없다. '확인' 칸에는 무엇을 읽고 판단했는지 적는다.</p>
+<div class="legend">
+<div class="table-wrapper"><table><thead><tr><th>확인</th><th>읽은 것</th><th>한계</th></tr></thead><tbody>
+<tr><td>코드</td><td>C++ 소스</td><td>규칙은 정확하다. 실제로 보이는 모습은 알 수 없다</td></tr>
+<tr><td>파일 값</td><td>위젯, 블루프린트, 데이터 파일(.uasset)에 저장된 값</td><td>저장된 값은 정확하다. 화면에 그려진 결과는 알 수 없다</td></tr>
+<tr><td>플레이 기록</td><td>12월 16일 실행 기록(로그)</td><td>기록에 남은 동작만 알 수 있다</td></tr>
+<tr><td>추정</td><td>블루프린트의 노드 이름과 배치</td><td>노드 사이의 연결선은 읽지 못했다</td></tr>
+<tr><td>없음</td><td>코드와 데이터 파일을 찾아봤지만 해당 기능이 없었다</td><td>블루프린트 안에만 있는 기능은 놓쳤을 수 있다</td></tr>
+</tbody></table></div>
+</div>
+<h3 id="system-1-3">1.3 용어</h3>
+<div class="table-wrapper"><table><thead><tr><th>용어</th><th>뜻</th></tr></thead><tbody>
+<tr><td>챕터</td><td>이야기의 큰 단위. 저장, 챕터 선택, 인트로 화면의 기준이다</td></tr>
+<tr><td>스텝</td><td>챕터를 이루는 한 단계. 대사 블록, 시퀀스, 미니게임, 화면 중 하나다</td></tr>
+<tr><td>대사 블록</td><td>한 번에 이어서 나오는 대사 묶음. 이름(블록 ID)으로 부른다</td></tr>
+<tr><td>시퀀스</td><td>언리얼 시퀀서로 만든 연출. 인물의 움직임과 소리를 담는다</td></tr>
+<tr><td>체크포인트</td><td>자동 저장이 일어나는 스텝. 이어하기는 여기서 시작한다</td></tr>
+</tbody></table></div>
+<h3 id="system-1-4">1.4 챕터별 개발 현황</h3>
+<div class="table-wrapper"><table><thead><tr><th>챕터</th><th>대사</th><th>진행 데이터</th><th>미니게임</th><th>상태</th></tr></thead><tbody>
+<tr><td>챕터 1</td><td>35줄</td><td>있음</td><td>있음</td><td><span class="st st-done">구현됨</span> 끝까지 이어진다. 빠진 연출은 <a class="xref" href="#system-10-1">10.1</a></td></tr>
+<tr><td>챕터 2</td><td>41줄</td><td>있음</td><td>있음</td><td><span class="st st-done">구현됨</span> 끝까지 이어진다. 빠진 연출은 <a class="xref" href="#system-10-2">10.2</a></td></tr>
+<tr><td>챕터 3</td><td>57줄</td><td>없음</td><td>없음</td><td><span class="st st-none">미구현</span> 대사만 있다</td></tr>
+<tr><td>챕터 4</td><td>초안 12줄</td><td>없음</td><td>없음</td><td><span class="st st-none">미구현</span> 대사 초안만 있다</td></tr>
+<tr><td>챕터 5</td><td>없음</td><td>없음</td><td>없음</td><td><span class="st st-none">미구현</span></td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-2">2. 조작 시스템</h2>
+<p>플레이어가 쓰는 입력은 왼팔, 시선, 상호작용의 세 가지다.</p>
+<h3 id="system-2-1">2.1 입력</h3>
+<div class="table-wrapper"><table><thead><tr><th>입력</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>방향키</td><td>왼팔을 앞뒤, 좌우로 옮긴다. 누르고 있는 동안만 움직인다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>마우스 끌기</td><td>시선을 옮긴다. 미니게임 0 밖에서도 쓸지는 <span class="status status-tbd">[TBD]</span></td><td>미니게임 0에서만 쓸 수 있다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>E</td><td>손이 닿은 물건을 누른다</td><td>미니게임 1에서만 작동한다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>스페이스바</td><td>대사를 끝까지 보여 주거나 다음 대사로 넘긴다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td>ESC</td><td>일시정지 메뉴를 연다 (<a class="xref" href="#system-8-8">8.8</a>)</td><td>아무 일도 일어나지 않는다</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+</tbody></table></div>
+<h3 id="system-2-2">2.2 왼팔 이동</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>이동 속도</td><td>1초에 1cm <span class="status status-review">[검토필요]</span></td><td>1초에 1cm</td><td><span class="st st-done">구현됨</span></td><td>파일 값, 플레이 기록</td></tr>
+<tr><td>이동 평면</td><td>수평면. 팔을 들어 올릴 수 없다</td><td>어깨 높이의 수평면에 고정된다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>최대 거리</td><td>어깨에서 60cm</td><td>60cm. 위팔 30cm와 아래팔 30cm</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>거리 끝에 닿았을 때</td><td>그 방향만 막힌다</td><td>원의 가장자리에 멈춘다. 다른 방향으로는 움직인다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>팔꿈치</td><td>손의 위치에 맞춰 저절로 굽는다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>침대 통과 막기</td><td>팔이 침대 아래로 내려가지 않는다</td><td>높이가 고정되어 내려가지 않는다. 물건과 부딪히는 처리는 없다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>속도 조절</td><td>옵션에서 바꿀지는 <span class="status status-tbd">[TBD]</span></td><td>없다</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>옮기는 거리</th><th>걸리는 시간</th></tr></thead><tbody>
+<tr><td>5cm</td><td>5초</td></tr>
+<tr><td>10cm</td><td>10초</td></tr>
+<tr><td>30cm</td><td>30초</td></tr>
+<tr><td>60cm</td><td>60초</td></tr>
+</tbody></table></div>
+<h3 id="system-2-3">2.3 상호작용</h3>
+<p>E 키 하나로 통일한다. 손이 닿았는지 판정하는 방법은 미니게임마다 따로 정한다. 만질 수 있는 물건을 외곽선으로 표시하는 기능은 <a class="xref" href="#system-8-1">8.1</a>을 따른다.</p>
+<h3 id="system-2-4">2.4 시선 이동</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>조작</td><td>화면 가운데의 눈동자를 잡고 끈다. 끄는 방향으로 시선이 돌아간다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>속도</td><td>일정하다. 멀리 끌어도 빨라지지 않는다</td><td>1초에 3도로 일정하다</td><td><span class="st st-done">구현됨</span></td><td>코드, 파일 값</td></tr>
+<tr><td>범위</td><td>좌우 90도, 위아래 45도</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>놓았을 때</td><td>바로 멈춘다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>눈 화면 요소</th><th>지금 게임의 값</th></tr></thead><tbody>
+<tr><td>눈꺼풀</td><td>그림 8장을 1초에 45장 속도로 재생한다. 잡으면 뜨고 놓으면 감긴다</td></tr>
+<tr><td>끌 수 있는 거리</td><td>화면 높이의 6.1%. 위아래로는 그 68%까지다</td></tr>
+<tr><td>움직이지 않는 구간</td><td>끌 수 있는 거리의 안쪽 15%</td></tr>
+<tr><td>놓은 뒤</td><td>눈동자가 0.15초 만에 가운데로 돌아온다</td></tr>
+<tr><td>비네트</td><td>끄는 방향의 화면 가장자리에 나타난다. 최대 불투명도 50%, 나타나는 데 0.1초, 사라지는 데 0.2초</td></tr>
+<tr><td>기다릴 때</td><td>눈동자가 1초에 한 번 두근거린다</td></tr>
+</tbody></table></div>
+<h3 id="system-2-5">2.5 입력을 막는 때</h3>
+<div class="table-wrapper"><table><thead><tr><th>상황</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>시퀀스 재생 중</td><td>입력을 모두 막는다</td><td>막는 처리가 없다. 방향키로 팔이 움직인다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>챕터 1과 챕터 2의 과열 전</td><td>팔이 움직이지 않는다. 왼손은 챕터 2의 사고 때 처음 움직인다 (<a class="xref" href="#scenario-3-1">시나리오 기획서 3.1</a>)</td><td>처음부터 방향키로 팔이 움직인다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>대사 출력 중</td><td>과열 뒤라면 팔 이동은 막지 않는다</td><td>막지 않는다. E는 막힌다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>미니게임 0</td><td>팔을 막고 시선만 연다</td><td>같다. 나비를 찾은 뒤의 대사 중에는 시선도 막는다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>미니게임 1의 안내와 실패 대사</td><td>팔과 E를 막는다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>미니게임 1 전체</td><td>시선을 고정한다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-3">3. 챕터 구조 시스템</h2>
+<h3 id="system-3-1">3.1 챕터 목록</h3>
+<p>제목은 <a class="xref" href="#scenario-4-1">시나리오 기획서 4.1</a>을 따른다. 게임에 등록된 챕터는 1과 2뿐이라 챕터 3부터는 열리지 않는다. 두 챕터는 같은 방 레벨(<code>C_Test</code>)을 쓴다.</p>
+<h3 id="system-3-2">3.2 스텝</h3>
+<p>챕터는 스텝을 순서대로 실행한다. 순서와 설정은 <code>DA_CH01</code>, <code>DA_CH02</code>에 있다. <span class="st st-done">구현됨</span></p>
+<div class="table-wrapper"><table><thead><tr><th>스텝 종류</th><th>하는 일</th></tr></thead><tbody>
+<tr><td>대사 블록</td><td>대사 묶음을 끝까지 보여 준다</td></tr>
+<tr><td>시퀀스</td><td>인물의 움직임과 소리를 재생한다</td></tr>
+<tr><td>미니게임</td><td>미니게임을 시작하고 끝나기를 기다린다</td></tr>
+<tr><td>화면</td><td>챕터 인트로나 클리어 메뉴를 띄운다</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>설정</th><th>고를 수 있는 값</th></tr></thead><tbody>
+<tr><td>다음으로 넘어가는 때</td><td>끝난 뒤, 시작하자마자, 신호를 받았을 때</td></tr>
+<tr><td>멈추는 때</td><td>스스로 끝날 때, 지정한 스텝이 끝날 때, 챕터가 끝날 때</td></tr>
+<tr><td>반복</td><td>켬, 끔</td></tr>
+<tr><td>체크포인트</td><td>켬, 끔</td></tr>
+<tr><td>마지막 자세 유지</td><td>켬, 끔</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>챕터 설정</th><th>하는 일</th></tr></thead><tbody>
+<tr><td>배경음</td><td>챕터가 진행되는 동안 반복한다. 챕터 1만 지정되어 있다</td></tr>
+<tr><td>숨길 물건</td><td>이름표가 붙은 물건을 그 챕터에서 숨긴다. 챕터 1은 치료기를 숨긴다</td></tr>
+</tbody></table></div>
+<h3 id="system-3-3">3.3 챕터 전환</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>순서</td><td>클리어 메뉴에서 '다음 챕터'를 누르면 다음 챕터의 인트로로 간다</td><td>같다. 레벨을 다시 불러온 뒤 시작한다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>마지막 챕터 뒤</td><td>엔딩을 보여 주고 시작 화면으로 돌아간다 <span class="status status-review">[검토필요]</span></td><td>챕터 2를 끝내면 기록만 남기고 아무 화면도 뜨지 않는다</td><td><span class="st st-none">미구현</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>스텝이 잘못되었을 때</td><td>정하지 않았다 <span class="status status-tbd">[TBD]</span></td><td>챕터가 그 자리에서 멈춘다. 시작 화면이나 체크포인트로 돌아가지 않는다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-4">4. 미니게임 시스템</h2>
+<div class="table-wrapper"><table><thead><tr><th>미니게임</th><th>챕터</th><th>조작</th><th>실패 조건</th><th>상태</th></tr></thead><tbody>
+<tr><td>0 · 나비 찾기</td><td>1</td><td>시선</td><td>없음</td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>1 · 버튼 누르기</td><td>2</td><td>왼팔, E</td><td>60초 초과</td><td><span class="st st-sub">기획과 다름</span></td></tr>
+<tr><td>2 · 손 뿌리치기</td><td>3</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+</tbody></table></div>
+<h3 id="system-4-1">4.1 공통 규칙</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>시작</td><td>챕터의 스텝이 시작시키고, 시작할 때 저장한다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>성공</td><td>다음 스텝으로 넘어간다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>실패</td><td>그 미니게임을 처음부터 다시 한다</td><td>미니게임이 스스로 처음으로 돌아간다. 저장 파일을 다시 읽지 않는다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>재시도 횟수</td><td>제한이 없다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>체력, 피해량</td><td>공통 체력을 두지 않는다</td><td>없다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-4-2">4.2 미니게임 0 · 나비 찾기</h3>
+<p>창가를 날아다니는 나비를 눈으로 좇는다. 나비가 세 번 자리를 옮기고, 세 번 모두 찾으면 끝난다.</p>
+<div class="table-wrapper"><table><thead><tr><th>단계</th><th>지금 게임의 동작</th><th>대사 블록</th></tr></thead><tbody>
+<tr><td>시작</td><td>나비가 첫 번째 자리로 날아간다</td><td>없음</td></tr>
+<tr><td>첫 번째 발견</td><td>화면 가운데를 나비에 맞춘다</td><td><code>MG0_FIRST_FOUND</code></td></tr>
+<tr><td>두 번째 발견</td><td>나비가 옮겨 간 자리를 다시 찾는다</td><td><code>MG0_SECOND_FOUND</code></td></tr>
+<tr><td>세 번째 발견</td><td>배경음이 멎고 미니게임이 끝난다. TV 영상(<a class="xref" href="#system-4-5">4.5</a>)으로 이어진다</td><td>없음</td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>발견 판정</td><td>화면 가운데와 나비의 거리가 7.5cm 안이면 바로 발견</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>판정하는 때</td><td>나비가 멈춘 뒤</td><td>같다. 날아가는 동안에도 시선은 움직인다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>안내 문구</td><td>"화면을 드래그해 나비를 찾으세요"를 2초 보여 준다</td><td>문구가 없다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+<tr><td>실패</td><td>없다</td><td>없다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-4-3">4.3 미니게임 1 · 버튼 누르기</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="미니게임 1 글자 배치. 위쪽 가운데에 남은 시간, 아래쪽 가운데에 안내 문구가 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><path d="M0 0L520 200V560L0 900Z" fill="#17120e"/><path d="M1920 0L1400 200V560L1920 900Z" fill="#17120e"/><rect x="520" y="200" width="880" height="360" fill="#1f1812"/><text x="960" y="390" font-size="30" fill="#a2a9b2" text-anchor="middle" font-weight="400">방 화면</text><text x="997" y="95" font-size="34" fill="#fff" text-anchor="middle" font-weight="400">60</text><text x="963" y="762" font-size="32" fill="#fff" text-anchor="middle" font-weight="400">버튼을 눌러 기계의 작동을 멈추세요 (E 키로 상호작용)</text></svg></div>
+<p>과열된 치료기를 멈춘다. 마비된 손을 리모컨 버튼까지 옮긴 뒤 누른다. 위 그림은 위젯에 저장된 글자 위치로 그린 배치이며, 실제 화면이 아니다.</p>
+<div class="mermaid">
+flowchart LR
+  A["안내 · 움직이세요"] -->|"방향키"| B["화면이 흔들린다"]
+  B -->|"방향키"| C["왼팔 조작 시작"]
+  C --> D{"60초 안에 버튼을 눌렀나"}
+  D -->|"예"| E["성공"]
+  D -->|"아니오"| F["실패 대사"]
+  F --> A
+</div>
+<div class="table-wrapper"><table><thead><tr><th>단계</th><th>지금 게임의 동작</th><th>대사 블록</th></tr></thead><tbody>
+<tr><td>첫 번째 시도</td><td>"움직이세요 (방향키를 조작하세요)"가 2.5초 동안 나온다. 방향키를 누르면 화면이 0.55초 흔들린다</td><td><code>CH02_MG1_FIRST_MOVE</code></td></tr>
+<tr><td>두 번째 시도</td><td>같은 안내가 다시 나온다. 방향키를 누르면 대사가 나온다</td><td><code>CH02_MG1_SECOND_MOVE</code></td></tr>
+<tr><td>본 게임</td><td>"버튼을 눌러 기계의 작동을 멈추세요 (E 키로 상호작용)"가 2.5초 나온 뒤 60초를 센다</td><td>없음</td></tr>
+<tr><td>성공</td><td>성공 시퀀스와 대사가 함께 나온다. 둘 다 끝나면 0.75초 동안 어두워진다</td><td><code>CH02_MG1_END_SEQUENCE</code></td></tr>
+<tr><td>실패</td><td>대사가 나오고 0.85초 동안 어두워진 뒤 첫 번째 시도로 돌아간다</td><td><code>CH02_MG1_FAILURE</code></td></tr>
+</tbody></table></div>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>제한 시간</td><td>60초</td><td>60초</td><td><span class="st st-done">구현됨</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>남은 시간 표시</td><td>숫자로 보여 주지 않는다. 소리와 빛으로 알린다</td><td>화면 위쪽에 숫자로 센다. 소리와 빛은 바뀌지 않는다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드, 파일 값</td></tr>
+<tr><td>버튼 누르기</td><td>E를 연타한다. 횟수는 <span class="status status-tbd">[TBD]</span></td><td>E를 한 번 누르면 성공한다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>판정 거리</td><td>정하지 않았다 <span class="status status-tbd">[TBD]</span></td><td>손 뼈대와 버튼의 거리 5cm 이내</td><td><span class="status status-review">[검토필요]</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>실패 연출</td><td>실패 시퀀스를 재생한다</td><td>대사만 나온다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+<tr><td>성공 연출</td><td>어머니가 신부와 함께 돌아온다</td><td><code>minigame1end1</code> 시퀀스를 재생한다. 신부가 화면에 나오는지는 <span class="st st-ref">미확인</span></td><td><span class="st st-ref">미확인</span></td><td>파일 값</td></tr>
+<tr><td>소리</td><td>진행하는 동안 <code>minigame1</code>을 반복한다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드, 파일 값</td></tr>
+</tbody></table></div>
+<h3 id="system-4-4">4.4 미니게임 2 · 손 뿌리치기</h3>
+<p>게임에 없다. 대사만 있다. <span class="st st-none">미구현</span></p>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th></tr></thead><tbody>
+<tr><td>목표</td><td>십자가 목걸이를 빼앗기지 않고 검은 손을 떼어 낸다</td></tr>
+<tr><td>조작</td><td>왼팔을 쓴다. 구체적인 방식은 <span class="status status-tbd">[TBD]</span></td></tr>
+<tr><td>성공</td><td>어머니가 들어오면서 손과 안개가 사라진다</td></tr>
+<tr><td>실패</td><td>바르바탄이 "나를 받아들여라."라고 말하고 처음부터 다시 한다</td></tr>
+<tr><td>판정 수치</td><td><span class="status status-tbd">[TBD]</span></td></tr>
+</tbody></table></div>
+<h3 id="system-4-5">4.5 TV 영상</h3>
+<p><img src="assets/img/anim/tv-cave.gif" alt="두건을 쓴 사람들이 제단을 둘러싼 흑백 영상 가운데 붉은 빛이 번지는 장면" width="408" height="270" loading="lazy"></p>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>시작</td><td>나비를 세 번째로 찾은 뒤</td><td>미니게임 0이 끝난 지 1초 뒤</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>재생 위치</td><td>방 안 TV의 유리 화면</td><td>같다. 끝나면 원래 화면으로 돌아간다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>길이</td><td>정하지 않았다 <span class="status status-tbd">[TBD]</span></td><td>영상 파일 길이 2.85초</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-5">5. 체크포인트와 저장 시스템</h2>
+<h3 id="system-5-1">5.1 저장 방식</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>방식</td><td>자동 저장만 있다. 저장 칸은 하나다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>저장하는 때</td><td>챕터 시작, 체크포인트, 챕터 클리어</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>저장을 건너뛰는 때</td><td>정하지 않았다 <span class="status status-tbd">[TBD]</span></td><td>앞 스텝이 뒤에서 계속 재생 중이면 체크포인트 저장을 건너뛴다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>파일을 읽을 수 없을 때</td><td>챕터를 열지 않는다. 옵션에서 초기화한다</td><td>같다. 안내 문구는 없다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-5-2">5.2 저장하는 값</h3>
+<div class="table-wrapper"><table><thead><tr><th>값</th><th>쓰임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>현재 챕터와 스텝</td><td>이어하기 지점</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>클리어한 챕터 수</td><td>챕터 잠금 해제</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>누적 플레이 시간</td><td>시작 화면에 표시</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>이야기 표시값(플래그)</td><td>저장 칸은 있지만 쓰는 곳이 없다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>마지막 저장 시각</td><td>저장 파일 관리</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+</tbody></table></div>
+<p>손의 위치와 물건의 상태는 저장하지 않는다. 이어하면 체크포인트의 처음 상태에서 시작한다.</p>
+<h3 id="system-5-3">5.3 시작과 챕터 선택</h3>
+<div class="table-wrapper"><table><thead><tr><th>입구</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>시작 (저장 없음)</td><td>챕터 1의 처음</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>시작 (저장 있음)</td><td>마지막 체크포인트</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드, 플레이 기록</td></tr>
+<tr><td>챕터 선택</td><td>고른 챕터의 처음. 이후 '시작'도 이 챕터에서 이어진다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>챕터 잠금</td><td>클리어한 챕터와 그다음 챕터가 열린다. 다시 잠기지 않는다</td><td>같다. 등록된 챕터 1과 2까지만 열린다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>클리어 메뉴에서 메인 메뉴로</td><td>클리어를 기록하고, 다음 '시작'은 다음 챕터에서 이어진다</td><td>클리어가 기록되지 않는다. '시작'을 누르면 마지막 체크포인트로 돌아간다</td><td><span class="st st-sub">기획과 다름</span></td><td>추정, 코드</td></tr>
+<tr><td>모든 챕터를 끝낸 뒤 시작</td><td><span class="status status-tbd">[TBD]</span></td><td>마지막 체크포인트로 돌아간다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<p>처음부터 다시 하려면 챕터 1을 고르거나 옵션에서 저장 파일을 초기화한다.</p>
+</section>
+
+<section>
+<h2 id="system-6">6. 대사 시스템</h2>
+<h3 id="system-6-1">6.1 출력 규칙</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>글자가 나오는 속도</td><td>느린 분위기에 맞춘다. 값은 <span class="status status-tbd">[TBD]</span></td><td>한 글자에 0.033초(1초에 약 30자)</td><td><span class="status status-review">[검토필요]</span></td><td>파일 값</td></tr>
+<tr><td>나오는 중에 스페이스바</td><td>그 줄을 끝까지 바로 보여 준다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>다 나온 뒤</td><td>입력 대사는 스페이스바를 기다리고, 자동 대사는 정한 시간 뒤 넘어간다</td><td>같다. 자동 대사는 모두 2초</td><td><span class="st st-done">구현됨</span></td><td>코드, 파일 값</td></tr>
+<tr><td>자동으로 넘길 대사</td><td>음성이 있는 대사와 시퀀스 사이의 대사</td><td>챕터 1은 35줄 중 8줄, 챕터 2는 41줄 중 7줄, 챕터 3은 57줄 중 3줄이 자동이다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td>나타나고 사라질 때</td><td>0.3초에 걸쳐 나타나고 0.5초에 걸쳐 사라진다</td><td>바로 나타나고 바로 사라진다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+<tr><td>음성</td><td>행크와 애니의 대사에 넣는다</td><td>재생하는 기능은 있지만 연결된 음성 파일이 없다</td><td><span class="st st-none">미구현</span></td><td>코드, 파일 값</td></tr>
+<tr><td>영어 대사</td><td>언어 설정을 따른다</td><td>번역한 대사가 없다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+</tbody></table></div>
+<h3 id="system-6-2">6.2 대사 파일</h3>
+<p>대사의 정본은 <code>Content/Story/CSV/CH01_Dialogue.csv</code> 같은 챕터별 CSV 파일이다.</p>
+<div class="table-wrapper"><table><thead><tr><th>열</th><th>내용</th><th>예</th></tr></thead><tbody>
+<tr><td><code>Key</code></td><td>대사 한 줄의 고유 이름</td><td><code>CH01_HANK_01</code></td></tr>
+<tr><td><code>SourceString</code></td><td>화면에 나오는 문장</td><td>여보세요? 토마스!</td></tr>
+<tr><td><code>BlockID</code></td><td>함께 나오는 대사 묶음</td><td><code>CH01_HANK_CALL</code></td></tr>
+<tr><td><code>SpeakerID</code></td><td>말하는 사람 (<a class="xref" href="#system-6-3">6.3</a>)</td><td><code>hank</code></td></tr>
+<tr><td><code>AdvanceMode</code></td><td>넘어가는 방식. <code>WaitForInput</code>, <code>Auto</code>, <code>WaitForEvent</code></td><td><code>Auto</code></td></tr>
+<tr><td><code>DelaySeconds</code></td><td>자동일 때 기다리는 시간(초)</td><td><code>2</code></td></tr>
+<tr><td><code>EventSignal</code></td><td>이 신호가 오면 넘어간다. 지금 쓰는 대사는 없다</td><td>비워 둠</td></tr>
+<tr><td><code>VoiceAudio</code></td><td>음성 파일. 지금 쓰는 대사는 없다</td><td>비워 둠</td></tr>
+</tbody></table></div>
+<h3 id="system-6-3">6.3 말하는 사람</h3>
+<div class="table-wrapper"><table><thead><tr><th>ID</th><th>보여 줄 이름</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td><code>tomas</code></td><td>토마스</td><td><code>tomas</code></td><td><span class="st st-sub">기획과 다름</span></td><td>플레이 기록</td></tr>
+<tr><td><code>annie</code></td><td>애니</td><td><code>annie</code></td><td><span class="st st-sub">기획과 다름</span></td><td>플레이 기록</td></tr>
+<tr><td><code>hank</code></td><td>행크</td><td><code>hank</code></td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td><code>varbatan</code></td><td>바르바탄</td><td>챕터 3이 없어 나오지 않는다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+</tbody></table></div>
+<p>이름이 나오지 않는 원인은 <a class="xref" href="#system-11-2">11.2</a>에 있다.</p>
+</section>
+
+<section>
+<h2 id="system-7">7. 연출 시스템</h2>
+<p>어머니의 움직임은 언리얼 시퀀서로 만든 시퀀스를 재생한다. 시퀀스 안의 움직임, 카메라, 조명은 파일만으로 확인하지 못했다.</p>
+<div class="table-wrapper"><table><thead><tr><th>시퀀스</th><th>내용</th><th>쓰는 곳</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td><code>videotape_sequence1</code></td><td>자동응답기의 테이프가 돈다</td><td>챕터 1</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td><code>Comein1</code></td><td>어머니가 들어와 앉는다. 발소리와 의자 소리가 들어 있다</td><td>챕터 1, 2</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td><code>goout1</code></td><td>어머니가 일어나 나간다. 발소리와 의자 소리가 들어 있다</td><td>챕터 1, 2</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td><code>playmachine1</code></td><td>어머니가 치료기를 켠다</td><td>챕터 2</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td><code>minigame1end1</code></td><td>어머니가 돌아온다</td><td>챕터 2</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td><code>Dummy_sequence</code></td><td>TV 영상이 나오는 동안 재생한다. 내용은 <span class="st st-ref">미확인</span></td><td>챕터 1</td><td><span class="st st-ref">미확인</span></td><td>파일 값</td></tr>
+<tr><td>이름 <span class="status status-tbd">[TBD]</span></td><td>잠드는 연출</td><td>챕터 1의 끝</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+<tr><td>이름 <span class="status status-tbd">[TBD]</span></td><td>깨어나는 연출</td><td>챕터 2의 시작</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+<tr><td>이름 <span class="status status-tbd">[TBD]</span></td><td>미니게임 1 실패 연출</td><td>챕터 2</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+<tr><td>이름 <span class="status status-tbd">[TBD]</span></td><td>안개, 어두워지는 방, 검은 손</td><td>챕터 3</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-8">8. UI 시스템</h2>
+<p>기준 해상도는 1920 × 1080이다. 이 장의 배치 그림은 위젯에 저장된 위치와 크기로 그렸다. 실제 게임 화면이 아니며, 배경 그림과 글꼴 모양은 생략했다.</p>
+<h3 id="system-8-1">8.1 진행 중 화면</h3>
+<p>화면에 보이는 요소를 되도록 줄인다.</p>
+<div class="table-wrapper"><table><thead><tr><th>요소</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>체력, 피해량</td><td>숫자로 보여 주지 않는다</td><td>보여 주지 않는다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>발끝의 혈색, 화상 표현</td><td>몸이 상하는 정도를 알린다</td><td>없다</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+<tr><td>남은 시간</td><td>보여 주지 않는다</td><td>미니게임 1에서 숫자로 보인다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>조작 안내</td><td>처음 하는 조작에서만 2초</td><td>미니게임 1에만 있다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>만질 수 있는 물건</td><td>외곽선으로 항상 표시한다</td><td>외곽선이 없다</td><td><span class="st st-none">미구현</span></td><td>없음</td></tr>
+</tbody></table></div>
+<h3 id="system-8-2">8.2 대사 창</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="대사 창 배치. 화면 아래 가운데에 1282 × 225 크기의 반투명한 검은 상자가 있고, 위에 이름, 아래에 대사가 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><path d="M0 0L520 200V560L0 900Z" fill="#17120e"/><path d="M1920 0L1400 200V560L1920 900Z" fill="#17120e"/><rect x="520" y="200" width="880" height="360" fill="#1f1812"/><text x="960" y="390" font-size="30" fill="#a2a9b2" text-anchor="middle" font-weight="400">방 화면</text><rect x="320" y="808" width="1282" height="225" fill="rgb(0 0 0 / .47)" stroke="#5b626b" stroke-width="2" /><text x="352" y="875" font-size="38" fill="#fff" text-anchor="start" font-weight="400">tomas</text><text x="352" y="925" font-size="30" fill="#fff" text-anchor="start" font-weight="400">평범한 오후다. 지루하고, 반복적이다.</text><text x="1590" y="1020" font-size="22" fill="#a2a9b2" text-anchor="end" font-weight="400">1282 × 225</text><text x="960" y="1066" font-size="22" fill="#a2a9b2" text-anchor="middle" font-weight="400">바닥에서 47</text></svg></div>
+<div class="table-wrapper"><table><thead><tr><th>요소</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>배경 상자</td><td>1500 × 180px, #070604, 불투명</td><td>1282 × 225px, 검은색, 불투명도 47%</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td>위치</td><td>화면 아래. 정확한 자리는 <span class="status status-tbd">[TBD]</span></td><td>아래 가운데. 바닥에서 47px 위</td><td><span class="status status-review">[검토필요]</span></td><td>파일 값</td></tr>
+<tr><td>대사 글꼴</td><td><a class="xref" href="#design-7">디자인 바이블 7</a>장을 따른다</td><td>마루부리, 크기 22</td><td><span class="status status-review">[검토필요]</span></td><td>파일 값</td></tr>
+<tr><td>이름 글꼴</td><td>정하지 않았다 <span class="status status-tbd">[TBD]</span></td><td>HS봄바람체, 크기 28</td><td><span class="status status-review">[검토필요]</span></td><td>파일 값</td></tr>
+<tr><td>줄 수</td><td>최대 2줄. 상자를 넘으면 줄을 바꾼다</td><td>줄은 바뀐다. 2줄 제한은 없다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+</tbody></table></div>
+<h3 id="system-8-3">8.3 시작 화면</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="시작 화면 배치. 가운데 위에 로고, 그 아래로 START, CHAPTER, OPTION, EXIT, 맨 아래에 플레이 시간" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><circle cx="960" cy="540" r="700" fill="none" stroke="#2a0f0d" stroke-width="70"/><text x="260" y="560" font-size="30" fill="#a2a9b2" text-anchor="middle" font-weight="400">배경 영상</text><circle cx="960" cy="316" r="198" fill="none" stroke="#d6414c" stroke-width="4"/><text x="960" y="328" font-size="32" fill="#d6414c" text-anchor="middle" font-weight="400">로고 400 × 400</text><text x="960" y="731" font-size="32" fill="#e6e8ea" text-anchor="middle" font-weight="400">START</text><text x="960" y="791" font-size="32" fill="#e6e8ea" text-anchor="middle" font-weight="400">CHAPTER</text><text x="960" y="851" font-size="32" fill="#e6e8ea" text-anchor="middle" font-weight="400">OPTION</text><text x="960" y="911" font-size="32" fill="#e6e8ea" text-anchor="middle" font-weight="400">EXIT</text><text x="960" y="1036" font-size="34" fill="#ff4a4a" text-anchor="middle" font-weight="400">00:00:00</text></svg></div>
+<div class="table-wrapper"><table><thead><tr><th>요소</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>배치</td><td>로고와 메뉴를 왼쪽에, 플레이 시간을 오른쪽 아래에 둔다</td><td>로고, 메뉴, 플레이 시간을 가운데에 세로로 놓는다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td>시작</td><td>확인 창 없이 바로 시작하거나 이어서 한다</td><td>확인 팝업이 항상 뜬다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>챕터 선택</td><td>클리어한 챕터가 있을 때만 켜진다</td><td>항상 켜져 있다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>옵션, 나가기</td><td>팝업을 연다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>총 플레이타임</td><td>저장이 있을 때만 보인다</td><td>항상 보인다. 처음에는 00:00:00이다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>배경 영상</td><td>끝없이 떨어지는 굴을 반복한다</td><td>영상을 반복한다</td><td><span class="st st-done">구현됨</span></td><td>코드, 파일 값</td></tr>
+<tr><td>음악</td><td>반복 재생한다</td><td><code>MP_themesong</code> 파일이 시작 화면에 연결되어 있지 않다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+<tr><td>로고 애니메이션</td><td>글자와 삼각형이 차례로 나타난다</td><td>그림을 바꾸는 기능은 있지만 그림이 등록되어 있지 않다</td><td><span class="st st-none">미구현</span></td><td>코드, 파일 값</td></tr>
+<tr><td>메뉴 언어</td><td>언어 설정을 따른다</td><td>한국어로 바꿔도 START, CHAPTER, OPTION, EXIT가 영어로 남는다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>메뉴에 마우스를 올렸을 때</td><td>글자를 5pt 키우고 빛으로 강조한다</td><td>코드에 없다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+<tr><td>시작을 눌렀을 때</td><td>떨어지는 속도가 빨라지며 어두워진다 <span class="status status-tbd">[TBD]</span></td><td>없다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+</tbody></table></div>
+<p><img src="assets/img/anim/title-tunnel.gif" alt="검은 구멍이 난 붉은 세포로 둘러싸인 굴 속으로 떨어지는 배경 영상" width="480" height="270" loading="lazy"></p>
+<h3 id="system-8-4">8.4 챕터 선택</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="챕터 선택 배치. 왼쪽 위에 제목, 오른쪽 위에 닫기 단추, 아래쪽에 카드 네 장이 높이를 달리해 놓여 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><text x="333" y="125" font-size="54" fill="#fff" text-anchor="middle" font-weight="400">챕터 선택</text><text x="309" y="180" font-size="24" fill="#a2a9b2" text-anchor="middle" font-weight="400">클리어한 챕터는 다시 플레이할 수 있습니다</text><rect x="1832.0" y="32.0" width="60" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1862" y="68.9" font-size="34" fill="#e6e8ea" text-anchor="middle" font-weight="400">×</text><rect x="388" y="518" width="288" height="352" fill="#d9d4cb" stroke="#8a847a" stroke-width="2" /><rect x="406" y="536" width="252" height="226" fill="#7a1f1a" stroke="none" stroke-width="2" /><text x="532" y="802" font-size="22" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 01</text><text x="532" y="844" font-size="28" fill="#222" text-anchor="middle" font-weight="400">붉은 나비</text><rect x="620" y="604" width="288" height="352" fill="#d9d4cb" stroke="#8a847a" stroke-width="2" /><rect x="638" y="622" width="252" height="226" fill="#7a1f1a" stroke="none" stroke-width="2" /><text x="764" y="888" font-size="22" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 02</text><text x="764" y="930" font-size="28" fill="#222" text-anchor="middle" font-weight="400">엄마.제발</text><rect x="952" y="636" width="288" height="352" fill="#d9d4cb" stroke="#8a847a" stroke-width="2" /><rect x="970" y="654" width="252" height="226" fill="#3c3c3c" stroke="none" stroke-width="2" /><text x="1096" y="920" font-size="22" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 03</text><text x="1096" y="962" font-size="28" fill="#222" text-anchor="middle" font-weight="400">잠김</text><rect x="1296" y="552" width="288" height="352" fill="#d9d4cb" stroke="#8a847a" stroke-width="2" /><rect x="1314" y="570" width="252" height="226" fill="#3c3c3c" stroke="none" stroke-width="2" /><text x="1440" y="836" font-size="22" fill="#222" text-anchor="middle" font-weight="600">CHAPTER 04</text><text x="1440" y="878" font-size="28" fill="#222" text-anchor="middle" font-weight="400">잠김</text></svg></div>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>카드 수</td><td>5장</td><td>4장. 챕터 5 카드가 없다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td>배치</td><td>폴라로이드 사진을 흐트러지게 놓는다</td><td>높이를 다르게 놓고 조금씩 겹친다. 기울이지 않는다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+<tr><td>열린 챕터</td><td>사진, 번호, 제목</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>잠긴 챕터</td><td>회색 사진, 번호, '잠김'</td><td>단추가 꺼지고 제목 대신 '잠김'이 나온다. 사진을 회색으로 바꾸는 처리는 없다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>클리어한 챕터</td><td>클리어 표시를 덧붙인다</td><td>표시는 뜨지만 언리얼 기본 그림(<code>CA_Mannequin</code>)이 들어 있다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드, 파일 값</td></tr>
+<tr><td>고르기</td><td>마우스를 올리면 선택 표시, 누르면 처음부터 시작</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>등장 연출</td><td>사진이 아래에서 던져지듯 나타난다. 순서는 <span class="status status-tbd">[TBD]</span></td><td>없다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-8-5">8.5 옵션</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="옵션 팝업 배치. 위에서부터 사운드, 언어, 옵션 초기화, 세이브 파일 초기화, 화면 밝기, 오른쪽 아래에 닫기 단추" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><rect x="534" y="129" width="852" height="813" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><text x="960" y="235" font-size="50" fill="#d6414c" text-anchor="middle" font-weight="400">옵션</text><text x="610" y="341" font-size="28" fill="#e6e8ea" text-anchor="start" font-weight="400">사운드</text><path d="M840 330H1280" stroke="#5b626b" stroke-width="6"/><circle cx="1280" cy="330" r="12" fill="#d6414c"/><text x="1332" y="338" font-size="22" fill="#e6e8ea" text-anchor="middle" font-weight="400">100</text><text x="610" y="424" font-size="28" fill="#e6e8ea" text-anchor="start" font-weight="400">언어</text><rect x="905.0" y="395.0" width="350" height="40" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1080" y="423.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">English</text><text x="610" y="520" font-size="28" fill="#e6e8ea" text-anchor="start" font-weight="400">옵션 초기화</text><rect x="1000.0" y="485.0" width="200" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1100" y="518.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">초기화</text><text x="610" y="593" font-size="28" fill="#e6e8ea" text-anchor="start" font-weight="400">세이브 파일 초기화</text><rect x="1000.0" y="558.0" width="200" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1100" y="591.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">초기화</text><text x="610" y="706" font-size="28" fill="#e6e8ea" text-anchor="start" font-weight="400">화면 밝기</text><path d="M840 695H1280" stroke="#5b626b" stroke-width="6"/><circle cx="1280" cy="695" r="12" fill="#d6414c"/><text x="1332" y="703" font-size="22" fill="#e6e8ea" text-anchor="middle" font-weight="400">100</text><rect x="1156.0" y="868.0" width="200" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1256" y="901.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">닫기</text></svg></div>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>사운드</td><td>슬라이더 0~100, 처음 값 100</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>언어</td><td>English, 한국어. 처음 값 English</td><td>같다. 팝업의 글자만 바뀐다</td><td><span class="st st-sub">기획과 다름</span></td><td>코드</td></tr>
+<tr><td>화면 밝기</td><td>슬라이더 0~100, 처음 값 100</td><td>같다. 0이면 화면을 70% 어둡게 덮는다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>옵션 초기화</td><td>위 세 값을 처음 값으로 되돌린다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>저장 파일 초기화</td><td>경고 팝업(<a class="xref" href="#system-8-6">8.6</a>)을 연다</td><td>같다</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-8-6">8.6 확인 팝업</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="나가기 팝업 배치. 가운데 800 × 400 상자 안에 로고, 제목, 문구가 있고 왼쪽 아래에 취소, 오른쪽 아래에 종료" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><rect x="560" y="344" width="800" height="400" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><circle cx="960" cy="440" r="48" fill="none" stroke="#d6414c" stroke-width="3"/><text x="960" y="448" font-size="22" fill="#d6414c" text-anchor="middle" font-weight="400">로고</text><text x="960" y="544" font-size="38" fill="#fff" text-anchor="middle" font-weight="400">게임 종료</text><text x="960" y="602" font-size="26" fill="#e6e8ea" text-anchor="middle" font-weight="400">게임을 종료할까요?</text><rect x="610.0" y="665.0" width="200" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="710" y="698.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">취소</text><rect x="1110.0" y="665.0" width="200" height="50" fill="none" stroke="#5b626b" stroke-width="2" /><text x="1210" y="698.4" font-size="24" fill="#e6e8ea" text-anchor="middle" font-weight="400">종료</text></svg></div>
+<p>위 그림은 나가기 팝업이다. 세 팝업이 같은 크기와 단추 위치를 쓴다.</p>
+<div class="table-wrapper"><table><thead><tr><th>팝업</th><th>지금 게임의 한국어 문구</th><th>단추</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>시작</td><td>새 게임을 시작합니다 / 저장된 지점부터 이어합니다</td><td>취소, 시작</td><td><span class="st st-sub">기획과 다름</span> 기획에는 없는 팝업이다</td><td>코드</td></tr>
+<tr><td>저장 파일 초기화</td><td>모든 세이브 파일이 영구적으로 삭제됩니다. 삭제된 진행 상황은 되돌릴 수 없습니다. 정말 초기화하시겠습니까?</td><td>취소, 초기화</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+<tr><td>나가기</td><td>게임을 종료할까요?</td><td>취소, 종료</td><td><span class="st st-done">구현됨</span></td><td>코드</td></tr>
+</tbody></table></div>
+<h3 id="system-8-7">8.7 챕터 인트로와 클리어 메뉴</h3>
+<div class="mock" data-screen><svg viewBox="0 0 1920 1080" role="img" aria-label="클리어 메뉴 배치. 화면 가운데에 next chapter, main menu, exit 단추가 세로로 놓여 있다" xmlns="http://www.w3.org/2000/svg"><rect width="1920" height="1080" fill="#0d0b0a"/><rect x="621" y="471" width="678" height="46" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><text x="960" y="504" font-size="30" fill="#e6e8ea" text-anchor="middle" font-weight="400">next chapter</text><rect x="621" y="517" width="678" height="46" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><text x="960" y="550" font-size="30" fill="#e6e8ea" text-anchor="middle" font-weight="400">main menu</text><rect x="621" y="563" width="678" height="46" fill="#1a1614" stroke="#5b626b" stroke-width="2" /><text x="960" y="596" font-size="30" fill="#e6e8ea" text-anchor="middle" font-weight="400">exit</text></svg></div>
+<div class="table-wrapper"><table><thead><tr><th>화면</th><th>기획</th><th>지금 게임</th><th>상태</th><th>확인</th></tr></thead><tbody>
+<tr><td>인트로 내용</td><td>검은 화면에 챕터 번호와 제목</td><td>같다. "Chapter 01"과 영문 제목이 나온다</td><td><span class="st st-done">구현됨</span></td><td>파일 값</td></tr>
+<tr><td>인트로 시간</td><td>3초</td><td>3초로 보인다</td><td><span class="st st-done">구현됨</span></td><td>추정</td></tr>
+<tr><td>인트로 소리</td><td><code>chapter_intro</code>를 재생한다</td><td>재생하지 않는다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+<tr><td>인트로가 끝날 때</td><td>화면이 서서히 밝아진다</td><td>바로 사라진다</td><td><span class="st st-none">미구현</span></td><td>코드</td></tr>
+<tr><td>클리어 메뉴 문구</td><td>"CHAPTER CLEAR"와 챕터 이름</td><td>문구가 없다</td><td><span class="st st-none">미구현</span></td><td>파일 값</td></tr>
+<tr><td>클리어 메뉴 단추</td><td>다음 챕터 계속, 메인 메뉴로</td><td>next chapter, main menu, exit. 영어로만 나온다</td><td><span class="st st-sub">기획과 다름</span></td><td>파일 값</td></tr>
+</tbody></table></div>
+<p>위 그림은 클리어 메뉴의 배치다.</p>
+<h3 id="system-8-8">8.8 일시정지 메뉴</h3>
+<p>게임에 없다. 챕터를 진행하는 동안 시작 화면으로 나갈 방법이 없다. <span class="st st-none">미구현</span></p>
+<div class="table-wrapper"><table><thead><tr><th>단추</th><th>기획</th></tr></thead><tbody>
+<tr><td>재개</td><td>메뉴를 닫고 이어서 한다</td></tr>
+<tr><td>챕터 처음부터</td><td>이 챕터를 처음부터 다시 시작한다</td></tr>
+<tr><td>메인 메뉴</td><td>시작 화면으로 돌아간다. 마지막 체크포인트가 남는다</td></tr>
+</tbody></table></div>
+<h3 id="system-8-9">8.9 화면 이동</h3>
+<p>지금 게임의 이동 순서다. 일시정지와 엔딩은 만들지 않아 그림에 없다.</p>
+<div class="mermaid">
+flowchart TD
+  A["시작 화면"] -->|"시작"| P["시작 확인 팝업"]
+  A -->|"챕터 선택"| B["챕터 선택"]
+  P -->|"새 게임"| D["챕터 인트로"]
+  P -->|"이어하기"| E["챕터 진행"]
+  B --> D
+  D --> E
+  E --> G["클리어 메뉴"]
+  G -->|"다음 챕터"| D
+  G -->|"메인 메뉴"| A
+</div>
+</section>
+
+<section>
+<h2 id="system-9">9. 오디오 시스템</h2>
+<div class="table-wrapper"><table><thead><tr><th>소리</th><th>재생</th><th>쓰는 때</th><th>파일</th><th>상태</th></tr></thead><tbody>
+<tr><td>시작 화면 음악</td><td>반복</td><td>시작 화면</td><td><code>MP_themesong</code></td><td><span class="st st-none">미구현</span> 파일만 있다</td></tr>
+<tr><td>챕터 인트로</td><td>한 번</td><td>인트로 화면</td><td><code>chapter_intro</code></td><td><span class="st st-none">미구현</span> 파일만 있다</td></tr>
+<tr><td>방 배경음</td><td>반복</td><td>챕터 1. 나비를 다 찾으면 멎는다</td><td><code>ambience</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>새소리</td><td>한 번</td><td>챕터 1 시작</td><td><code>bird</code></td><td><span class="st st-none">미구현</span> 파일만 있다</td></tr>
+<tr><td>인부 소리</td><td>한 번</td><td>챕터 2 시작</td><td><code>worker</code></td><td><span class="st st-none">미구현</span> 파일만 있다</td></tr>
+<tr><td>어머니 발소리</td><td>시퀀스에 맞춰</td><td>들어오고 나갈 때</td><td><code>hardwook_foot</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>의자 소리</td><td>시퀀스에 맞춰</td><td>앉고 일어설 때</td><td><code>sittingsound</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>치료기 켜는 소리</td><td>시퀀스에 맞춰</td><td>어머니가 기계를 켤 때</td><td><code>playmachine_sound</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>과열되는 소리</td><td>반복</td><td>미니게임 1</td><td><code>minigame1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td>테이프 도는 소리</td><td>반복</td><td>행크의 메시지</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td>팔 스치는 소리</td><td>반복</td><td>팔이 움직이는 동안</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td>버튼 누르는 소리</td><td>한 번</td><td>E를 눌렀을 때</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td>미니게임 성공, 실패</td><td>한 번</td><td>결과가 나올 때</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td>음성</td><td>대사에 맞춰</td><td>애니, 행크, 바르바탄</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+</tbody></table></div>
+<p>모두 데이터 파일의 연결 여부로 확인했다. 실제로 들리는 크기와 길이는 <span class="st st-ref">미확인</span></p>
+</section>
+
+<section>
+<h2 id="system-10">10. 챕터별 플로우</h2>
+<p>게임이 실행하는 스텝을 순서대로 적는다. 상태가 <code>미구현</code>인 줄은 게임에 없는 기획이다.</p>
+<h3 id="system-10-1">10.1 챕터 1 플로우</h3>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>데이터 이름</th><th>상태</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>소리</td><td>배경음을 반복한다</td><td><code>ambience</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">2</td><td>화면</td><td>챕터 인트로</td><td><code>Intro</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">3</td><td>소리</td><td>새소리</td><td><code>bird</code></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td class="n">4</td><td>대사</td><td>토마스가 오후의 방을 묘사한다</td><td><code>CH01_ROOM_NARRATION</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">5</td><td>시퀀스</td><td>테이프가 돈다. 행크의 대사가 끝나면 멈춘다</td><td><code>videotape_sequence1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">6</td><td>대사</td><td>행크의 메시지</td><td><code>CH01_HANK_CALL</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">7</td><td>시퀀스</td><td>어머니가 들어온다</td><td><code>Comein1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">8</td><td>대사</td><td>어머니와의 장면</td><td><code>CH01_MOTHER_ENTER</code>, <code>CH01_MOTHER_CONVERSATION</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">9</td><td>시퀀스</td><td>어머니가 나간다</td><td><code>goout1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">10</td><td>대사</td><td>혼자 남은 토마스</td><td><code>CH01_MOTHER_EXIT</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">11</td><td>미니게임</td><td>체크포인트 저장. 나비 찾기 (<a class="xref" href="#system-4-2">4.2</a>)</td><td><code>MG0</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">12</td><td>연출</td><td>TV 영상 (<a class="xref" href="#system-4-5">4.5</a>)</td><td><code>TVVideo</code>, <code>Dummy_sequence</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">13</td><td>대사</td><td>토마스가 놀란 뒤 자기로 한다</td><td><code>MG0_END</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">14</td><td>시퀀스</td><td>잠드는 연출</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td class="n">15</td><td>화면</td><td>클리어 메뉴</td><td><code>EndMenu</code></td><td><span class="st st-done">구현됨</span></td></tr>
+</tbody></table></div>
+<h3 id="system-10-2">10.2 챕터 2 플로우</h3>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>데이터 이름</th><th>상태</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>화면</td><td>챕터 인트로</td><td><code>Intro</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">2</td><td>소리</td><td>인부 소리</td><td><code>worker</code></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td class="n">3</td><td>시퀀스</td><td>깨어나는 연출</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td class="n">4</td><td>대사</td><td>체크포인트 저장. 못 보던 기계를 발견한다</td><td><code>CH02_OPENING</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">5</td><td>시퀀스</td><td>행크가 말하는 동안 테이프가 돈다</td><td><span class="status status-tbd">[TBD]</span></td><td><span class="st st-none">미구현</span></td></tr>
+<tr><td class="n">6</td><td>대사</td><td>행크의 메시지</td><td><code>CH02_HANK_CALL</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">7</td><td>대사</td><td>지난 치료기를 떠올린다</td><td><code>CH02_POST_HANK</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">8</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 들어온다</td><td><code>Comein1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">9</td><td>대사</td><td>치료기를 소개한다</td><td><code>CH02_MOTHER_DIALOGUE</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">10</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 기계를 켠다</td><td><code>playmachine1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">11</td><td>대사</td><td>신부를 모시러 가겠다고 한다</td><td><code>CH02_MOTHER_MACHINE</code>, <code>CH02_POST_MACHINE</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">12</td><td>시퀀스</td><td>체크포인트 저장. 어머니가 나간다</td><td><code>goout1</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">13</td><td>대사</td><td>온기가 뜨거움으로 바뀐다</td><td><code>CH02_HEAT_NARRATION</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">14</td><td>미니게임</td><td>체크포인트 저장. 버튼 누르기 (<a class="xref" href="#system-4-3">4.3</a>)</td><td><code>MG1</code></td><td><span class="st st-sub">기획과 다름</span></td></tr>
+<tr><td class="n">15</td><td>대사</td><td>토마스가 정신을 잃는다</td><td><code>CH02_MG1_SUCCESS</code></td><td><span class="st st-done">구현됨</span></td></tr>
+<tr><td class="n">16</td><td>화면</td><td>클리어 메뉴</td><td><code>EndMenu</code></td><td><span class="st st-done">구현됨</span></td></tr>
+</tbody></table></div>
+<h3 id="system-10-3">10.3 챕터 3 플로우</h3>
+<p>스텝 데이터가 없어 게임에서 볼 수 없다. 아래는 대사 파일에 맞춘 기획이다. <span class="st st-none">미구현</span></p>
+<div class="table-wrapper"><table><thead><tr><th>순서</th><th>종류</th><th>내용</th><th>대사 블록</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>화면</td><td>챕터 인트로</td><td>없음</td></tr>
+<tr><td class="n">2</td><td>대사</td><td>어머니의 감사 기도</td><td><code>CH03_OPEN</code></td></tr>
+<tr><td class="n">3</td><td>대사</td><td>목걸이를 받고 혼자 남는다</td><td><code>CH03_ALONE</code></td></tr>
+<tr><td class="n">4</td><td>연출과 대사</td><td>TV가 다시 켜진다</td><td><code>CH03_TV</code></td></tr>
+<tr><td class="n">5</td><td>연출과 대사</td><td>행크의 메시지</td><td><code>CH03_HANK</code></td></tr>
+<tr><td class="n">6</td><td>대사</td><td>알아들을 수 없는 목소리</td><td><code>CH03_CROSS</code></td></tr>
+<tr><td class="n">7</td><td>연출과 대사</td><td>안개가 끼고 손이 다가온다</td><td><code>CH03_POSTMINI</code></td></tr>
+<tr><td class="n">8</td><td>미니게임</td><td>손 뿌리치기 (<a class="xref" href="#system-4-4">4.4</a>)</td><td><code>CH03_MG2_START</code></td></tr>
+<tr><td class="n">9</td><td>대사</td><td>어머니가 돌아온다</td><td><code>CH03_MG2_SUCCESS</code></td></tr>
+<tr><td class="n">10</td><td>화면</td><td>클리어 메뉴</td><td>없음</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-11">11. 정해야 할 차이와 오류</h2>
+<h3 id="system-11-1">11.1 기획과 게임이 다른 곳</h3>
+<p>어느 쪽에 맞출지 정해야 하는 항목이다. 제안은 의견이며 확정이 아니다.</p>
+<div class="table-wrapper"><table><thead><tr><th>번호</th><th>항목</th><th>제안</th><th>자세한 내용</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>미니게임 1의 남은 시간</td><td>숫자를 숨기고 소리와 빛으로 알린다</td><td><a class="xref" href="#system-4-3">4.3</a></td></tr>
+<tr><td class="n">2</td><td>버튼을 한 번 누를지, 연타할지</td><td>플레이해 보고 정한다</td><td><a class="xref" href="#system-4-3">4.3</a></td></tr>
+<tr><td class="n">3</td><td>챕터 1부터 움직이는 팔</td><td>이야기에 맞춰 챕터 2의 미니게임 1 전까지 막는다</td><td><a class="xref" href="#system-2-5">2.5</a></td></tr>
+<tr><td class="n">4</td><td>시퀀스 중에 움직이는 팔</td><td>어머니가 움직이는 장면에서는 막는다</td><td><a class="xref" href="#system-2-5">2.5</a></td></tr>
+<tr><td class="n">5</td><td>대사 창의 크기와 투명도</td><td>게임 값에 맞춰 기획을 고친다</td><td><a class="xref" href="#system-8-2">8.2</a></td></tr>
+<tr><td class="n">6</td><td>대사가 나오는 속도</td><td>기획의 느린 분위기와 맞는지 플레이해 보고 정한다</td><td><a class="xref" href="#system-6-1">6.1</a></td></tr>
+<tr><td class="n">7</td><td>음성이 있는 대사의 자동 넘김</td><td>음성을 넣을 때 바꾼다</td><td><a class="xref" href="#system-6-1">6.1</a></td></tr>
+<tr><td class="n">8</td><td>시작 화면 배치</td><td>게임의 가운데 배치에 맞춰 기획을 고친다</td><td><a class="xref" href="#system-8-3">8.3</a></td></tr>
+<tr><td class="n">9</td><td>시작 확인 팝업</td><td>이어하기는 바로 시작하게 하고 팝업을 뺀다</td><td><a class="xref" href="#system-8-3">8.3</a></td></tr>
+<tr><td class="n">10</td><td>챕터 선택 단추와 플레이 시간의 표시 조건</td><td>기획대로 맞춘다</td><td><a class="xref" href="#system-8-3">8.3</a></td></tr>
+<tr><td class="n">11</td><td>클리어 메뉴의 단추와 문구</td><td>기획대로 맞추고 한국어를 넣는다</td><td><a class="xref" href="#system-8-7">8.7</a></td></tr>
+<tr><td class="n">12</td><td>챕터 5 카드</td><td>그림과 카드를 추가한다</td><td><a class="xref" href="#system-8-4">8.4</a></td></tr>
+</tbody></table></div>
+<h3 id="system-11-2">11.2 고쳐야 할 오류</h3>
+<div class="table-wrapper"><table><thead><tr><th>번호</th><th>증상</th><th>원인</th><th>고칠 곳</th></tr></thead><tbody>
+<tr><td class="n">1</td><td>대사 위에 이름 대신 <code>tomas</code>, <code>annie</code>가 나온다</td><td>이름표의 찾는 말이 한국어(토마스)로 들어 있어 ID로 찾지 못한다</td><td><code>DA_Speakers</code>의 키를 <code>tomas</code>, <code>hank</code>, <code>annie</code>, <code>varbatan</code>으로 바꾼다</td></tr>
+<tr><td class="n">2</td><td>챕터 1을 깨고 '메인 메뉴'로 나가면 챕터 2가 열리지 않는 것으로 보인다. <span class="st st-ref">미확인</span></td><td>클리어 기록은 '다음 챕터'를 눌러야 저장된다</td><td><code>WBP_ChapterEnd</code>의 메인 메뉴 단추에서도 클리어를 기록한다</td></tr>
+<tr><td class="n">3</td><td>챕터 2를 끝내면 다음 화면이 없다</td><td>마지막 챕터 뒤의 처리가 없다</td><td>시작 화면으로 돌아가게 한다</td></tr>
+<tr><td class="n">4</td><td>손이 버튼에 닿아 보일 수 있는데 E가 듣지 않는다</td><td>판정 거리가 5cm다. 플레이 기록에서 5.03~10.68cm 거리의 E 입력이 모두 실패했다</td><td><code>BP_MG1</code>의 판정 거리를 늘리거나 손끝을 기준으로 잰다</td></tr>
+<tr><td class="n">5</td><td>챕터 2 인트로 제목이 "Motehr, Please"로 나온다</td><td>오타</td><td><code>DA_CH02</code>의 부제를 "Mother. Please"로 바꾼다</td></tr>
+<tr><td class="n">6</td><td>클리어 표시에 언리얼 기본 그림이 들어 있다</td><td>그림을 바꾸지 않았다</td><td><code>WBP_StartScreen</code>의 <code>Chapter1ClearImage</code>부터 <code>Chapter4ClearImage</code>까지</td></tr>
+<tr><td class="n">7</td><td>챕터 3 대사 데이터가 한 컴퓨터에만 있다</td><td><code>DA_CH03_Dialogue</code>가 저장소에 올라가지 않았다</td><td>저장소에 올린다</td></tr>
+</tbody></table></div>
+<p>대사 문장의 맞춤법은 <a class="xref" href="#scenario-6-6">시나리오 기획서 6.6</a>에 있다.</p>
+<h3 id="system-11-3">11.3 실행해서 확인할 것</h3>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>확인할 것</th><th>필요한 화면</th></tr></thead><tbody>
+<tr><td>UI 배치</td><td>이 문서의 배치 그림과 실제 화면이 같은지</td><td>시작, 챕터 선택, 옵션, 대사 창, 클리어 메뉴</td></tr>
+<tr><td>메인 메뉴로 나간 뒤</td><td>챕터 2가 잠겨 있는지</td><td>챕터 1 클리어 뒤의 챕터 선택</td></tr>
+<tr><td>성공 시퀀스</td><td>신부가 화면에 나오는지</td><td>미니게임 1 성공 장면</td></tr>
+<tr><td>TV 장면</td><td><code>Dummy_sequence</code>가 하는 일</td><td>나비를 모두 찾은 직후</td></tr>
+<tr><td>화면 효과</td><td>픽셀 말고 어떤 효과가 켜져 있는지</td><td>방 전체가 보이는 장면</td></tr>
+</tbody></table></div>
+</section>
+
+<section>
+<h2 id="system-12">12. 미정 항목</h2>
+<div class="table-wrapper"><table><thead><tr><th>항목</th><th>정해야 할 것</th><th>영향받는 곳</th></tr></thead><tbody>
+<tr><td>미니게임 2</td><td>조작 방식과 판정 수치</td><td><a class="xref" href="#system-4-4">4.4</a></td></tr>
+<tr><td>미니게임 1</td><td>연타 횟수, 판정 거리, 남은 시간을 알리는 방법</td><td><a class="xref" href="#system-4-3">4.3</a></td></tr>
+<tr><td>챕터 4와 5의 미니게임</td><td>있는지, 어떤 방식인지</td><td><a class="xref" href="#system-4">4</a></td></tr>
+<tr><td>시선 조작</td><td>미니게임 0 밖에서도 쓰는지</td><td><a class="xref" href="#system-2-1">2.1</a></td></tr>
+<tr><td>엔딩 뒤</td><td>돌아갈 화면, 다시 '시작'을 눌렀을 때의 동작</td><td><a class="xref" href="#system-3-3">3.3</a>, <a class="xref" href="#system-5-3">5.3</a></td></tr>
+<tr><td>대사 창</td><td>크기, 위치, 글꼴, 속도</td><td><a class="xref" href="#system-6-1">6.1</a>, <a class="xref" href="#system-8-2">8.2</a></td></tr>
+<tr><td>시작 화면 연출</td><td>시작할 때의 가속, 사진이 나타나는 순서</td><td><a class="xref" href="#system-8-3">8.3</a>, <a class="xref" href="#system-8-4">8.4</a></td></tr>
+<tr><td>소리</td><td>테이프, 팔, 버튼, 성공과 실패 소리, 음성</td><td><a class="xref" href="#system-9">9</a></td></tr>
+</tbody></table></div>
+</section>
+<section>
+<h2 id="system-changes">변경 이력</h2>
+<details class="rules"><summary>변경 이력 표</summary>
+<div class="table-wrapper"><table><thead><tr><th>버전</th><th>구분</th><th>항목</th><th>기존 내용</th><th>변경 내용</th><th>비고</th></tr></thead><tbody>
+<tr><td>v4.0.0</td><td>수정</td><td>문서 구성</td><td>10장</td><td>12장. 차이와 오류, 미정 항목을 더했다</td><td>게임과 대조한 결과를 담음</td></tr>
+<tr><td>v4.0.0</td><td>추가</td><td>구현 상태와 확인 방법</td><td>없는 기능도 있는 것처럼 읽혔다</td><td>모든 기능에 구현됨, 기획과 다름, 미구현, 미확인을 붙였다</td><td>게임 코드와 파일 값으로 대조</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>화면 배치 그림</td><td>기획안의 배치</td><td>위젯에 저장된 위치와 크기</td><td>게임에 맞춤</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>시선 속도</td><td>멀리 끌수록 빨라진다</td><td>일정하다</td><td>코드에 맞춤</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>대사 속도</td><td>한 글자에 0.1초</td><td>한 글자에 0.033초</td><td>위젯에 저장된 값</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>미니게임 실패</td><td>체크포인트로 돌아간다</td><td>미니게임이 처음부터 다시 시작한다</td><td>코드에 맞춤</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>팔 조작과 대사</td><td>대사 중에는 막힌다</td><td>막히지 않는다</td><td>코드에 맞춤</td></tr>
+<tr><td>v4.0.0</td><td>수정</td><td>챕터 번호</td><td>챕터 0부터</td><td>챕터 1부터 5개</td><td>게임의 챕터 이름에 맞춤</td></tr>
+</tbody></table></div>
+</details>
+</section>
+</article>
 </main></div>
 <script src="assets/search-index.js" defer></script>
 <script src="assets/site.js" defer></script>
